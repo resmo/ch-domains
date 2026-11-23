@@ -304,6 +304,7 @@ im-seetalpark.ch
 im-seewadel.ch
 im-seidenhof.ch
 im-server.ch
+im-service.ch
 im-sibold.ch
 im-sinda.ch
 im-solidaritaet.ch
@@ -313,7 +314,6 @@ im-sonnengut.ch
 im-speck.ch
 im-spiegel.ch
 im-spitz.ch
-im-spycher.ch
 im-stadion.ch
 im-stadtpark.ch
 im-stadtwald.ch
@@ -2553,6 +2553,7 @@ imkerei-wicki.ch
 imkerei-wiesenzauber.ch
 imkerei-wilen.ch
 imkerei-willi.ch
+imkerei-winterthur.ch
 imkerei-zimmerberg.ch
 imkerei-zosso.ch
 imkerei-zur-schanze.ch
@@ -2628,6 +2629,7 @@ imkerhandwerk.ch
 imkerhaus.ch
 imkerherz.ch
 imkerhof.ch
+imkerhonig.ch
 imkerhuus.ch
 imkerich.ch
 imkerin.ch
@@ -3168,6 +3170,7 @@ immeuble-etheria.ch
 immeuble-la-praille.ch
 immeuble-montelly.ch
 immeuble-panorama.ch
+immeuble-rendement.ch
 immeuble-simple.ch
 immeuble.ch
 immeubleclarte.ch
@@ -3182,6 +3185,7 @@ immeubles-geneve.ch
 immeubles-invest.ch
 immeubles-jura.ch
 immeubles-neuchatel.ch
+immeubles-rendement.ch
 immeubles-solidaires.ch
 immeubles-valais.ch
 immeubles-vaud.ch
@@ -9200,7 +9204,6 @@ immoshine.ch
 immoshome.ch
 immoshoot.ch
 immoshooting.ch
-immoshop-buelach.ch
 immoshop-hinwil.ch
 immoshop-zentralschweiz.ch
 immoshop-zimmerberg.ch
