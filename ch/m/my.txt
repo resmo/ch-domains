@@ -1574,6 +1574,7 @@ my-shopstop.ch
 my-shot.ch
 my-showreel.ch
 my-showroom.ch
+my-shrooms.ch
 my-si.ch
 my-sibe.ch
 my-silver-mind.ch
@@ -1660,7 +1661,6 @@ my-steffi.ch
 my-stella.ch
 my-ster.ch
 my-steuerberater.ch
-my-stew.ch
 my-stmoritz.ch
 my-stock.ch
 my-stop.ch
@@ -1969,6 +1969,7 @@ my-wellnest.ch
 my-werbebanner.ch
 my-win.ch
 my-window.ch
+my-wine-cellar.ch
 my-wine-moments.ch
 my-wine.ch
 my-winelist.ch
@@ -2250,7 +2251,6 @@ myairportshuttle.ch
 myairseat.ch
 myairtag.ch
 myaiteam.ch
-myaitools.ch
 myaiwritting.ch
 myajilon.ch
 myakkupoint.ch
@@ -3401,9 +3401,9 @@ mycapsulehome.ch
 mycaptain.ch
 mycar.ch
 mycaramia.ch
+mycaranalytics.ch
 mycarautohandel.ch
 mycaravan.ch
-mycarbon24.ch
 mycarbonaction.ch
 mycarbuyer.ch
 mycarcenter.ch
@@ -4734,6 +4734,7 @@ mydriving.ch
 mydrivingschool.ch
 mydrogerie.ch
 mydrone.ch
+mydronecampus.ch
 mydronevideos.ch
 mydrop.ch
 mydropbox.ch
@@ -5841,7 +5842,6 @@ mygolfcard.ch
 mygolfcourses.ch
 mygolfen.ch
 mygolfkarte.ch
-mygolfmedia.ch
 mygolfoutlet.ch
 mygolfplan.ch
 mygolfscore.ch
@@ -6933,6 +6933,7 @@ myklixx.ch
 myklosters.ch
 mykloud.ch
 myklub.ch
+myklubio.ch
 mykm.ch
 mykmi.ch
 mykmo.ch
@@ -7623,6 +7624,8 @@ myluckydog.ch
 myluckystart.ch
 myluftbild.ch
 mylugano.ch
+myluka.ch
+mylukka.ch
 mylule.ch
 mylumara.ch
 mylumesia.ch
@@ -7972,6 +7975,7 @@ mymisty.ch
 mymivo.ch
 mymivoa.ch
 mymix.ch
+mymlabs.ch
 mymms.ch
 mymo-live.ch
 mymo.ch
@@ -8868,6 +8872,7 @@ myparagliding.ch
 myparapharmacy.ch
 myparaworld.ch
 myparcel.ch
+myparcelle.ch
 mypardy.ch
 myparfum.ch
 myparfum24.ch
@@ -11020,7 +11025,6 @@ mysteryadventure.ch
 mysterybar.ch
 mysterybeautystudio.ch
 mysteryboom.ch
-mysterybox-schweiz.ch
 mysterybox.ch
 mysterybox24.ch
 mysteryboxschweiz.ch
@@ -12361,6 +12365,7 @@ mytutorial.ch
 mytutorzuerich.ch
 mytv-prosieben.ch
 mytv.ch
+mytv24.ch
 mytvc.ch
 mytvmovie.ch
 mytvprosieben.ch
