@@ -634,6 +634,7 @@ icegelextansions.ch
 icegirl.ch
 icegmbh.ch
 icego.ch
+icegrip.ch
 iceguides.ch
 icehead.ch
 icehockey-ai.ch
@@ -1897,6 +1898,7 @@ icmp.ch
 icmpartners.ch
 icms-client-staging.ch
 icms-iweb-staging.ch
+icms.ch
 icmsa.ch
 icmsbasel.ch
 icmss.ch
@@ -2505,6 +2507,7 @@ ict-advisor.ch
 ict-ag.ch
 ict-agenda.ch
 ict-ai.ch
+ict-akademie.ch
 ict-alert.ch
 ict-am-puls-der-zeit.ch
 ict-am.ch
@@ -2554,6 +2557,7 @@ ict-berufsbildungaargau.ch
 ict-berufsbildungscenter-ag.ch
 ict-berufsbildungscenter.ch
 ict-beschaffung.ch
+ict-bildung.ch
 ict-blj.ch
 ict-brevet.ch
 ict-brogna.ch
@@ -2653,6 +2657,7 @@ ict-junior.ch
 ict-keller.ch
 ict-kmu.ch
 ict-kompass.ch
+ict-kompetenz.ch
 ict-kompetenzen.ch
 ict-konferenz.ch
 ict-konzept-kmu.ch
@@ -2665,6 +2670,9 @@ ict-learnfactory.ch
 ict-learnhub.ch
 ict-legal.ch
 ict-lehre.ch
+ict-lernen.ch
+ict-lernportal.ch
+ict-lernwelt.ch
 ict-link.ch
 ict-logistics.ch
 ict-lostanco.ch
@@ -2685,7 +2693,12 @@ ict-michels.ch
 ict-migrants-plattform.ch
 ict-migrants.ch
 ict-modellvertraege.ch
+ict-modulcenter.ch
 ict-module.ch
+ict-modulhub.ch
+ict-modulplattform.ch
+ict-modulportal.ch
+ict-modulwelt.ch
 ict-moodle.ch
 ict-mstahl.ch
 ict-net.ch
@@ -2699,6 +2712,7 @@ ict-oberwallis.ch
 ict-olten.ch
 ict-on.ch
 ict-onecloud.ch
+ict-onlineschule.ch
 ict-orchestrator.ch
 ict-ordner.ch
 ict-outsourcing.ch
@@ -2791,6 +2805,7 @@ ict-weiterbildung.ch
 ict-werk.ch
 ict-werkstatt.ch
 ict-wiki.ch
+ict-wissen.ch
 ict-worb.ch
 ict-works.ch
 ict-world.ch

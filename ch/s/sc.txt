@@ -316,6 +316,7 @@ sc4u.ch
 sc79.ch
 sc88.ch
 sc9.ch
+sca-cb.ch
 sca-computer.ch
 sca-daecher.ch
 sca-handel.ch
@@ -2045,7 +2046,6 @@ scenemobile.ch
 sceneproject.ch
 sceneremorque.ch
 scenergie.ch
-scenergy.ch
 sceneromande.ch
 scenery.ch
 sceneryhunter.ch
@@ -3250,8 +3250,13 @@ schaer-coaching.ch
 schaer-consulting.ch
 schaer-cruise.ch
 schaer-design.ch
+schaer-designagentur.ch
+schaer-designstudio.ch
 schaer-digital.ch
+schaer-digitalagentur.ch
 schaer-digitaldesign.ch
+schaer-digitalkonzept.ch
+schaer-digitalpartner.ch
 schaer-digitalstudio.ch
 schaer-egli.ch
 schaer-elektro.ch
@@ -3305,10 +3310,18 @@ schaer-trojahn.ch
 schaer-tuning.ch
 schaer-web.ch
 schaer-webagentur.ch
+schaer-webauftritt.ch
+schaer-webberatung.ch
 schaer-webdesign.ch
 schaer-webdesigns.ch
 schaer-webdesignstudio.ch
+schaer-webentwicklung.ch
+schaer-webgestaltung.ch
+schaer-webkonzept.ch
 schaer-webmedia.ch
+schaer-webpartner.ch
+schaer-webprojekte.ch
+schaer-webservice.ch
 schaer-websites.ch
 schaer-websolution.ch
 schaer-websolutions.ch
@@ -5514,7 +5527,6 @@ schauspieler-agentur.ch
 schauspieler-ersatz.ch
 schauspieler-werden.ch
 schauspieler.ch
-schauspielerei.ch
 schauspielerersatz.ch
 schauspielerfotos.ch
 schauspielerin-werden.ch
@@ -6716,6 +6728,7 @@ schenkeurope.ch
 schenkfamily-wine.ch
 schenkfamily.ch
 schenkfamilywine.ch
+schenkfee.ch
 schenkgarten.ch
 schenkgartenbau.ch
 schenkgenuss.ch
@@ -7275,7 +7288,6 @@ scheuingsport.ch
 scheuleu.ch
 scheumann.ch
 scheune-am-bach.ch
-scheune-willisau.ch
 scheune.ch
 scheune77.ch
 scheuneambach.ch
@@ -9674,7 +9686,6 @@ schlafkomfort.ch
 schlafkompass.ch
 schlafkraft.ch
 schlafkrankheit.ch
-schlafkultur.ch
 schlaflabor-basel.ch
 schlaflabor-bern.ch
 schlaflabor-fluntern.ch
@@ -10232,6 +10243,7 @@ schlagzeilengenerator.ch
 schlagzeilenroulette.ch
 schlagzeug-im-schlagzeug.ch
 schlagzeug-miete.ch
+schlagzeug-mieten.ch
 schlagzeug-schule.ch
 schlagzeug-shop.ch
 schlagzeug-unterricht-basel.ch
@@ -10817,7 +10829,6 @@ schleifpunkt.ch
 schleifring.ch
 schleifringe.ch
 schleifringuebertrager.ch
-schleifroboter.ch
 schleifscheibe.ch
 schleifscheiben.ch
 schleifservice-affoltern.ch
@@ -13953,6 +13964,7 @@ schmid-weinbau.ch
 schmid-werk.ch
 schmid-werren.ch
 schmid-wolf.ch
+schmid-workwear.ch
 schmid-zehntner.ch
 schmid-zimmermann.ch
 schmid-zioerjen-arch.ch
@@ -14563,6 +14575,7 @@ schmidwillisch.ch
 schmidwoernerstiftung.ch
 schmidwohnen.ch
 schmidwolf.ch
+schmidworkwear.ch
 schmidwuerth.ch
 schmidy.ch
 schmidzurbuchen.ch
@@ -17816,6 +17829,7 @@ schnuck.ch
 schnuckelig.ch
 schnucki.ch
 schnuckzilla.ch
+schnuddel.ch
 schnuddergoofa.ch
 schnuderbeerischniffer.ch
 schnuderbueb.ch
@@ -21570,7 +21584,6 @@ schreinerei-hartmann.ch
 schreinerei-hasler.ch
 schreinerei-hauser.ch
 schreinerei-hefti.ch
-schreinerei-heimberg.ch
 schreinerei-heiniger.ch
 schreinerei-heinz-egger.ch
 schreinerei-held.ch
@@ -21691,7 +21704,6 @@ schreinerei-leuthold.ch
 schreinerei-leuzinger.ch
 schreinerei-lienhard.ch
 schreinerei-liestal.ch
-schreinerei-linder.ch
 schreinerei-linderag.ch
 schreinerei-lipp.ch
 schreinerei-livero.ch
@@ -21883,7 +21895,6 @@ schreinerei-stathis.ch
 schreinerei-staub.ch
 schreinerei-staufen.ch
 schreinerei-stauffer.ch
-schreinerei-steffisburg.ch
 schreinerei-steiner.ch
 schreinerei-stephan-heller.ch
 schreinerei-steuri.ch
@@ -22037,6 +22048,7 @@ schreinereielsener.ch
 schreinereien.ch
 schreinereifarner.ch
 schreinereifederer.ch
+schreinereiferrier.ch
 schreinereifischer.ch
 schreinereiflury.ch
 schreinereifrauenfeld.ch
@@ -22282,7 +22294,6 @@ schreinermeisterschaften.ch
 schreinerming.ch
 schreinermobil.ch
 schreinermoebel.ch
-schreinermontage.ch
 schreinermontagen-ammann.ch
 schreinermontagen-herisau.ch
 schreinermontagen.ch
@@ -23947,7 +23958,6 @@ schuhkultur.ch
 schuhladen.ch
 schuhlaeden.ch
 schuhlager.ch
-schuhland.ch
 schuhloeffel.ch
 schuhltheks.ch
 schuhlwerk.ch
@@ -27902,6 +27912,7 @@ schw4a.ch
 schw4lm.ch
 schwa-medico.ch
 schwa.ch
+schwaaaaanz.ch
 schwaaab.ch
 schwaab.ch
 schwaar-ag.ch
@@ -29571,7 +29582,6 @@ schweiz-caffe-tostini.ch
 schweiz-caffetostini.ch
 schweiz-casino-online.ch
 schweiz-casino.ch
-schweiz-casinos.ch
 schweiz-cbd.ch
 schweiz-china.ch
 schweiz-chirophonetik.ch
@@ -29686,7 +29696,6 @@ schweiz-information.ch
 schweiz-inkasso.ch
 schweiz-insektenschutz.ch
 schweiz-inserat.ch
-schweiz-inserate.ch
 schweiz-inside.ch
 schweiz-insights.ch
 schweiz-interaktiv.ch
@@ -29817,7 +29826,6 @@ schweiz-reisen.ch
 schweiz-reiseservice.ch
 schweiz-relief.ch
 schweiz-rente.ch
-schweiz-report.ch
 schweiz-royal.ch
 schweiz-rundfahrt.ch
 schweiz-russland.ch
@@ -30027,7 +30035,6 @@ schweizcasino24.ch
 schweizcasinohub.ch
 schweizcasinolegal.ch
 schweizcasinoonline.ch
-schweizcasinos.ch
 schweizcasinosonline.ch
 schweizcbd.ch
 schweizchain.ch
@@ -30097,7 +30104,6 @@ schweizer-altholz.ch
 schweizer-anwaelte.ch
 schweizer-anwalt.ch
 schweizer-anzeiger.ch
-schweizer-apotheke.ch
 schweizer-aquakultur.ch
 schweizer-arbeit-in-balance.ch
 schweizer-arbeitsrecht.ch
@@ -30691,7 +30697,6 @@ schweizer-kosmetik.ch
 schweizer-kostbarkeit.ch
 schweizer-kraeuter.ch
 schweizer-krankenkasse-finden.ch
-schweizer-krankenkasse.ch
 schweizer-krankenkassen.ch
 schweizer-krankenkassenvergleich.ch
 schweizer-kredit.ch
@@ -31663,7 +31668,6 @@ schweizerfakten.ch
 schweizerfamilie-community.ch
 schweizerfamilie-reisen.ch
 schweizerfamilie.ch
-schweizerfamilien.ch
 schweizerfamilienblogs.ch
 schweizerfamilienversicherung.ch
 schweizerfamily.ch
@@ -34520,7 +34524,6 @@ schwitter-automotive.ch
 schwitter-bau.ch
 schwitter-coaching.ch
 schwitter-consulting.ch
-schwitter-fahrschule.ch
 schwitter-fenster.ch
 schwitter-partner.ch
 schwitter-schreinerei.ch
@@ -35619,6 +35622,7 @@ scipfoundation.ch
 scipgroup.ch
 sciphered.ch
 scipio.ch
+scipium.ch
 scipod.ch
 scipp.ch
 scipress.ch
@@ -38038,7 +38042,6 @@ scta.ch
 sctambospluegen.ch
 sctannberg.ch
 sctb.ch
-sctc.ch
 sctcc.ch
 sctdr.ch
 scte.ch
