@@ -54,7 +54,6 @@ ac-con.ch
 ac-connect.ch
 ac-conseils.ch
 ac-constantine.ch
-ac-construction.ch
 ac-consulting.ch
 ac-control.ch
 ac-controle.ch
@@ -4041,7 +4040,6 @@ ackercoach.ch
 ackeret-ag.ch
 ackeret-bau.ch
 ackeret-garden.ch
-ackeret-law.ch
 ackeret-polo.ch
 ackeret.ch
 ackerettim.ch
@@ -4348,6 +4346,7 @@ acm-system.ch
 acm-systemtechnik-ag.ch
 acm-systemtechnik.ch
 acm-tech.ch
+acm-vs.ch
 acm.ch
 acma.ch
 acmaechlerag.ch
@@ -4786,7 +4785,6 @@ acostaramon.ch
 acota.ch
 acote-motiers.ch
 acote-paris.ch
-acote.ch
 acote20.ch
 acotec.ch
 acotech.ch
@@ -6843,6 +6841,7 @@ activeindustry.ch
 activeinference.ch
 activeinfo.ch
 activeintegration.ch
+activeinterfaces.ch
 activeinternational.ch
 activeip.ch
 activeit.ch

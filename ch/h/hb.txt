@@ -87,6 +87,7 @@ hb-pictures.ch
 hb-plast.ch
 hb-plus.ch
 hb-pm.ch
+hb-ppj.ch
 hb-profil.ch
 hb-psb.ch
 hb-psy.ch
@@ -252,7 +253,6 @@ hb9dsd.ch
 hb9dsf.ch
 hb9dtk.ch
 hb9dun.ch
-hb9dur.ch
 hb9dut.ch
 hb9dva.ch
 hb9dwd.ch
@@ -967,6 +967,7 @@ hbplogistik.ch
 hbplus.ch
 hbplw.ch
 hbpm.ch
+hbppj.ch
 hbpqg.ch
 hbpraxis-coaching.ch
 hbpremium.ch

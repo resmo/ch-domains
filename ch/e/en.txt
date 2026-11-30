@@ -127,7 +127,6 @@ en-un-mot.ch
 en-vacances.ch
 en-vadrouille.ch
 en-value.ch
-en-vedette.ch
 en-vente.ch
 en-verre.ch
 en-via.ch
@@ -3080,7 +3079,6 @@ energiedach.ch
 energiedashboard.ch
 energiedat.ch
 energiedaten.ch
-energiedatenbank.ch
 energiedatenmanagement.ch
 energiedatenmonitoring.ch
 energiedavos.ch
@@ -3750,6 +3748,7 @@ energieshop.ch
 energieshopbyraquel.ch
 energieshow.ch
 energiesiegel.ch
+energiesienne.ch
 energiesimplon.ch
 energiesk.ch
 energieskipper.ch
@@ -4924,6 +4923,7 @@ energytoday.ch
 energytoffee.ch
 energytoffees.ch
 energytogo.ch
+energytool.ch
 energytools.ch
 energytower.ch
 energytowers.ch
@@ -10750,6 +10750,7 @@ entsorgung-preise.ch
 entsorgung-pro.ch
 entsorgung-profi.ch
 entsorgung-profis.ch
+entsorgung-raeumung.ch
 entsorgung-rapperswil.ch
 entsorgung-recycling.ch
 entsorgung-reinigung.ch
