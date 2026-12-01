@@ -553,6 +553,7 @@ dynamics-pos.ch
 dynamics-rms.ch
 dynamics-solution.ch
 dynamics-sprint.ch
+dynamics-tax.ch
 dynamics-treuhand.ch
 dynamics-webshop.ch
 dynamics-zone.ch
@@ -601,6 +602,7 @@ dynamicsproductinsights.ch
 dynamicsresearch.ch
 dynamicssprint.ch
 dynamicssupplychainmanagement.ch
+dynamicstax.ch
 dynamicsteel.ch
 dynamicstore.ch
 dynamicstudio.ch
@@ -662,6 +664,7 @@ dynamis-holding.ch
 dynamis-naturheilpraxis.ch
 dynamis-pension.ch
 dynamis-recruiting.ch
+dynamis-tax.ch
 dynamis-treuhand.ch
 dynamis-zentrum.ch
 dynamis.ch
@@ -669,12 +672,14 @@ dynamisag.ch
 dynamisan.ch
 dynamisch-reiten.ch
 dynamischbewegen.ch
+dynamische-netztarife.ch
 dynamische-pdf-formulare.ch
 dynamische-seelen-aufstellung.ch
 dynamische-sicherheit.ch
 dynamische-stille.ch
 dynamische-stromtarife.ch
 dynamische-tarife.ch
+dynamischer-stromtarif.ch
 dynamischerglaube.ch
 dynamisches-reiten.ch
 dynamischeslicht.ch
@@ -1052,7 +1057,6 @@ dys.ch
 dysa.ch
 dysana.ch
 dysbalance.ch
-dysbiosis.ch
 dysbox.ch
 dysbox04.ch
 dyscalculia.ch

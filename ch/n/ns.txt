@@ -295,6 +295,7 @@ ns.isitconseils.ch
 ns.iteconomy.ch
 ns.itris.ch
 ns.itu.ch
+ns.itzug.ch
 ns.jacquespiller.ch
 ns.jjcr.ch
 ns.joie-shop.ch
@@ -966,7 +967,6 @@ ns1.bbzwinf.ch
 ns1.bc-net.ch
 ns1.bcts.ch
 ns1.bcv.ch
-ns1.bcws.ch
 ns1.be-hosted.ch
 ns1.be-source-it.ch
 ns1.be-source.ch
@@ -1947,8 +1947,6 @@ ns1.help-point.ch
 ns1.help144.ch
 ns1.helsana.ch
 ns1.helvamail.ch
-ns1.helvetiprint3d.ch
-ns1.helvitiprint3d.ch
 ns1.henryw.ch
 ns1.herisau-internet.ch
 ns1.herzogdemeuron.ch
@@ -3373,6 +3371,7 @@ ns1.spahan.ch
 ns1.spanischlernen.ch
 ns1.speakeron.ch
 ns1.speeddns.ch
+ns1.speedhost.ch
 ns1.speedhosting.ch
 ns1.spendenseite.ch
 ns1.spiderfrog.ch
@@ -3630,7 +3629,6 @@ ns1.tvwiedikon.ch
 ns1.twanda-hosting.ch
 ns1.twobit.ch
 ns1.txtd.ch
-ns1.typescript.ch
 ns1.u-s-p.ch
 ns1.uelihost.ch
 ns1.uex.ch
@@ -4270,7 +4268,6 @@ ns2.bbconsulting.ch
 ns2.bc-net.ch
 ns2.bcts.ch
 ns2.bcv.ch
-ns2.bcws.ch
 ns2.be-source-it.ch
 ns2.be-source.ch
 ns2.be.ch
@@ -5215,8 +5212,6 @@ ns2.help-point.ch
 ns2.help144.ch
 ns2.helsana.ch
 ns2.helvamail.ch
-ns2.helvetiprint3d.ch
-ns2.helvitiprint3d.ch
 ns2.henryw.ch
 ns2.herisau-internet.ch
 ns2.hess-treuhand.ch
@@ -6580,6 +6575,7 @@ ns2.space-web.ch
 ns2.spahan.ch
 ns2.speakeron.ch
 ns2.speeddns.ch
+ns2.speedhost.ch
 ns2.speedhosting.ch
 ns2.spendenseite.ch
 ns2.spiderfrog.ch
@@ -6832,7 +6828,6 @@ ns2.turbobit.ch
 ns2.twanda-hosting.ch
 ns2.twobit.ch
 ns2.txtd.ch
-ns2.typescript.ch
 ns2.u-blox.ch
 ns2.u-s-p.ch
 ns2.uelihost.ch
@@ -7184,7 +7179,6 @@ ns3.agox.ch
 ns3.ahammer.ch
 ns3.ahosting.ch
 ns3.aidns.ch
-ns3.aiei.ch
 ns3.alfahost.ch
 ns3.alimpex.ch
 ns3.alixon.ch

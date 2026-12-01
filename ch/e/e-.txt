@@ -1170,7 +1170,6 @@ e-franken.ch
 e-fraud.ch
 e-freight.ch
 e-fribourg.ch
-e-frischend.ch
 e-frist.ch
 e-fristen.ch
 e-fs.ch
@@ -1235,8 +1234,11 @@ e-general.ch
 e-generalversammlung.ch
 e-generation.ch
 e-geneve.ch
+e-geo-portal.ch
+e-geo-sg.ch
 e-geom.ch
 e-georges.ch
+e-geosg.ch
 e-gerber.ch
 e-gericht.ch
 e-geschaeftsbericht.ch
@@ -1491,7 +1493,6 @@ e-interiordesign.ch
 e-international.ch
 e-internet.ch
 e-interviews.ch
-e-investing.ch
 e-invivo.ch
 e-invoice.ch
 e-invoicing.ch
@@ -1903,6 +1904,7 @@ e-medicus.ch
 e-medien.ch
 e-medienhaus.ch
 e-medika.ch
+e-medikation.ch
 e-mediplan.ch
 e-mediserv.ch
 e-medisupport.ch

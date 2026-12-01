@@ -384,7 +384,6 @@ my-creature.ch
 my-credentials.ch
 my-credit.ch
 my-credo.ch
-my-crem.ch
 my-creux-du-van.ch
 my-crew.ch
 my-crowd.ch
@@ -796,6 +795,7 @@ my-helper.ch
 my-helsana.ch
 my-helvetia.ch
 my-henri.ch
+my-henry.ch
 my-herba.ch
 my-hermes.ch
 my-hike.ch
@@ -2776,7 +2776,6 @@ mybeglaubigung.ch
 mybehaviour.ch
 mybeistand.ch
 mybeldi.ch
-mybell.ch
 mybella.ch
 mybellinzona.ch
 mybells.ch
@@ -2957,7 +2956,6 @@ mybite.ch
 mybits.ch
 mybiwak.ch
 mybiz.ch
-mybizbox.ch
 mybizcloud.ch
 mybizz.ch
 mybkb.ch
@@ -3824,7 +3822,6 @@ mycloudbox.ch
 mycloudhost.ch
 mycloudin.ch
 mycloudkitchen.ch
-mycloudlab.ch
 mycloudmail.ch
 mycloudname.ch
 mycloudnet.ch
@@ -5820,7 +5817,6 @@ myglowbook.ch
 myglowlab.ch
 myglowy.ch
 myglowz.ch
-myglutenfree.ch
 myglutz.ch
 mygmail.ch
 mygmg.ch
@@ -6298,6 +6294,7 @@ myhome.ch
 myhome24.ch
 myhome360.ch
 myhomeaddict.ch
+myhomeangel.ch
 myhomebar.ch
 myhomebase24.ch
 myhomebeauty.ch
@@ -6357,6 +6354,7 @@ myhomeworkout.ch
 myhomex.ch
 myhomexl.ch
 myhomezrh.ch
+myhomi.ch
 myhomie.ch
 myhomies.ch
 myhomlab.ch
@@ -6435,7 +6433,6 @@ myhours.ch
 myhouse-fondation.ch
 myhouse-holding.ch
 myhouse-somaini.ch
-myhouse.ch
 myhouse1.ch
 myhouse8913.ch
 myhouseboat.ch
@@ -6567,6 +6564,7 @@ myimmobilia.ch
 myimmobilie.ch
 myimmobilien.ch
 myimmobilienag.ch
+myimmobilier.ch
 myimmobilis.ch
 myimmocenter.ch
 myimmodeal.ch
@@ -7703,6 +7701,7 @@ mymagic.ch
 mymagicalenergy.ch
 mymagicapp.ch
 mymagicblue.ch
+mymagicland.ch
 mymagicmemory.ch
 mymagicmoment.ch
 mymagicmoments.ch
@@ -7874,7 +7873,6 @@ mymeditrade.ch
 mymedium.ch
 mymedjob.ch
 mymedplan.ch
-mymeds.ch
 mymedstore.ch
 mymedstoreonline.ch
 mymedworld.ch
@@ -8358,7 +8356,6 @@ mynode.ch
 mynodes.ch
 mynoflen.ch
 mynois.ch
-mynokia.ch
 mynolia.ch
 mynomi.ch
 mynona.ch
@@ -9299,7 +9296,6 @@ mypoo.ch
 mypool.ch
 mypop.ch
 mypopcorn.ch
-mypopup.ch
 mypopupshop.ch
 mypor.ch
 myporn.ch
@@ -9693,7 +9689,6 @@ myrealhideaway.ch
 myreality.ch
 myrealm.ch
 myrealment.ch
-myrealself.ch
 myrealsport.ch
 myrealtor.ch
 myrealwatch.ch
@@ -10296,7 +10291,6 @@ myscrabble.ch
 myscrat.ch
 myscreen.ch
 myscreeningtest.ch
-myscreenprotector.ch
 myscrilla.ch
 myscripting.ch
 myscriptum.ch
@@ -11547,6 +11541,8 @@ myswissjob24.ch
 myswissjourney.ch
 myswisskeeper.ch
 myswisski.ch
+myswissking.ch
+myswisskings.ch
 myswisskiss.ch
 myswissknife.ch
 myswisslab.ch
@@ -11779,6 +11775,7 @@ mytaxiphone.ch
 mytaxiphonegeneve.ch
 mytaxiphonelausanne.ch
 mytaxiphonepub.ch
+mytaxis.ch
 mytaxiservice.ch
 mytaxme.ch
 mytaxonline.ch

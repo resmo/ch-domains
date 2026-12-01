@@ -66,7 +66,6 @@
 3d-colordruck.ch
 3d-comic.ch
 3d-competence.ch
-3d-concept-vision.ch
 3d-concept.ch
 3d-conception.ch
 3d-configurator.ch
@@ -98,6 +97,7 @@
 3d-display.ch
 3d-displays.ch
 3d-dokumentation.ch
+3d-download.ch
 3d-druck-academy.ch
 3d-druck-adressbuch.ch
 3d-druck-adressen.ch
@@ -429,7 +429,6 @@
 3d-signaletik.ch
 3d-silicone.ch
 3d-simulation.ch
-3d-sls.ch
 3d-smily.ch
 3d-software.ch
 3d-solidmake.ch
@@ -675,6 +674,7 @@
 3ddoc.ch
 3ddocio.ch
 3ddocsio.ch
+3ddownload.ch
 3ddruck-baselland.ch
 3ddruck-designs.ch
 3ddruck-gasel.ch
