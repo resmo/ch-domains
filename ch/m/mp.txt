@@ -321,7 +321,6 @@ mpc-grinding.ch
 mpc-gusset-1.ch
 mpc-gusset.ch
 mpc-lausanne.ch
-mpc-lozana.ch
 mpc-margueron.ch
 mpc-online.ch
 mpc-sg.ch
@@ -475,11 +474,13 @@ mpfussballcamp.ch
 mpfxlr8.ch
 mpg-automation.ch
 mpg-chv.ch
+mpg-frng.ch
 mpg-ftp.ch
 mpg-gvdn.ch
 mpg-holding.ch
 mpg-inc.ch
 mpg-mat.ch
+mpg-mdt.ch
 mpg-pm.ch
 mpg.ch
 mpg100eme.ch

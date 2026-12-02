@@ -184,7 +184,6 @@ nchain-event.ch
 nchain-identity.ch
 nchain-proof.ch
 nchain-sign.ch
-nchain.ch
 nchainevent.ch
 nchainidentity.ch
 nchainplatform.ch
