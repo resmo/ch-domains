@@ -571,7 +571,6 @@ dns1.ewcsdns.ch
 dns1.ewdns.ch
 dns1.ewpoc.ch
 dns1.ewtestdns.ch
-dns1.exigo-cloud.ch
 dns1.exigo.ch
 dns1.fenaco.ch
 dns1.firestarter.ch
@@ -849,7 +848,6 @@ dns2.ewcsdns.ch
 dns2.ewdns.ch
 dns2.ewpoc.ch
 dns2.ewtestdns.ch
-dns2.exigo-cloud.ch
 dns2.exigo.ch
 dns2.fenaco.ch
 dns2.firestarter.ch
@@ -1109,7 +1107,6 @@ dns3.titelseite.ch
 dns3.trendhosting-net.ch
 dns3.ungleich.ch
 dns3.unterrichtsmedien.ch
-dns3.utopix.ch
 dns3.veon.ch
 dns3.vsnet.ch
 dns3.vsweb.ch
@@ -1138,7 +1135,6 @@ dns4.scit.ch
 dns4.symmetric.ch
 dns4.titelseite.ch
 dns4.unterrichtsmedien.ch
-dns4.utopix.ch
 dns4.veon.ch
 dns4.vsnet.ch
 dns4.watson.ch
@@ -1288,6 +1284,7 @@ dnu.ch
 dnug-bern.ch
 dnukz.ch
 dnumilorg.ch
+dnutrition.ch
 dnv-gl.ch
 dnv-immobilier.ch
 dnv.ch
