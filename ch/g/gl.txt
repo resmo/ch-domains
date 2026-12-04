@@ -3312,7 +3312,6 @@ gleis11.ch
 gleis13.ch
 gleis14.ch
 gleis15.ch
-gleis153.ch
 gleis161.ch
 gleis18.ch
 gleis1zofingen-zofingen.ch
@@ -3338,6 +3337,7 @@ gleis7restaurant.ch
 gleis8.ch
 gleis9.ch
 gleis934.ch
+gleisa.ch
 gleisag.ch
 gleisarbeiten.ch
 gleisarbeitsbuehnen.ch
@@ -5671,7 +5671,11 @@ globecroqueurs.ch
 globediscover.ch
 globediver.ch
 globedry.ch
+globegarden-familien.ch
+globegarden-info.ch
+globegarden-kita.ch
 globegarden.ch
+globegardenchildcare.ch
 globegliders.ch
 globego.ch
 globegoods.ch
@@ -7383,7 +7387,6 @@ glueckmitdemwetter.ch
 glueckmotors.ch
 glueckoer.ch
 gluecks-atelier.ch
-gluecks-barometer.ch
 gluecks-bringer.ch
 gluecks-buero.ch
 gluecks-buex.ch
@@ -7427,7 +7430,6 @@ gluecksbaer.ch
 gluecksbaerchis.ch
 gluecksbaerli.ch
 gluecksbank.ch
-gluecksbarometer.ch
 gluecksbaukasten.ch
 gluecksbaum.ch
 gluecksbengel.ch

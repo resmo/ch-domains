@@ -417,7 +417,6 @@ ns.servergames.ch
 ns.shfrey.ch
 ns.siamsuisse.ch
 ns.sichtfeld.ch
-ns.silvia-harnisch.ch
 ns.simmcomm.ch
 ns.simon-stucki.ch
 ns.sionix.ch
@@ -2327,7 +2326,6 @@ ns1.la-statistica-conta.ch
 ns1.la-statistique-compte.ch
 ns1.lab6.ch
 ns1.labns.ch
-ns1.labo-pellaton.ch
 ns1.lagirizza.ch
 ns1.lagirra.ch
 ns1.lakenet.ch
@@ -2707,7 +2705,6 @@ ns1.newsroom-magazin.ch
 ns1.nexanet.ch
 ns1.nexe.ch
 ns1.nexgate.ch
-ns1.nfcinside.ch
 ns1.nicliotta-hosting.ch
 ns1.nigam.ch
 ns1.nik-domain.ch
@@ -3639,6 +3636,7 @@ ns1.uhosting.ch
 ns1.uhot.ch
 ns1.ultraspeed.ch
 ns1.umf.ch
+ns1.unbekannte-schweiz.ch
 ns1.unibe.ch
 ns1.unil.ch
 ns1.unique-hosting.ch
@@ -5021,7 +5019,6 @@ ns2.freewifi.ch
 ns2.freiberger-pferde.ch
 ns2.freiheitundliebe.ch
 ns2.frequency.ch
-ns2.fretcom.ch
 ns2.frey-net.ch
 ns2.fricktalhosting.ch
 ns2.fricode-developpement.ch
@@ -5578,7 +5575,6 @@ ns2.la-paella.ch
 ns2.la-statistica-conta.ch
 ns2.la-statistique-compte.ch
 ns2.labns.ch
-ns2.labo-pellaton.ch
 ns2.lakenet.ch
 ns2.lamatouren.ch
 ns2.lamenuiseriegenevoise.ch
@@ -5931,7 +5927,6 @@ ns2.newsroom-magazin.ch
 ns2.nexanet.ch
 ns2.nexe.ch
 ns2.nexgate.ch
-ns2.nfcinside.ch
 ns2.nicliotta-hosting.ch
 ns2.nik-domain.ch
 ns2.nipponpoke.ch
@@ -6506,7 +6501,6 @@ ns2.sigkill.ch
 ns2.sigmacare.ch
 ns2.siin.ch
 ns2.sikom.ch
-ns2.silvia-harnisch.ch
 ns2.silvis-dollhouse-land.ch
 ns2.simmcomm.ch
 ns2.simnic68.ch
@@ -6837,6 +6831,7 @@ ns2.uhosting.ch
 ns2.uhot.ch
 ns2.ultraspeed.ch
 ns2.umf.ch
+ns2.unbekannte-schweiz.ch
 ns2.unibe.ch
 ns2.unil.ch
 ns2.unique-hosting.ch

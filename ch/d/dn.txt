@@ -605,7 +605,6 @@ dns1.hostworkzone.ch
 dns1.hsc-informatik.ch
 dns1.i-web.ch
 dns1.icinternet.ch
-dns1.ims.ch
 dns1.imvnet.ch
 dns1.in4u.ch
 dns1.indiecloud.ch
@@ -883,7 +882,6 @@ dns2.hostmax.ch
 dns2.hsc-informatik.ch
 dns2.icinternet.ch
 dns2.immotools.ch
-dns2.ims.ch
 dns2.imvnet.ch
 dns2.indiecloud.ch
 dns2.infoform.ch

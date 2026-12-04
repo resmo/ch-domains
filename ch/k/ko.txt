@@ -561,8 +561,6 @@ koch-holzhandwerk.ch
 koch-hs.ch
 koch-immo.ch
 koch-immobilien.ch
-koch-industrieboden.ch
-koch-industrieboeden.ch
 koch-ing.ch
 koch-innenarchitektur.ch
 koch-insel.ch
@@ -940,8 +938,6 @@ kochholzbau.ch
 kochhut.ch
 kochideen.ch
 kochimmo.ch
-kochindustrieboden.ch
-kochindustrieboeden.ch
 kochinfo.ch
 koching.ch
 kochinsel.ch
@@ -960,6 +956,7 @@ kochkeramik.ch
 kochkita.ch
 kochklub-knaller.ch
 kochklub-lucullus.ch
+kochklub-pfefferkorn.ch
 kochklub.ch
 kochklubkurios.ch
 kochko.ch
@@ -3214,6 +3211,7 @@ kokopeli.ch
 kokopelli-art.ch
 kokopelli.ch
 kokora.ch
+kokori.ch
 kokoro-akademie.ch
 kokoro-do.ch
 kokoro-massage.ch
@@ -3380,6 +3378,7 @@ kolb-rahmenbau.ch
 kolb-ruegg.ch
 kolb-schreinermontagen.ch
 kolb-stallbau.ch
+kolb-systec.ch
 kolb-treuhand.ch
 kolb-umzug.ch
 kolb-vieli.ch
@@ -5719,6 +5718,7 @@ komplementa-gmbh.ch
 komplementa.ch
 komplementaer-craniosacral.ch
 komplementaer-imzentrum.ch
+komplementaer-kompass.ch
 komplementaer-medizin.ch
 komplementaer-therapeutin.ch
 komplementaer-therapie.ch
@@ -7160,6 +7160,8 @@ konservatorin.ch
 konservatorium.ch
 konserve.ch
 konserven.ch
+konservendose.ch
+konservendosen.ch
 konserveria.ch
 konservi-seon.ch
 konservi.ch
@@ -10813,6 +10815,7 @@ kosmetikcentrumzug.ch
 kosmetikcharme.ch
 kosmetikchirurgie.ch
 kosmetikdeluxe.ch
+kosmetikdepot.ch
 kosmetikdermacare.ch
 kosmetikdirekt.ch
 kosmetikdozent.ch
@@ -11215,7 +11218,6 @@ kosmioesch.ch
 kosmiq.ch
 kosmira.ch
 kosmis.ch
-kosmische-harmonie.ch
 kosmische-strahlen.ch
 kosmischefamilie.ch
 kosmischegesundheit.ch

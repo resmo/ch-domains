@@ -1816,6 +1816,7 @@ pickr.ch
 pickrecords.ch
 picks.ch
 picksea.ch
+pickseme.ch
 pickshop.ch
 pickside.ch
 pickswiss.ch
@@ -1857,6 +1858,7 @@ pickupgo.ch
 pickupmatte.ch
 pickupme.ch
 pickupmycar.ch
+pickupmyline.ch
 pickuppizza.ch
 pickups.ch
 pickupschwader.ch
@@ -3800,6 +3802,7 @@ pikam.ch
 pikamana.ch
 pikami-siteclient.ch
 pikami.ch
+pikamobile.ch
 pikant.ch
 pikante-luzern.ch
 pikante.ch
@@ -6733,7 +6736,6 @@ pinkpike.ch
 pinkpineapple.ch
 pinkpizza.ch
 pinkplaza.ch
-pinkpoint.ch
 pinkpoker.ch
 pinkpona.ch
 pinkpony.ch
@@ -7085,6 +7087,7 @@ pinseleien.ch
 pinselfabrik.ch
 pinselfee.ch
 pinselgeschichten.ch
+pinseli.ch
 pinselinsel-truellikon.ch
 pinselinsel.ch
 pinselklinge.ch
@@ -7119,6 +7122,7 @@ pinselsurferin.ch
 pinseltanz.ch
 pinselundpapier.ch
 pinselwelt.ch
+pinselwerk.ch
 pinselzauber.ch
 pinselzauberei.ch
 pinsense.ch
@@ -10664,6 +10668,7 @@ pixury.ch
 pixus.ch
 pixvalo.ch
 pixvision.ch
+pixvo.ch
 pixvox.ch
 pixwall.ch
 pixwallprint.ch
@@ -11919,6 +11924,7 @@ pizzalovers.ch
 pizzalpina.ch
 pizzalu.ch
 pizzalucia.ch
+pizzaluigi.ch
 pizzaluna.ch
 pizzaluxor.ch
 pizzaluzern.ch
@@ -12126,6 +12132,7 @@ pizzariviera.ch
 pizzarivieradepuis1990-latour-de-peilz.ch
 pizzarkurier-imperium.ch
 pizzaro-pizza.ch
+pizzaro.ch
 pizzaroberto-stgallen.ch
 pizzaroberto.ch
 pizzarobertostgallen.ch
@@ -13061,7 +13068,6 @@ pizzola.ch
 pizzolante.ch
 pizzolato.ch
 pizzolla.ch
-pizzolon-assurances.ch
 pizzolotto.ch
 pizzora.ch
 pizzorin.ch
