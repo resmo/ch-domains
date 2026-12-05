@@ -51,7 +51,6 @@ ki-am-bau.ch
 ki-ambulanz.ch
 ki-an-beschriftungen.ch
 ki-an-liefersystem.ch
-ki-an-wald.ch
 ki-an.ch
 ki-analyse-schweiz.ch
 ki-analyse.ch
@@ -153,7 +152,9 @@ ki-bewerbungsschreiben.ch
 ki-bewertung.ch
 ki-bier.ch
 ki-bike.ch
+ki-bild24.ch
 ki-bilder-erstellen.ch
+ki-bilder24.ch
 ki-bilderservice.ch
 ki-bildung.ch
 ki-bildungsinstitut.ch
@@ -858,7 +859,6 @@ ki-rechtsanwaelte.ch
 ki-rechtsanwalt.ch
 ki-rechtsauskunft.ch
 ki-rechtsberatung.ch
-ki-rechtsdienst.ch
 ki-rechtsexperten.ch
 ki-recruiting.ch
 ki-redaktor.ch
@@ -1355,6 +1355,7 @@ kiagents.ch
 kiagentswiss.ch
 kiagentur-zuerich.ch
 kiagentur.ch
+kiagenturen.ch
 kiagenturschweiz.ch
 kiagenturverzeichnis.ch
 kiagenturzuerich.ch
@@ -1628,6 +1629,7 @@ kiberatung-schweiz.ch
 kiberatung.ch
 kiberatungen.ch
 kiberatungkmu.ch
+kiberatungsvergleich.ch
 kiberegionhuttwil.ch
 kiberia.ch
 kibernai.ch
@@ -1908,6 +1910,7 @@ kickfilm.ch
 kickfit.ch
 kickflip.ch
 kickforkids.ch
+kickform.ch
 kickfoundation.ch
 kickfund.ch
 kickhit.ch

@@ -2907,6 +2907,7 @@ cendonat.ch
 cendoris.ch
 cendralis.ch
 cendrars-woelfli.ch
+cendree.ch
 cendrelune.ch
 cendres-et-metaux.ch
 cendres-metaux.ch
@@ -3315,7 +3316,6 @@ centigrade.ch
 centigrados.ch
 centil-europe.ch
 centillion.ch
-centime-climatique.ch
 centimeclimatique.ch
 centimeter.ch
 centimetergenau.ch
@@ -3354,6 +3354,7 @@ centolire.ch
 centonce.ch
 centonze-carrelage.ch
 centonze.ch
+centonzelegal.ch
 centopizza.ch
 centor.ch
 centorame.ch
@@ -4253,6 +4254,7 @@ centre-sportif-de-malley.ch
 centre-sportif-leysin.ch
 centre-sportif-malley.ch
 centre-sportif-rouelbeau.ch
+centre-sportif-verbier.ch
 centre-sporting.ch
 centre-sports-loisirs.ch
 centre-stprex.ch
@@ -4563,7 +4565,6 @@ centregrandirensemble.ch
 centregrimm.ch
 centregyneco.ch
 centregynecologierive.ch
-centregynecologique-nyon.ch
 centrehanchegenou.ch
 centrehd.ch
 centrehistoiredetre.ch
@@ -4630,6 +4631,8 @@ centrelesexplorateurs.ch
 centrelesressources.ch
 centrelestournesols.ch
 centrelingdao.ch
+centrelinghua.ch
+centrelingua.ch
 centrelinguistique.ch
 centrelitteratureenfance.ch
 centrelitteraturenfance.ch
@@ -6820,17 +6823,6 @@ certificat-vs.ch
 certificat.ch
 certificat2007.ch
 certificatdetravail.ch
-certificate-test-multi-deux-no-site.ch
-certificate-test-multi-deux-with-site.ch
-certificate-test-multi-trois-no-site.ch
-certificate-test-multi-trois-with-site.ch
-certificate-test-multi-un-no-site.ch
-certificate-test-multi-un-with-site.ch
-certificate-test-single-for-jelastic.ch
-certificate-test-single-no-site.ch
-certificate-test-single-with-site.ch
-certificate-test-wildcard-no-site.ch
-certificate-test-wildcard-with-site.ch
 certificate.ch
 certificate24.ch
 certificateclaim.ch
