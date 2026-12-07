@@ -723,7 +723,6 @@ ns1.80edays.ch
 ns1.911-motors.ch
 ns1.a-gov.ch
 ns1.a-la-ferme.ch
-ns1.a1-tec.ch
 ns1.a3bau.ch
 ns1.a3erlebnismanufaktur.ch
 ns1.a4agentur.ch
@@ -1993,6 +1992,7 @@ ns1.hostboutique.ch
 ns1.hostby.ch
 ns1.hostcloud.ch
 ns1.hostfactory.ch
+ns1.hostgalaxy.ch
 ns1.hostgarden.ch
 ns1.hosting-atprovider.ch
 ns1.hosting-horat.ch
@@ -2257,7 +2257,6 @@ ns1.key4you.ch
 ns1.keytransparency.ch
 ns1.kf-hosting.ch
 ns1.khi.ch
-ns1.kickstart.ch
 ns1.kidseasy.ch
 ns1.kiku.ch
 ns1.kinali.ch
@@ -2412,7 +2411,6 @@ ns1.lovanet.ch
 ns1.lovedns.ch
 ns1.lsne.ch
 ns1.lspd.ch
-ns1.lt7-lab.ch
 ns1.ltec.ch
 ns1.lu.ch
 ns1.luba-project.ch
@@ -4030,7 +4028,6 @@ ns2.8305.e-server.ch
 ns2.911-motors.ch
 ns2.a-gov.ch
 ns2.a-la-ferme.ch
-ns2.a1-tec.ch
 ns2.a4agentur.ch
 ns2.a4interactive.ch
 ns2.aare-ortho.ch
@@ -5249,6 +5246,7 @@ ns2.hostbott.ch
 ns2.hostboutique.ch
 ns2.hostby.ch
 ns2.hostcloud.ch
+ns2.hostgalaxy.ch
 ns2.hosting-atprovider.ch
 ns2.hosting-horat.ch
 ns2.hosting-power.ch
@@ -5512,7 +5510,6 @@ ns2.keytransparency.ch
 ns2.kf-hosting.ch
 ns2.kh.livsmart.ch
 ns2.khi.ch
-ns2.kickstart.ch
 ns2.kidseasy.ch
 ns2.kiku.ch
 ns2.kinali.ch
@@ -5658,7 +5655,6 @@ ns2.lovanet.ch
 ns2.lovedns.ch
 ns2.lsne.ch
 ns2.lspd.ch
-ns2.lt7-lab.ch
 ns2.ltec.ch
 ns2.lu.ch
 ns2.luba-project.ch
@@ -7452,6 +7448,7 @@ ns3.hgw-it.ch
 ns3.hiddenprimary.ch
 ns3.hildidns.ch
 ns3.holiness.ch
+ns3.hostgalaxy.ch
 ns3.hostgarden.ch
 ns3.hostghost.ch
 ns3.hosting-power.ch
@@ -8444,6 +8441,7 @@ nsconsultant.ch
 nsconsulting.ch
 nscorsi.ch
 nscp.ch
+nscreolab.ch
 nsctsacarrozzeria.ch
 nsd.brg.ch
 nsd.ch
