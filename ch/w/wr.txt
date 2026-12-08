@@ -48,7 +48,6 @@ wrap-around.ch
 wrap-art.ch
 wrap-arts.ch
 wrap-it.ch
-wrap-king.ch
 wrap-school.ch
 wrap-shop.ch
 wrap-universe.ch
@@ -373,6 +372,7 @@ wrong.ch
 wrongbit.ch
 wrongfriends.ch
 wrongsize.ch
+wrongway-game.ch
 wrongway.ch
 wronkids.ch
 wronline.ch

@@ -15,7 +15,9 @@ pv-barometer.ch
 pv-basel.ch
 pv-batterie.ch
 pv-begleiter.ch
+pv-ben.ch
 pv-bench.ch
+pv-benchmark.ch
 pv-berater-finden.ch
 pv-beratung-schweiz.ch
 pv-beratung.ch
@@ -63,6 +65,7 @@ pv-exklusiv.ch
 pv-experte.ch
 pv-experten.ch
 pv-expertisen.ch
+pv-experts.ch
 pv-fassade.ch
 pv-gmbh.ch
 pv-grenchen.ch
@@ -387,6 +390,7 @@ pvexpert.ch
 pvexperte.ch
 pvexperten.ch
 pvexpertisen.ch
+pvexperts.ch
 pvf.ch
 pvfc.ch
 pvfedpol-gpb.ch
