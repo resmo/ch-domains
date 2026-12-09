@@ -1,4 +1,3 @@
-ki-24.ch
 ki-4-kmu.ch
 ki-4kmu.ch
 ki-a-a-s.ch
@@ -233,7 +232,6 @@ ki-consulting-schweiz.ch
 ki-consulting-swiss.ch
 ki-consulting-zug.ch
 ki-consulting.ch
-ki-consulting24.ch
 ki-consultingagency.ch
 ki-content.ch
 ki-contor.ch
@@ -260,6 +258,7 @@ ki-design.ch
 ki-designcheck.ch
 ki-detector.ch
 ki-diagnose.ch
+ki-dialog.ch
 ki-didaktik.ch
 ki-digital-agentur.ch
 ki-digitalagentur.ch
@@ -309,6 +308,7 @@ ki-experimente.ch
 ki-expert.ch
 ki-experte.ch
 ki-experten-portal.ch
+ki-experten-schweiz.ch
 ki-experten.ch
 ki-expertenportal.ch
 ki-expertenschmiede.ch
@@ -497,6 +497,7 @@ ki-inserat.ch
 ki-inserate.ch
 ki-insider.ch
 ki-insights.ch
+ki-installateur.ch
 ki-institut-schweiz.ch
 ki-institut.ch
 ki-institute.ch
@@ -640,6 +641,7 @@ ki-makler.ch
 ki-management.ch
 ki-manager-ausbildung.ch
 ki-manager.ch
+ki-manual.ch
 ki-manufaktur.ch
 ki-markenprofil.ch
 ki-marketeers.ch
@@ -2041,11 +2043,11 @@ kicommerce.ch
 kicompany.ch
 kicompliance.ch
 kicon.ch
+kicons.ch
 kiconsult.ch
 kiconsultant.ch
 kiconsultants.ch
 kiconsulting.ch
-kiconsulting24.ch
 kiconsultingschweiz.ch
 kiconsultingzug.ch
 kicontor.ch
@@ -3996,6 +3998,7 @@ kiin5tagen.ch
 kiinderschule.ch
 kiindex.ch
 kiinformatik.ch
+kiinfrauenfeld.ch
 kiing.ch
 kiingle-ag.ch
 kiingle.ch
@@ -4899,6 +4902,7 @@ kimanet.ch
 kimanetik.ch
 kimani.ch
 kimannejannes.ch
+kimanual.ch
 kimanypies.ch
 kimao.ch
 kimaonline.ch
@@ -4994,6 +4998,7 @@ kimchee.ch
 kimcheese.ch
 kimchi-bremgarten.ch
 kimchi-geneve.ch
+kimchi-huus.ch
 kimchi-queen.ch
 kimchi.ch
 kimchiabo.ch
@@ -5531,7 +5536,6 @@ kinder-arzt-uri.ch
 kinder-atelier.ch
 kinder-augen.ch
 kinder-augenarzt.ch
-kinder-aus-alkoholbelasteten-familien.ch
 kinder-auto.ch
 kinder-baustelle.ch
 kinder-begegnen-deutsch.ch
@@ -5750,7 +5754,6 @@ kinder-online-shop.ch
 kinder-open-air.ch
 kinder-ort.ch
 kinder-ortho.ch
-kinder-orthopaedie.ch
 kinder-orthopaedin.ch
 kinder-osteopathie.ch
 kinder-osteopathiepraxis.ch
@@ -9286,6 +9289,7 @@ kinesiologie-bergdietikon.ch
 kinesiologie-bern-andrealaky.ch
 kinesiologie-bern-bolligen.ch
 kinesiologie-bern.ch
+kinesiologie-beun.ch
 kinesiologie-beutler.ch
 kinesiologie-bewegt.ch
 kinesiologie-bianchi.ch
@@ -10750,24 +10754,31 @@ kinkifans.ch
 kinkimag.ch
 kinkimagazine.ch
 kinkin.ch
+kinkio.ch
 kinklab.ch
 kinkli.ch
+kinkmap.ch
+kinkmarkt.ch
 kinkmatch.ch
 kinkonism.ch
 kinkowa.ch
 kinkoz.ch
 kinkqueer.ch
+kinkradar.ch
 kinkreis.ch
 kinks.ch
+kinksafe.ch
 kinkshop.ch
 kinkstart.ch
 kinkster.ch
 kinksters.ch
+kinkswiss.ch
 kinktronic.ch
 kinku.ch
 kinkup.ch
 kinkverse.ch
 kinkworld.ch
+kinky-cooking-club.ch
 kinky-curly.ch
 kinky-ginger.ch
 kinky-monster.ch
@@ -10812,6 +10823,7 @@ kinkysexdate.ch
 kinkyspace.ch
 kinkystars.ch
 kinkystuff.ch
+kinkyswiss.ch
 kinkywines.ch
 kinkyxxx.ch
 kinkyzuerich.ch
@@ -11301,6 +11313,7 @@ kintsugido.ch
 kintsugigroup.ch
 kintsugihome.ch
 kintsugiresilience.ch
+kintsugitennis.ch
 kintsugiweb.ch
 kintsugroup.ch
 kintsukoroi.ch
@@ -11353,6 +11366,7 @@ kiok.ch
 kiokesa.ch
 kioko.ch
 kiokokids.ch
+kioku-os.ch
 kioku.ch
 kiokuquest.ch
 kiolbassa.ch
@@ -13846,7 +13860,6 @@ kistudio.ch
 kistudios.ch
 kistutz.ch
 kisu-naehwerkstatt.ch
-kisu-naewerkstatt.ch
 kisu.ch
 kisuccess.ch
 kisuchmaschine.ch
@@ -13966,6 +13979,7 @@ kita-beratung.ch
 kita-bergli.ch
 kita-bern.ch
 kita-bestellung.ch
+kita-bienehuus.ch
 kita-bim-bam-bini.ch
 kita-bimbambini.ch
 kita-birmenstorf.ch
@@ -14586,6 +14600,7 @@ kitabevi.ch
 kitabi.ch
 kitabiberbau.ch
 kitabiberburg.ch
+kitabienehuus.ch
 kitabimbambini.ch
 kitabluemli.ch
 kitablumenwiese.ch
@@ -14612,6 +14627,7 @@ kitacharivari.ch
 kitacheck.ch
 kitachindersschloessli.ch
 kitachinderwaelt.ch
+kitachlineluechtturm.ch
 kitachlostergarte.ch
 kitachrabelschloss.ch
 kitachroenli.ch
@@ -15274,7 +15290,6 @@ kitebiberist.ch
 kiteboard-shop.ch
 kiteboard.ch
 kiteboarder.ch
-kiteboarding-brothers.ch
 kiteboarding-club.ch
 kiteboarding.ch
 kiteboards.ch
@@ -15649,6 +15664,7 @@ kittpistole.ch
 kittpistolen.ch
 kittreplica.ch
 kittswitzerland.ch
+kittundleim.ch
 kitty-bestie.ch
 kitty-cop.ch
 kitty-shop.ch

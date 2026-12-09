@@ -1599,6 +1599,7 @@ ns1.enovo.ch
 ns1.ensi.ch
 ns1.epfltest.ch
 ns1.epicte.ch
+ns1.eqipe.ch
 ns1.erdbeerpflanzen.ch
 ns1.erdgeist.ch
 ns1.ergia.ch
@@ -2748,7 +2749,6 @@ ns1.obdtest.ch
 ns1.obicom.ch
 ns1.obilic.ch
 ns1.oblecta.ch
-ns1.ocartu.ch
 ns1.occschop.ch
 ns1.ochm.ch
 ns1.oeles-webdesign.ch
@@ -4866,6 +4866,7 @@ ns2.ensim.ch
 ns2.eol.ch
 ns2.epfltest.ch
 ns2.epicte.ch
+ns2.eqipe.ch
 ns2.erdbeerpflanzen.ch
 ns2.erdgeist.ch
 ns2.ergia.ch
@@ -5960,7 +5961,6 @@ ns2.obicom.ch
 ns2.obilic.ch
 ns2.oblcom.ch
 ns2.oblecta.ch
-ns2.ocartu.ch
 ns2.occschop.ch
 ns2.ochm.ch
 ns2.oeles-webdesign.ch
