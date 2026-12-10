@@ -54,7 +54,6 @@ sb-entervo.ch
 sb-ernaehrung.ch
 sb-fid.ch
 sb-g.ch
-sb-gestion.ch
 sb-global.ch
 sb-gmbh.ch
 sb-gr.ch
@@ -595,6 +594,7 @@ sbcoaching.ch
 sbcoffice.ch
 sbcolor.ch
 sbcompta.ch
+sbcomputing.ch
 sbcon.ch
 sbconcepts.ch
 sbconsulting.ch
