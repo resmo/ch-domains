@@ -1,16 +1,16 @@
       15 ./ch/q/qj.txt
      107 ./ch/q/qc.txt
       18 ./ch/q/q1.txt
-      78 ./ch/q/qn.txt
+      77 ./ch/q/qn.txt
      124 ./ch/q/qw.txt
        8 ./ch/q/q7.txt
      165 ./ch/q/qe.txt
       52 ./ch/q/qf.txt
      480 ./ch/q/qi.txt
-     177 ./ch/q/qm.txt
+     179 ./ch/q/qm.txt
       79 ./ch/q/qt.txt
        7 ./ch/q/q8.txt
-      36 ./ch/q/qy.txt
+      37 ./ch/q/qy.txt
        1 ./ch/q/q9.txt
       33 ./ch/q/qq.txt
      260 ./ch/q/qo.txt
@@ -21,7 +21,7 @@
      227 ./ch/q/qs.txt
       18 ./ch/q/q3.txt
       39 ./ch/q/qg.txt
-     255 ./ch/q/qa.txt
+     256 ./ch/q/qa.txt
        2 ./ch/q/q0.txt
      135 ./ch/q/qb.txt
        1 ./ch/q/q6.txt
@@ -35,43 +35,43 @@
       46 ./ch/q/qh.txt
      480 ./ch/q/qr.txt
       27 ./ch/q/qx.txt
-    1680 ./ch/s/sg.txt
+    1690 ./ch/s/sg.txt
       56 ./ch/s/s1.txt
-    7461 ./ch/s/sm.txt
+    7468 ./ch/s/sm.txt
       10 ./ch/s/s0.txt
-    1185 ./ch/s/sr.txt
-     616 ./ch/s/sq.txt
+    1186 ./ch/s/sr.txt
+     617 ./ch/s/sq.txt
     1528 ./ch/s/sb.txt
-   22623 ./ch/s/so.txt
+   22636 ./ch/s/so.txt
       12 ./ch/s/s5.txt
       76 ./ch/s/sx.txt
-    4188 ./ch/s/sy.txt
+    4190 ./ch/s/sy.txt
      105 ./ch/s/s2.txt
-    1040 ./ch/s/sf.txt
-    6451 ./ch/s/sk.txt
-    3050 ./ch/s/sv.txt
-   19291 ./ch/s/si.txt
-   38751 ./ch/s/sc.txt
-    2604 ./ch/s/sn.txt
+    1037 ./ch/s/sf.txt
+    6454 ./ch/s/sk.txt
+    3051 ./ch/s/sv.txt
+   19300 ./ch/s/si.txt
+   38767 ./ch/s/sc.txt
+    2606 ./ch/s/sn.txt
     9011 ./ch/s/sh.txt
      911 ./ch/s/sd.txt
-   30901 ./ch/s/sw.txt
+   30909 ./ch/s/sw.txt
       14 ./ch/s/s8.txt
-    2699 ./ch/s/sl.txt
-      80 ./ch/s/s4.txt
+    2700 ./ch/s/sl.txt
+      81 ./ch/s/s4.txt
      535 ./ch/s/sz.txt
-   26646 ./ch/s/se.txt
+   26665 ./ch/s/se.txt
       12 ./ch/s/s6.txt
-   28067 ./ch/s/sa.txt
+   28074 ./ch/s/sa.txt
       12 ./ch/s/s9.txt
-     910 ./ch/s/s-.txt
+     913 ./ch/s/s-.txt
       90 ./ch/s/s3.txt
-   21650 ./ch/s/sp.txt
-   42455 ./ch/s/st.txt
+   21666 ./ch/s/sp.txt
+   42470 ./ch/s/st.txt
       14 ./ch/s/s7.txt
-    1363 ./ch/s/ss.txt
-     235 ./ch/s/sj.txt
-   15357 ./ch/s/su.txt
+    1364 ./ch/s/ss.txt
+     237 ./ch/s/sj.txt
+   15371 ./ch/s/su.txt
       25 ./ch/8/8t.txt
       51 ./ch/8/83.txt
       14 ./ch/8/8e.txt
@@ -97,7 +97,7 @@
       61 ./ch/8/89.txt
        1 ./ch/8/8j.txt
       10 ./ch/8/8r.txt
-      56 ./ch/8/84.txt
+      55 ./ch/8/84.txt
       13 ./ch/8/8g.txt
       63 ./ch/8/86.txt
        2 ./ch/8/8z.txt
@@ -106,60 +106,60 @@
        6 ./ch/8/8v.txt
       79 ./ch/8/81.txt
        9 ./ch/8/8w.txt
-     128 ./ch/8/88.txt
+     127 ./ch/8/88.txt
       20 ./ch/8/8a.txt
-    1340 ./ch/a/a-.txt
-   29516 ./ch/a/al.txt
-    7378 ./ch/a/ap.txt
+    1339 ./ch/a/a-.txt
+   29514 ./ch/a/al.txt
+    7375 ./ch/a/ap.txt
     1543 ./ch/a/az.txt
      979 ./ch/a/aw.txt
-    8843 ./ch/a/am.txt
-    9637 ./ch/a/at.txt
-    3731 ./ch/a/ak.txt
+    8850 ./ch/a/am.txt
+    9642 ./ch/a/at.txt
+    3734 ./ch/a/ak.txt
       15 ./ch/a/a9.txt
-   18925 ./ch/a/au.txt
-     220 ./ch/a/a1.txt
-    4764 ./ch/a/av.txt
-   19066 ./ch/a/an.txt
-     591 ./ch/a/aj.txt
-    9124 ./ch/a/ad.txt
+   18929 ./ch/a/au.txt
+     221 ./ch/a/a1.txt
+    4770 ./ch/a/av.txt
+   19072 ./ch/a/an.txt
+     592 ./ch/a/aj.txt
+    9129 ./ch/a/ad.txt
        9 ./ch/a/a0.txt
     1660 ./ch/a/ax.txt
       77 ./ch/a/a..txt
     1157 ./ch/a/ay.txt
       24 ./ch/a/a6.txt
-    9814 ./ch/a/as.txt
+    9819 ./ch/a/as.txt
       18 ./ch/a/a5.txt
-    1983 ./ch/a/aq.txt
-    4182 ./ch/a/ae.txt
-    7155 ./ch/a/ai.txt
+    1981 ./ch/a/aq.txt
+    4183 ./ch/a/ae.txt
+    7154 ./ch/a/ai.txt
       27 ./ch/a/a7.txt
-    7855 ./ch/a/ac.txt
-   21612 ./ch/a/ar.txt
-    1110 ./ch/a/ah.txt
-     203 ./ch/a/a2.txt
+    7858 ./ch/a/ac.txt
+   21618 ./ch/a/ar.txt
+    1111 ./ch/a/ah.txt
+     204 ./ch/a/a2.txt
       71 ./ch/a/a4.txt
      108 ./ch/a/a3.txt
       18 ./ch/a/a8.txt
      552 ./ch/a/ao.txt
-    2212 ./ch/a/af.txt
-    7050 ./ch/a/ab.txt
-    6151 ./ch/a/ag.txt
-    2741 ./ch/a/aa.txt
-    6850 ./ch/z/ze.txt
-     186 ./ch/z/zp.txt
-    8651 ./ch/z/zu.txt
+    2211 ./ch/a/af.txt
+    7052 ./ch/a/ab.txt
+    6161 ./ch/a/ag.txt
+    2740 ./ch/a/aa.txt
+    6849 ./ch/z/ze.txt
+     187 ./ch/z/zp.txt
+    8649 ./ch/z/zu.txt
      492 ./ch/z/zy.txt
-     114 ./ch/z/zt.txt
+     113 ./ch/z/zt.txt
       12 ./ch/z/z1.txt
        2 ./ch/z/z7.txt
-     182 ./ch/z/zk.txt
-     318 ./ch/z/z-.txt
+     183 ./ch/z/zk.txt
+     319 ./ch/z/z-.txt
      265 ./ch/z/zb.txt
       12 ./ch/z/z4.txt
       29 ./ch/z/z3.txt
      414 ./ch/z/zs.txt
-    3596 ./ch/z/zi.txt
+    3599 ./ch/z/zi.txt
      134 ./ch/z/zl.txt
        8 ./ch/z/z5.txt
      224 ./ch/z/zm.txt
@@ -167,14 +167,14 @@
        7 ./ch/z/z0.txt
      143 ./ch/z/zv.txt
        7 ./ch/z/z8.txt
-     561 ./ch/z/zh.txt
+     560 ./ch/z/zh.txt
     2420 ./ch/z/zo.txt
       38 ./ch/z/zj.txt
        7 ./ch/z/z9.txt
      177 ./ch/z/zg.txt
       15 ./ch/z/zq.txt
      126 ./ch/z/zn.txt
-    1682 ./ch/z/zw.txt
+    1683 ./ch/z/zw.txt
      202 ./ch/z/zr.txt
       89 ./ch/z/zc.txt
       92 ./ch/z/zd.txt
@@ -182,7 +182,7 @@
      182 ./ch/z/zf.txt
       43 ./ch/z/zx.txt
       21 ./ch/z/z2.txt
-    7204 ./ch/z/za.txt
+    7205 ./ch/z/za.txt
       36 ./ch/w/wx.txt
        8 ./ch/w/w0.txt
       21 ./ch/w/wq.txt
@@ -190,38 +190,38 @@
      545 ./ch/w/ww.txt
        6 ./ch/w/w9.txt
       22 ./ch/w/w1.txt
-   10585 ./ch/w/wo.txt
+   10590 ./ch/w/wo.txt
      201 ./ch/w/wl.txt
-     491 ./ch/w/ws.txt
+     490 ./ch/w/ws.txt
       10 ./ch/w/w5.txt
      210 ./ch/w/wc.txt
        7 ./ch/w/w6.txt
-   23090 ./ch/w/we.txt
+   23094 ./ch/w/we.txt
      185 ./ch/w/wf.txt
    13922 ./ch/w/wa.txt
      352 ./ch/w/w-.txt
      215 ./ch/w/wv.txt
       70 ./ch/w/w3.txt
      449 ./ch/w/wr.txt
-   15119 ./ch/w/wi.txt
+   15123 ./ch/w/wi.txt
       78 ./ch/w/wz.txt
       11 ./ch/w/w8.txt
       47 ./ch/w/w2.txt
      180 ./ch/w/wd.txt
        5 ./ch/w/w7.txt
-     107 ./ch/w/wn.txt
-    2557 ./ch/w/wh.txt
-    1212 ./ch/w/wy.txt
-     204 ./ch/w/wk.txt
+     108 ./ch/w/wn.txt
+    2556 ./ch/w/wh.txt
+    1211 ./ch/w/wy.txt
+     203 ./ch/w/wk.txt
      369 ./ch/w/wg.txt
       33 ./ch/w/w4.txt
      554 ./ch/w/wp.txt
      249 ./ch/w/wt.txt
-     579 ./ch/w/wb.txt
+     580 ./ch/w/wb.txt
     2289 ./ch/w/wu.txt
      388 ./ch/w/wm.txt
      627 ./ch/g/gf.txt
-     194 ./ch/g/gz.txt
+     195 ./ch/g/gz.txt
      710 ./ch/g/gv.txt
       81 ./ch/g/g2.txt
        7 ./ch/g/g9.txt
@@ -231,8 +231,8 @@
       39 ./ch/g/g4.txt
      759 ./ch/g/gp.txt
     1774 ./ch/g/gs.txt
-    6205 ./ch/g/gu.txt
-   11774 ./ch/g/go.txt
+    6206 ./ch/g/gu.txt
+   11779 ./ch/g/go.txt
      172 ./ch/g/gj.txt
       77 ./ch/g/gx.txt
        8 ./ch/g/g8.txt
@@ -243,27 +243,27 @@
      593 ./ch/g/gn.txt
       14 ./ch/g/g6.txt
       28 ./ch/g/gq.txt
-    1707 ./ch/g/gy.txt
+    1706 ./ch/g/gy.txt
      619 ./ch/g/gb.txt
     8098 ./ch/g/gl.txt
      587 ./ch/g/g-.txt
-    1016 ./ch/g/gm.txt
+    1015 ./ch/g/gm.txt
        9 ./ch/g/g5.txt
-    6785 ./ch/g/gi.txt
+    6788 ./ch/g/gi.txt
        8 ./ch/g/g7.txt
-   23584 ./ch/g/ge.txt
-   18122 ./ch/g/gr.txt
+   23589 ./ch/g/ge.txt
+   18128 ./ch/g/gr.txt
      589 ./ch/g/gw.txt
        8 ./ch/g/g0.txt
      282 ./ch/g/gk.txt
-   18590 ./ch/g/ga.txt
+   18599 ./ch/g/ga.txt
       47 ./ch/4/43.txt
       75 ./ch/4/4a.txt
       90 ./ch/4/41.txt
-      36 ./ch/4/4n.txt
+      37 ./ch/4/4n.txt
        7 ./ch/4/4q.txt
        2 ./ch/4/4..txt
-      56 ./ch/4/4l.txt
+      57 ./ch/4/4l.txt
       62 ./ch/4/45.txt
       45 ./ch/4/4r.txt
      143 ./ch/4/4m.txt
@@ -275,7 +275,7 @@
       44 ./ch/4/4g.txt
      130 ./ch/4/4p.txt
       41 ./ch/4/4v.txt
-     106 ./ch/4/4e.txt
+     107 ./ch/4/4e.txt
       95 ./ch/4/4c.txt
       86 ./ch/4/4y.txt
      104 ./ch/4/44.txt
@@ -295,36 +295,36 @@
      190 ./ch/4/4-.txt
       53 ./ch/4/4i.txt
       26 ./ch/4/4o.txt
-   16384 ./ch/b/br.txt
-     633 ./ch/b/bd.txt
+   16390 ./ch/b/br.txt
+     635 ./ch/b/bd.txt
       14 ./ch/b/b9.txt
      292 ./ch/b/bj.txt
-   17735 ./ch/b/bo.txt
+   17745 ./ch/b/bo.txt
     1030 ./ch/b/b-.txt
     1510 ./ch/b/bs.txt
-     678 ./ch/b/bn.txt
-   15612 ./ch/b/bu.txt
+     677 ./ch/b/bn.txt
+   15616 ./ch/b/bu.txt
      687 ./ch/b/bf.txt
-    1589 ./ch/b/bb.txt
-   11886 ./ch/b/bl.txt
+    1590 ./ch/b/bb.txt
+   11892 ./ch/b/bl.txt
       90 ./ch/b/b4.txt
       21 ./ch/b/b6.txt
      507 ./ch/b/bh.txt
-     431 ./ch/b/b2.txt
+     430 ./ch/b/b2.txt
      492 ./ch/b/bv.txt
      686 ./ch/b/bp.txt
-      56 ./ch/b/bq.txt
-   21032 ./ch/b/bi.txt
-     705 ./ch/b/bk.txt
+      55 ./ch/b/bq.txt
+   21046 ./ch/b/bi.txt
+     706 ./ch/b/bk.txt
       87 ./ch/b/bx.txt
       23 ./ch/b/b7.txt
       80 ./ch/b/b3.txt
       21 ./ch/b/b0.txt
-   34534 ./ch/b/be.txt
+   34537 ./ch/b/be.txt
      523 ./ch/b/bw.txt
       75 ./ch/b/b1.txt
-   31888 ./ch/b/ba.txt
-     824 ./ch/b/bg.txt
+   31895 ./ch/b/ba.txt
+     823 ./ch/b/bg.txt
      320 ./ch/b/bz.txt
       63 ./ch/b/b..txt
     1443 ./ch/b/by.txt
@@ -333,38 +333,38 @@
     1420 ./ch/b/bm.txt
       15 ./ch/b/b8.txt
      785 ./ch/b/bt.txt
-    9801 ./ch/v/va.txt
-     207 ./ch/v/vg.txt
+    9806 ./ch/v/va.txt
+     209 ./ch/v/vg.txt
       27 ./ch/v/v1.txt
       13 ./ch/v/v6.txt
-     973 ./ch/v/vs.txt
+     974 ./ch/v/vs.txt
       22 ./ch/v/vq.txt
        1 ./ch/v/v9.txt
       23 ./ch/v/v8.txt
-     380 ./ch/v/v-.txt
+     379 ./ch/v/v-.txt
      658 ./ch/v/vb.txt
-     424 ./ch/v/vc.txt
-     377 ./ch/v/vl.txt
+     425 ./ch/v/vc.txt
+     378 ./ch/v/vl.txt
       35 ./ch/v/v3.txt
-     240 ./ch/v/vh.txt
+     241 ./ch/v/vh.txt
      463 ./ch/v/vw.txt
-     374 ./ch/v/vd.txt
-     441 ./ch/v/vm.txt
+     375 ./ch/v/vd.txt
+     443 ./ch/v/vm.txt
      299 ./ch/v/vv.txt
-     261 ./ch/v/vy.txt
+     262 ./ch/v/vy.txt
      142 ./ch/v/vn.txt
-   17321 ./ch/v/ve.txt
+   17343 ./ch/v/ve.txt
       13 ./ch/v/v7.txt
-     775 ./ch/v/vr.txt
-     428 ./ch/v/vp.txt
+     774 ./ch/v/vr.txt
+     427 ./ch/v/vp.txt
       25 ./ch/v/v4.txt
       48 ./ch/v/vx.txt
        8 ./ch/v/v5.txt
-   20634 ./ch/v/vi.txt
+   20640 ./ch/v/vi.txt
       79 ./ch/v/vj.txt
      650 ./ch/v/vu.txt
      253 ./ch/v/vf.txt
-    9347 ./ch/v/vo.txt
+    9352 ./ch/v/vo.txt
      409 ./ch/v/vt.txt
      289 ./ch/v/vz.txt
        9 ./ch/v/v0.txt
@@ -372,44 +372,44 @@
       48 ./ch/v/v2.txt
      803 ./ch/e/ek.txt
     1308 ./ch/e/ef.txt
-    1754 ./ch/e/eb.txt
-    2192 ./ch/e/eg.txt
+    1753 ./ch/e/eb.txt
+    2191 ./ch/e/eg.txt
     1055 ./ch/e/eh.txt
      738 ./ch/e/ey.txt
-   12050 ./ch/e/en.txt
-     369 ./ch/e/eo.txt
+   12061 ./ch/e/en.txt
+     370 ./ch/e/eo.txt
       10 ./ch/e/e8.txt
      423 ./ch/e/ee.txt
      103 ./ch/e/e2.txt
-     148 ./ch/e/ej.txt
+     149 ./ch/e/ej.txt
       55 ./ch/e/e3.txt
-    6161 ./ch/e/ex.txt
-    2392 ./ch/e/ep.txt
-    6688 ./ch/e/ev.txt
+    6166 ./ch/e/ex.txt
+    2394 ./ch/e/ep.txt
+    6691 ./ch/e/ev.txt
        8 ./ch/e/e7.txt
-    3056 ./ch/e/eu.txt
+    3055 ./ch/e/eu.txt
       10 ./ch/e/e5.txt
       63 ./ch/e/e4.txt
-     707 ./ch/e/ew.txt
-    3336 ./ch/e/et.txt
-   13262 ./ch/e/el.txt
+     706 ./ch/e/ew.txt
+    3338 ./ch/e/et.txt
+   13270 ./ch/e/el.txt
        1 ./ch/e/e..txt
     4708 ./ch/e/ea.txt
-    5906 ./ch/e/ei.txt
+    5913 ./ch/e/ei.txt
        8 ./ch/e/e9.txt
-    8209 ./ch/e/er.txt
-    6336 ./ch/e/em.txt
-    7692 ./ch/e/es.txt
-    1418 ./ch/e/eq.txt
-    3486 ./ch/e/e-.txt
+    8212 ./ch/e/er.txt
+    6339 ./ch/e/em.txt
+    7697 ./ch/e/es.txt
+    1419 ./ch/e/eq.txt
+    3491 ./ch/e/e-.txt
       11 ./ch/e/e6.txt
-    6435 ./ch/e/ec.txt
+    6433 ./ch/e/ec.txt
        6 ./ch/e/e0.txt
       43 ./ch/e/e1.txt
      421 ./ch/e/ez.txt
-    5503 ./ch/e/ed.txt
-     121 ./ch/2/2-.txt
-     400 ./ch/2/20.txt
+    5505 ./ch/e/ed.txt
+     122 ./ch/2/2-.txt
+     399 ./ch/2/20.txt
        3 ./ch/2/2..txt
       77 ./ch/2/2c.txt
        8 ./ch/2/2z.txt
@@ -429,7 +429,7 @@
       58 ./ch/2/2a.txt
       76 ./ch/2/28.txt
       50 ./ch/2/29.txt
-      16 ./ch/2/2u.txt
+      15 ./ch/2/2u.txt
       56 ./ch/2/2d.txt
      164 ./ch/2/2b.txt
       59 ./ch/2/26.txt
@@ -449,79 +449,79 @@
       15 ./ch/k/k7.txt
       29 ./ch/k/k5.txt
      429 ./ch/k/kf.txt
-    8184 ./ch/k/kr.txt
-     404 ./ch/k/kp.txt
+    8191 ./ch/k/kr.txt
+     405 ./ch/k/kp.txt
      495 ./ch/k/kv.txt
      184 ./ch/k/kj.txt
      343 ./ch/k/kg.txt
      431 ./ch/k/kt.txt
-   12196 ./ch/k/ko.txt
+   12201 ./ch/k/ko.txt
     1791 ./ch/k/km.txt
-     410 ./ch/k/kk.txt
+     412 ./ch/k/kk.txt
       89 ./ch/k/k2.txt
       47 ./ch/k/k3.txt
       70 ./ch/k/k9.txt
       87 ./ch/k/kz.txt
-   16297 ./ch/k/ki.txt
+   16310 ./ch/k/ki.txt
       22 ./ch/k/kq.txt
       47 ./ch/k/k1.txt
       41 ./ch/k/k4.txt
       18 ./ch/k/k8.txt
-    6773 ./ch/k/ke.txt
+    6777 ./ch/k/ke.txt
       12 ./ch/k/k6.txt
-     685 ./ch/k/k-.txt
+     684 ./ch/k/k-.txt
      232 ./ch/k/kd.txt
       50 ./ch/k/kx.txt
-     936 ./ch/k/ks.txt
+     935 ./ch/k/ks.txt
       18 ./ch/k/k0.txt
-   10751 ./ch/k/ku.txt
+   10756 ./ch/k/ku.txt
      725 ./ch/k/ky.txt
-    2015 ./ch/k/kn.txt
-    7695 ./ch/k/kl.txt
+    2016 ./ch/k/kn.txt
+    7692 ./ch/k/kl.txt
      442 ./ch/k/kw.txt
-     444 ./ch/k/kb.txt
+     445 ./ch/k/kb.txt
      511 ./ch/k/kh.txt
      267 ./ch/k/kc.txt
-   18361 ./ch/k/ka.txt
-   16086 ./ch/p/pe.txt
+   18371 ./ch/k/ka.txt
+   16096 ./ch/p/pe.txt
      383 ./ch/p/pg.txt
       52 ./ch/p/p3.txt
       21 ./ch/p/p8.txt
-     490 ./ch/p/py.txt
+     491 ./ch/p/py.txt
      420 ./ch/p/p-.txt
-   13094 ./ch/p/pi.txt
-    5508 ./ch/p/pf.txt
-    6259 ./ch/p/pu.txt
+   13090 ./ch/p/pi.txt
+    5511 ./ch/p/pf.txt
+    6257 ./ch/p/pu.txt
       13 ./ch/p/p5.txt
      449 ./ch/p/pd.txt
       64 ./ch/p/pq.txt
      514 ./ch/p/pt.txt
      713 ./ch/p/pp.txt
-    4758 ./ch/p/ps.txt
+    4759 ./ch/p/ps.txt
       56 ./ch/p/p1.txt
     1145 ./ch/p/pm.txt
       22 ./ch/p/p9.txt
      143 ./ch/p/pz.txt
     1427 ./ch/p/pc.txt
-   15357 ./ch/p/po.txt
+   15366 ./ch/p/po.txt
      178 ./ch/p/pj.txt
-   25559 ./ch/p/pa.txt
-     654 ./ch/p/pk.txt
+   25582 ./ch/p/pa.txt
+     655 ./ch/p/pk.txt
        9 ./ch/p/p6.txt
-     270 ./ch/p/pw.txt
+     269 ./ch/p/pw.txt
      600 ./ch/p/pb.txt
       20 ./ch/p/p7.txt
       12 ./ch/p/p0.txt
        1 ./ch/p/p..txt
       55 ./ch/p/p4.txt
-   33740 ./ch/p/pr.txt
+   33758 ./ch/p/pr.txt
       93 ./ch/p/p2.txt
      117 ./ch/p/px.txt
      965 ./ch/p/pn.txt
-   11424 ./ch/p/ph.txt
-    8690 ./ch/p/pl.txt
+   11427 ./ch/p/ph.txt
+    8694 ./ch/p/pl.txt
      670 ./ch/p/pv.txt
-   35949 ./ch/c/ca.txt
+   35973 ./ch/c/ca.txt
      792 ./ch/c/cd.txt
      190 ./ch/c/cj.txt
      260 ./ch/c/cw.txt
@@ -529,36 +529,36 @@
      787 ./ch/c/cf.txt
      910 ./ch/c/cp.txt
        9 ./ch/c/c6.txt
-    4690 ./ch/c/cu.txt
+    4691 ./ch/c/cu.txt
       52 ./ch/c/c1.txt
-   11840 ./ch/c/cr.txt
-    1717 ./ch/c/cs.txt
+   11844 ./ch/c/cr.txt
+    1718 ./ch/c/cs.txt
       82 ./ch/c/c2.txt
       71 ./ch/c/cq.txt
       76 ./ch/c/c4.txt
-    1326 ./ch/c/cc.txt
+    1325 ./ch/c/cc.txt
       15 ./ch/c/c7.txt
       11 ./ch/c/c8.txt
       38 ./ch/c/c0.txt
-    8019 ./ch/c/ce.txt
+    8025 ./ch/c/ce.txt
     6232 ./ch/c/ci.txt
       66 ./ch/c/c3.txt
      144 ./ch/c/cx.txt
-     521 ./ch/c/cg.txt
+     520 ./ch/c/cg.txt
       23 ./ch/c/c5.txt
      308 ./ch/c/ck.txt
      579 ./ch/c/cv.txt
        9 ./ch/c/c9.txt
-     709 ./ch/c/c-.txt
-    2876 ./ch/c/cy.txt
-    1140 ./ch/c/cb.txt
-   12793 ./ch/c/cl.txt
+     710 ./ch/c/c-.txt
+    2878 ./ch/c/cy.txt
+    1142 ./ch/c/cb.txt
+   12797 ./ch/c/cl.txt
      577 ./ch/c/cn.txt
-   37748 ./ch/c/co.txt
-     731 ./ch/c/ct.txt
+   37763 ./ch/c/co.txt
+     732 ./ch/c/ct.txt
      258 ./ch/c/cz.txt
-   25260 ./ch/c/ch.txt
-    1329 ./ch/c/cm.txt
+   25271 ./ch/c/ch.txt
+    1331 ./ch/c/cm.txt
       39 ./ch/3/3g.txt
       66 ./ch/3/33.txt
      140 ./ch/3/3p.txt
@@ -575,7 +575,7 @@
       11 ./ch/3/3j.txt
       52 ./ch/3/3x.txt
       21 ./ch/3/3h.txt
-     122 ./ch/3/3-.txt
+     123 ./ch/3/3-.txt
      173 ./ch/3/30.txt
       48 ./ch/3/37.txt
        9 ./ch/3/3z.txt
@@ -584,7 +584,7 @@
       30 ./ch/3/3i.txt
       86 ./ch/3/31.txt
       64 ./ch/3/39.txt
-    1354 ./ch/3/3d.txt
+    1360 ./ch/3/3d.txt
       71 ./ch/3/3r.txt
       50 ./ch/3/3w.txt
        5 ./ch/3/3u.txt
@@ -603,16 +603,16 @@
      835 ./ch/h/hp.txt
      126 ./ch/h/hz.txt
       21 ./ch/h/h0.txt
-    1125 ./ch/h/hb.txt
+    1126 ./ch/h/hb.txt
      218 ./ch/h/hv.txt
       46 ./ch/h/h4.txt
      335 ./ch/h/hk.txt
-     986 ./ch/h/hs.txt
+     987 ./ch/h/hs.txt
       78 ./ch/h/hq.txt
       79 ./ch/h/h3.txt
-    1372 ./ch/h/hr.txt
-    9120 ./ch/h/hu.txt
-     471 ./ch/h/hd.txt
+    1375 ./ch/h/hr.txt
+    9125 ./ch/h/hu.txt
+     472 ./ch/h/hd.txt
      332 ./ch/h/hw.txt
       16 ./ch/h/h5.txt
        9 ./ch/h/h7.txt
@@ -623,20 +623,20 @@
        7 ./ch/h/h6.txt
      218 ./ch/h/hh.txt
      482 ./ch/h/h-.txt
-    6354 ./ch/h/hi.txt
-    4737 ./ch/h/hy.txt
+    6356 ./ch/h/hi.txt
+    4740 ./ch/h/hy.txt
      577 ./ch/h/hf.txt
      456 ./ch/h/ht.txt
        7 ./ch/h/h9.txt
       55 ./ch/h/h1.txt
-      54 ./ch/h/hx.txt
+      53 ./ch/h/hx.txt
      372 ./ch/h/h2.txt
-     464 ./ch/h/hn.txt
+     465 ./ch/h/hn.txt
        9 ./ch/h/h8.txt
-   24808 ./ch/h/ha.txt
+   24817 ./ch/h/ha.txt
      703 ./ch/h/hc.txt
-   23299 ./ch/h/he.txt
-   25348 ./ch/h/ho.txt
+   23317 ./ch/h/he.txt
+   25356 ./ch/h/ho.txt
        4 ./ch/9/9n.txt
       12 ./ch/9/9g.txt
        3 ./ch/9/9k.txt
@@ -669,33 +669,33 @@
       12 ./ch/9/9m.txt
       17 ./ch/9/9t.txt
        7 ./ch/9/9s.txt
-      19 ./ch/9/9p.txt
+      17 ./ch/9/9p.txt
        4 ./ch/9/9r.txt
        5 ./ch/9/9w.txt
-       6 ./ch/9/9d.txt
+       5 ./ch/9/9d.txt
        3 ./ch/i/i6.txt
      858 ./ch/i/if.txt
       29 ./ch/i/i3.txt
-     844 ./ch/i/io.txt
-    2608 ./ch/i/il.txt
+     843 ./ch/i/io.txt
+    2611 ./ch/i/il.txt
      294 ./ch/i/ii.txt
       82 ./ch/i/ij.txt
      445 ./ch/i/iw.txt
-    1005 ./ch/i/iv.txt
+    1008 ./ch/i/iv.txt
       18 ./ch/i/i1.txt
-    4490 ./ch/i/it.txt
-    4486 ./ch/i/is.txt
-    3111 ./ch/i/ic.txt
-    1106 ./ch/i/i-.txt
+    4493 ./ch/i/it.txt
+    4485 ./ch/i/is.txt
+    3115 ./ch/i/ic.txt
+    1107 ./ch/i/i-.txt
        4 ./ch/i/i0.txt
        3 ./ch/i/i8.txt
-       8 ./ch/i/i7.txt
+       7 ./ch/i/i7.txt
       42 ./ch/i/i2.txt
-     727 ./ch/i/ik.txt
-    2668 ./ch/i/id.txt
+     728 ./ch/i/ik.txt
+    2669 ./ch/i/id.txt
        9 ./ch/i/i5.txt
-     208 ./ch/i/ix.txt
-    1996 ./ch/i/ir.txt
+     207 ./ch/i/ix.txt
+    2001 ./ch/i/ir.txt
     1685 ./ch/i/ip.txt
       99 ./ch/i/iy.txt
     1425 ./ch/i/ib.txt
@@ -703,23 +703,23 @@
     1332 ./ch/i/ih.txt
      313 ./ch/i/ie.txt
       62 ./ch/i/i4.txt
-     353 ./ch/i/iz.txt
-     379 ./ch/i/iu.txt
+     354 ./ch/i/iz.txt
+     380 ./ch/i/iu.txt
        5 ./ch/i/i9.txt
-   27687 ./ch/i/in.txt
-    2000 ./ch/i/ig.txt
+   27692 ./ch/i/in.txt
+    2001 ./ch/i/ig.txt
     1097 ./ch/i/ia.txt
    13675 ./ch/i/im.txt
-     667 ./ch/l/l-.txt
+     668 ./ch/l/l-.txt
        1 ./ch/l/l..txt
       12 ./ch/l/l6.txt
-     490 ./ch/l/lb.txt
+     489 ./ch/l/lb.txt
        8 ./ch/l/l5.txt
      662 ./ch/l/ls.txt
        1 ./ch/l/l9.txt
-   30834 ./ch/l/le.txt
-     340 ./ch/l/lk.txt
-   14170 ./ch/l/lo.txt
+   30845 ./ch/l/le.txt
+     341 ./ch/l/lk.txt
+   14182 ./ch/l/lo.txt
       12 ./ch/l/l8.txt
      240 ./ch/l/lf.txt
      184 ./ch/l/lw.txt
@@ -728,35 +728,35 @@
       49 ./ch/l/lq.txt
      100 ./ch/l/lz.txt
      372 ./ch/l/lt.txt
-   13711 ./ch/l/lu.txt
+   13713 ./ch/l/lu.txt
      564 ./ch/l/lc.txt
-   20916 ./ch/l/li.txt
+   20931 ./ch/l/li.txt
      339 ./ch/l/lh.txt
-   29084 ./ch/l/la.txt
+   29092 ./ch/l/la.txt
      474 ./ch/l/ll.txt
-     294 ./ch/l/ld.txt
+     295 ./ch/l/ld.txt
      277 ./ch/l/lr.txt
       13 ./ch/l/l7.txt
-     456 ./ch/l/lp.txt
-      40 ./ch/l/l3.txt
+     457 ./ch/l/lp.txt
+      39 ./ch/l/l3.txt
       31 ./ch/l/l4.txt
-     410 ./ch/l/lg.txt
+     409 ./ch/l/lg.txt
       45 ./ch/l/l2.txt
       32 ./ch/l/l1.txt
-     202 ./ch/l/ln.txt
+     203 ./ch/l/ln.txt
      665 ./ch/l/lm.txt
-    1265 ./ch/l/ly.txt
+    1266 ./ch/l/ly.txt
       94 ./ch/l/lx.txt
-     305 ./ch/l/lv.txt
+     306 ./ch/l/lv.txt
       46 ./ch/f/f4.txt
        4 ./ch/f/f8.txt
-     471 ./ch/f/ft.txt
-    1267 ./ch/f/fs.txt
+     470 ./ch/f/ft.txt
+    1268 ./ch/f/fs.txt
      213 ./ch/f/fj.txt
       11 ./ch/f/f7.txt
        5 ./ch/f/f9.txt
-   14383 ./ch/f/fe.txt
-   22433 ./ch/f/fa.txt
+   14380 ./ch/f/fe.txt
+   22441 ./ch/f/fa.txt
       70 ./ch/f/f1.txt
      604 ./ch/f/fg.txt
      398 ./ch/f/fp.txt
@@ -764,14 +764,14 @@
       10 ./ch/f/f6.txt
      369 ./ch/f/fh.txt
     1765 ./ch/f/fc.txt
-     135 ./ch/f/fx.txt
-     514 ./ch/f/fb.txt
+     136 ./ch/f/fx.txt
+     515 ./ch/f/fb.txt
       17 ./ch/f/f5.txt
      132 ./ch/f/fz.txt
     1091 ./ch/f/fd.txt
      618 ./ch/f/fw.txt
-    8433 ./ch/f/fu.txt
-   16426 ./ch/f/fo.txt
+    8438 ./ch/f/fu.txt
+   16430 ./ch/f/fo.txt
        1 ./ch/f/f..txt
      256 ./ch/f/fk.txt
      275 ./ch/f/fy.txt
@@ -779,12 +779,12 @@
       40 ./ch/f/f2.txt
      380 ./ch/f/f-.txt
       12 ./ch/f/f0.txt
-   18646 ./ch/f/fr.txt
+   18643 ./ch/f/fr.txt
       51 ./ch/f/f3.txt
-   12411 ./ch/f/fl.txt
+   12412 ./ch/f/fl.txt
      909 ./ch/f/fm.txt
-     544 ./ch/f/ff.txt
-   18848 ./ch/f/fi.txt
+     545 ./ch/f/ff.txt
+   18854 ./ch/f/fi.txt
      359 ./ch/f/fv.txt
       42 ./ch/6/6t.txt
       41 ./ch/6/61.txt
@@ -800,7 +800,7 @@
        6 ./ch/6/6r.txt
       54 ./ch/6/62.txt
       42 ./ch/6/66.txt
-      50 ./ch/6/69.txt
+      51 ./ch/6/69.txt
        9 ./ch/6/6w.txt
       10 ./ch/6/6g.txt
       13 ./ch/6/6b.txt
@@ -835,7 +835,7 @@
        9 ./ch/5/5u.txt
       17 ./ch/5/59.txt
       54 ./ch/5/5g.txt
-      70 ./ch/5/56.txt
+      77 ./ch/5/56.txt
        1 ./ch/5/5q.txt
       82 ./ch/5/5s.txt
       33 ./ch/5/57.txt
@@ -862,26 +862,26 @@
      407 ./ch/d/df.txt
       48 ./ch/d/d4.txt
      585 ./ch/d/dp.txt
-    1249 ./ch/d/ds.txt
+    1252 ./ch/d/ds.txt
      231 ./ch/d/dz.txt
-   13554 ./ch/d/do.txt
+   13563 ./ch/d/do.txt
       69 ./ch/d/d2.txt
      123 ./ch/d/dx.txt
       19 ./ch/d/d8.txt
      374 ./ch/d/dv.txt
-     511 ./ch/d/dh.txt
+     509 ./ch/d/dh.txt
      463 ./ch/d/dl.txt
       16 ./ch/d/d0.txt
       10 ./ch/d/d7.txt
-     684 ./ch/d/d-.txt
-    1302 ./ch/d/dn.txt
-    1202 ./ch/d/dy.txt
+     685 ./ch/d/d-.txt
+    1298 ./ch/d/dn.txt
+    1201 ./ch/d/dy.txt
      458 ./ch/d/dd.txt
       58 ./ch/d/d3.txt
-     812 ./ch/d/db.txt
+     813 ./ch/d/db.txt
        6 ./ch/d/d6.txt
-   18530 ./ch/d/da.txt
-     370 ./ch/d/dk.txt
+   18554 ./ch/d/da.txt
+     369 ./ch/d/dk.txt
      662 ./ch/d/dc.txt
     1466 ./ch/d/dj.txt
      459 ./ch/d/dg.txt
@@ -890,19 +890,19 @@
       49 ./ch/d/dq.txt
        7 ./ch/d/d9.txt
       39 ./ch/d/d1.txt
-   10370 ./ch/d/dr.txt
-   26967 ./ch/d/de.txt
-    4990 ./ch/d/du.txt
+   10374 ./ch/d/dr.txt
+   26986 ./ch/d/de.txt
+    4993 ./ch/d/du.txt
      263 ./ch/d/dw.txt
      802 ./ch/d/dm.txt
      568 ./ch/d/dt.txt
-   22681 ./ch/d/di.txt
-      61 ./ch/1/1m.txt
+   22683 ./ch/d/di.txt
+      62 ./ch/1/1m.txt
      239 ./ch/1/18.txt
       12 ./ch/1/1v.txt
       38 ./ch/1/1l.txt
      250 ./ch/1/19.txt
-      36 ./ch/1/1o.txt
+      37 ./ch/1/1o.txt
      136 ./ch/1/15.txt
       39 ./ch/1/1x.txt
       21 ./ch/1/1z.txt
@@ -913,7 +913,7 @@
       74 ./ch/1/1p.txt
        4 ./ch/1/1j.txt
       49 ./ch/1/1b.txt
-     165 ./ch/1/1-.txt
+     166 ./ch/1/1-.txt
      154 ./ch/1/14.txt
       64 ./ch/1/1t.txt
       25 ./ch/1/1k.txt
@@ -936,9 +936,9 @@
      276 ./ch/1/11.txt
      746 ./ch/1/12.txt
       31 ./ch/t/t6.txt
-     641 ./ch/t/tm.txt
+     643 ./ch/t/tm.txt
      175 ./ch/t/tz.txt
-    1983 ./ch/t/ts.txt
+    1984 ./ch/t/ts.txt
      606 ./ch/t/tt.txt
      357 ./ch/t/td.txt
       44 ./ch/t/tq.txt
@@ -946,66 +946,66 @@
     1320 ./ch/t/tv.txt
       16 ./ch/t/t0.txt
       60 ./ch/t/t2.txt
-   18583 ./ch/t/te.txt
+   18589 ./ch/t/te.txt
      790 ./ch/t/ty.txt
      299 ./ch/t/tf.txt
      360 ./ch/t/tk.txt
      582 ./ch/t/t-.txt
-   12186 ./ch/t/ti.txt
+   12193 ./ch/t/ti.txt
       35 ./ch/t/t5.txt
      243 ./ch/t/tn.txt
-    4019 ./ch/t/tu.txt
-   21311 ./ch/t/tr.txt
+    4020 ./ch/t/tu.txt
+   21316 ./ch/t/tr.txt
      128 ./ch/t/tj.txt
-   13562 ./ch/t/to.txt
-    1300 ./ch/t/tw.txt
+   13569 ./ch/t/to.txt
+    1301 ./ch/t/tw.txt
        7 ./ch/t/t8.txt
      449 ./ch/t/tp.txt
     2633 ./ch/t/tc.txt
       70 ./ch/t/t3.txt
-   21158 ./ch/t/th.txt
-      82 ./ch/t/tx.txt
+   21161 ./ch/t/th.txt
+      83 ./ch/t/tx.txt
      518 ./ch/t/tg.txt
-     295 ./ch/t/tl.txt
-   16910 ./ch/t/ta.txt
+     297 ./ch/t/tl.txt
+   16918 ./ch/t/ta.txt
       12 ./ch/t/t9.txt
-     568 ./ch/t/tb.txt
+     569 ./ch/t/tb.txt
       39 ./ch/t/t1.txt
       54 ./ch/t/t4.txt
-     910 ./ch/r/rc.txt
+     909 ./ch/r/rc.txt
       85 ./ch/r/rx.txt
      243 ./ch/r/rz.txt
-    2547 ./ch/r/rh.txt
+    2549 ./ch/r/rh.txt
      654 ./ch/r/rb.txt
-    9771 ./ch/r/ri.txt
+    9781 ./ch/r/ri.txt
      429 ./ch/r/rf.txt
      335 ./ch/r/rv.txt
-   40481 ./ch/r/re.txt
-     202 ./ch/r/rj.txt
+   40490 ./ch/r/re.txt
+     203 ./ch/r/rj.txt
        9 ./ch/r/r9.txt
       10 ./ch/r/r5.txt
       63 ./ch/r/r3.txt
      664 ./ch/r/rt.txt
      189 ./ch/r/rn.txt
-     632 ./ch/r/ry.txt
+     633 ./ch/r/ry.txt
      539 ./ch/r/r-.txt
-     483 ./ch/r/rd.txt
+     484 ./ch/r/rd.txt
       35 ./ch/r/r1.txt
      268 ./ch/r/rl.txt
-      45 ./ch/r/r4.txt
+      46 ./ch/r/r4.txt
     6838 ./ch/r/ru.txt
      763 ./ch/r/rm.txt
       16 ./ch/r/r0.txt
       18 ./ch/r/r8.txt
-     478 ./ch/r/rr.txt
+     480 ./ch/r/rr.txt
      426 ./ch/r/rp.txt
-   19712 ./ch/r/ro.txt
+   19719 ./ch/r/ro.txt
       28 ./ch/r/rq.txt
      465 ./ch/r/rg.txt
       96 ./ch/r/r2.txt
      343 ./ch/r/rk.txt
      320 ./ch/r/rw.txt
-   15301 ./ch/r/ra.txt
+   15305 ./ch/r/ra.txt
       12 ./ch/r/r6.txt
        9 ./ch/r/r7.txt
     1202 ./ch/r/rs.txt
@@ -1050,7 +1050,7 @@
      915 ./ch/u/ue.txt
       38 ./ch/u/uy.txt
        4 ./ch/u/u8.txt
-    1621 ./ch/u/us.txt
+    1620 ./ch/u/us.txt
       48 ./ch/u/uj.txt
      511 ./ch/u/ut.txt
      485 ./ch/u/uf.txt
@@ -1061,8 +1061,8 @@
        8 ./ch/u/u3.txt
       10 ./ch/u/u4.txt
      170 ./ch/u/ux.txt
-    8528 ./ch/u/un.txt
-    1328 ./ch/u/up.txt
+    8527 ./ch/u/un.txt
+    1330 ./ch/u/up.txt
       78 ./ch/u/uu.txt
      169 ./ch/u/uz.txt
      130 ./ch/u/uo.txt
@@ -1072,23 +1072,23 @@
      271 ./ch/u/ug.txt
      227 ./ch/u/uv.txt
        1 ./ch/u/u0.txt
-     321 ./ch/u/ud.txt
+     320 ./ch/u/ud.txt
       25 ./ch/u/u2.txt
      650 ./ch/u/ub.txt
        1 ./ch/u/u7.txt
     1389 ./ch/u/ul.txt
-    4693 ./ch/u/ur.txt
-     300 ./ch/u/uc.txt
+    4694 ./ch/u/ur.txt
+     301 ./ch/u/uc.txt
       12 ./ch/u/uq.txt
        4 ./ch/u/u6.txt
      836 ./ch/u/uh.txt
      102 ./ch/x/xf.txt
-   64720 ./ch/x/xn.txt
+   64723 ./ch/x/xn.txt
      136 ./ch/x/xd.txt
       33 ./ch/x/xq.txt
      200 ./ch/x/xy.txt
       24 ./ch/x/xz.txt
-     271 ./ch/x/xx.txt
+     272 ./ch/x/xx.txt
      247 ./ch/x/xs.txt
       33 ./ch/x/x1.txt
       29 ./ch/x/xj.txt
@@ -1100,7 +1100,7 @@
      251 ./ch/x/xc.txt
        8 ./ch/x/x0.txt
      323 ./ch/x/xo.txt
-     410 ./ch/x/xi.txt
+     411 ./ch/x/xi.txt
        8 ./ch/x/x7.txt
      181 ./ch/x/xb.txt
      462 ./ch/x/xa.txt
@@ -1109,9 +1109,9 @@
      131 ./ch/x/xh.txt
       68 ./ch/x/xw.txt
      204 ./ch/x/xu.txt
-     590 ./ch/x/x-.txt
+     591 ./ch/x/x-.txt
      234 ./ch/x/xl.txt
-      36 ./ch/x/x4.txt
+      35 ./ch/x/x4.txt
      236 ./ch/x/xm.txt
      367 ./ch/x/xt.txt
      652 ./ch/x/xe.txt
@@ -1119,53 +1119,53 @@
        8 ./ch/x/x9.txt
        9 ./ch/x/x8.txt
        8 ./ch/x/x6.txt
-     808 ./ch/o/ov.txt
-    7230 ./ch/o/or.txt
-    2244 ./ch/o/ou.txt
-     677 ./ch/o/oa.txt
+     807 ./ch/o/ov.txt
+    7234 ./ch/o/or.txt
+    2245 ./ch/o/ou.txt
+     678 ./ch/o/oa.txt
       81 ./ch/o/o2.txt
-    2738 ./ch/o/ob.txt
+    2739 ./ch/o/ob.txt
        4 ./ch/o/o5.txt
     1097 ./ch/o/od.txt
      920 ./ch/o/oh.txt
     1767 ./ch/o/oe.txt
      463 ./ch/o/ow.txt
-    3888 ./ch/o/ol.txt
-     387 ./ch/o/oz.txt
+    3886 ./ch/o/ol.txt
+     386 ./ch/o/oz.txt
     2641 ./ch/o/of.txt
-     317 ./ch/o/o-.txt
-    1343 ./ch/o/ot.txt
-    1844 ./ch/o/om.txt
+     318 ./ch/o/o-.txt
+    1342 ./ch/o/ot.txt
+    1843 ./ch/o/om.txt
        3 ./ch/o/o7.txt
-    7455 ./ch/o/on.txt
+    7460 ./ch/o/on.txt
        4 ./ch/o/o0.txt
-    5476 ./ch/o/op.txt
+    5483 ./ch/o/op.txt
      340 ./ch/o/oo.txt
       44 ./ch/o/oq.txt
        3 ./ch/o/o8.txt
      161 ./ch/o/oy.txt
-     129 ./ch/o/oj.txt
+     131 ./ch/o/oj.txt
     1781 ./ch/o/oc.txt
      512 ./ch/o/ox.txt
-    3599 ./ch/o/os.txt
+    3600 ./ch/o/os.txt
     1028 ./ch/o/ok.txt
       13 ./ch/o/o4.txt
      403 ./ch/o/oi.txt
       17 ./ch/o/o3.txt
       15 ./ch/o/o1.txt
-     440 ./ch/o/og.txt
+     441 ./ch/o/og.txt
        2 ./ch/o/o6.txt
-   33998 ./ch/m/me.txt
-    1460 ./ch/m/mg.txt
+   34012 ./ch/m/me.txt
+    1461 ./ch/m/mg.txt
       87 ./ch/m/m4.txt
      359 ./ch/m/mn.txt
       15 ./ch/m/m9.txt
     1654 ./ch/m/mr.txt
-   13179 ./ch/m/my.txt
+   13181 ./ch/m/my.txt
       26 ./ch/m/m0.txt
       14 ./ch/m/m5.txt
-     631 ./ch/m/ml.txt
-    1157 ./ch/m/mt.txt
+     633 ./ch/m/ml.txt
+    1160 ./ch/m/mt.txt
     1121 ./ch/m/mm.txt
      289 ./ch/m/mj.txt
      145 ./ch/m/m3.txt
@@ -1175,22 +1175,22 @@
       16 ./ch/m/m7.txt
      949 ./ch/m/md.txt
      996 ./ch/m/mp.txt
-    2020 ./ch/m/mc.txt
+    2022 ./ch/m/mc.txt
       87 ./ch/m/mq.txt
-    1599 ./ch/m/mb.txt
-   23053 ./ch/m/mi.txt
+    1600 ./ch/m/mb.txt
+   23061 ./ch/m/mi.txt
        5 ./ch/m/m6.txt
      263 ./ch/m/mz.txt
      211 ./ch/m/m2.txt
       51 ./ch/m/m1.txt
-   11440 ./ch/m/mu.txt
+   11444 ./ch/m/mu.txt
      772 ./ch/m/mf.txt
      212 ./ch/m/mx.txt
-   55966 ./ch/m/ma.txt
-   27145 ./ch/m/mo.txt
-     762 ./ch/m/mk.txt
+   55992 ./ch/m/ma.txt
+   27154 ./ch/m/mo.txt
+     763 ./ch/m/mk.txt
      473 ./ch/m/mw.txt
-    2174 ./ch/m/ms.txt
+    2173 ./ch/m/ms.txt
     1098 ./ch/m/m-.txt
       34 ./ch/y/yz.txt
       19 ./ch/y/yj.txt
@@ -1207,7 +1207,7 @@
        2 ./ch/y/y0.txt
        2 ./ch/y/y7.txt
      134 ./ch/y/ym.txt
-    2339 ./ch/y/ya.txt
+    2340 ./ch/y/ya.txt
       23 ./ch/y/yx.txt
        2 ./ch/y/y8.txt
      135 ./ch/y/y-.txt
@@ -1215,18 +1215,18 @@
        6 ./ch/y/y4.txt
      129 ./ch/y/yc.txt
      907 ./ch/y/yu.txt
-    1052 ./ch/y/ye.txt
+    1053 ./ch/y/ye.txt
      111 ./ch/y/yn.txt
      198 ./ch/y/ys.txt
        1 ./ch/y/y5.txt
       65 ./ch/y/yt.txt
       72 ./ch/y/yd.txt
-     361 ./ch/y/yi.txt
-     803 ./ch/y/yv.txt
+     360 ./ch/y/yi.txt
+     804 ./ch/y/yv.txt
       53 ./ch/y/yw.txt
       98 ./ch/y/yg.txt
-    6154 ./ch/y/yo.txt
-      62 ./ch/y/yh.txt
+    6156 ./ch/y/yo.txt
+      61 ./ch/y/yh.txt
        8 ./ch/y/y3.txt
        1 ./ch/*/*..txt
       43 ./ch/7/74.txt
@@ -1238,10 +1238,10 @@
        3 ./ch/7/7z.txt
       31 ./ch/7/7c.txt
      100 ./ch/7/7s.txt
-      19 ./ch/7/7o.txt
+      20 ./ch/7/7o.txt
       36 ./ch/7/7p.txt
       28 ./ch/7/78.txt
-     107 ./ch/7/77.txt
+     106 ./ch/7/77.txt
       38 ./ch/7/7e.txt
       58 ./ch/7/75.txt
        2 ./ch/7/7q.txt
@@ -1266,26 +1266,26 @@
       24 ./ch/7/76.txt
       14 ./ch/7/7i.txt
        1 ./ch/7/7j.txt
-    8668 ./ch/j/ja.txt
-    9997 ./ch/j/jo.txt
+    8678 ./ch/j/ja.txt
+   10005 ./ch/j/jo.txt
      261 ./ch/j/jj.txt
        3 ./ch/j/j5.txt
      221 ./ch/j/jv.txt
      713 ./ch/j/js.txt
      343 ./ch/j/jr.txt
      240 ./ch/j/jw.txt
-    5252 ./ch/j/je.txt
+    5255 ./ch/j/je.txt
      236 ./ch/j/jh.txt
      212 ./ch/j/jt.txt
      282 ./ch/j/j-.txt
        2 ./ch/j/j9.txt
        4 ./ch/j/j8.txt
-    8972 ./ch/j/ju.txt
+    8975 ./ch/j/ju.txt
      586 ./ch/j/jb.txt
-     337 ./ch/j/jd.txt
+     338 ./ch/j/jd.txt
      506 ./ch/j/jp.txt
        8 ./ch/j/j1.txt
-     414 ./ch/j/jf.txt
+     415 ./ch/j/jf.txt
        4 ./ch/j/j7.txt
        8 ./ch/j/j0.txt
      374 ./ch/j/jl.txt
@@ -1300,13 +1300,13 @@
       21 ./ch/j/j4.txt
       61 ./ch/j/jz.txt
      183 ./ch/j/jn.txt
-     771 ./ch/j/ji.txt
-     698 ./ch/j/jm.txt
+     768 ./ch/j/ji.txt
+     699 ./ch/j/jm.txt
      533 ./ch/j/jc.txt
      383 ./ch/n/nr.txt
-    8629 ./ch/n/ni.txt
+    8632 ./ch/n/ni.txt
       68 ./ch/n/n1.txt
-    8799 ./ch/n/ns.txt
+    8795 ./ch/n/ns.txt
      254 ./ch/n/nz.txt
      658 ./ch/n/ny.txt
      340 ./ch/n/np.txt
@@ -1314,17 +1314,17 @@
       37 ./ch/n/n3.txt
      301 ./ch/n/nm.txt
      381 ./ch/n/ng.txt
-   14209 ./ch/n/no.txt
-     278 ./ch/n/n-.txt
+   14212 ./ch/n/no.txt
+     277 ./ch/n/n-.txt
      448 ./ch/n/nv.txt
       10 ./ch/n/n5.txt
       26 ./ch/n/n4.txt
      380 ./ch/n/nc.txt
        6 ./ch/n/n9.txt
-     296 ./ch/n/nk.txt
+     297 ./ch/n/nk.txt
      189 ./ch/n/nj.txt
-     347 ./ch/n/nh.txt
-    4324 ./ch/n/nu.txt
+     346 ./ch/n/nh.txt
+    4326 ./ch/n/nu.txt
      501 ./ch/n/nf.txt
      186 ./ch/n/nx.txt
      323 ./ch/n/nd.txt
@@ -1337,7 +1337,7 @@
      301 ./ch/n/nt.txt
       60 ./ch/n/n2.txt
       30 ./ch/n/n0.txt
-   16909 ./ch/n/na.txt
-     267 ./ch/n/nw.txt
-   18248 ./ch/n/ne.txt
- 2687964 total
+   16916 ./ch/n/na.txt
+     266 ./ch/n/nw.txt
+   18255 ./ch/n/ne.txt
+ 2688987 total

@@ -195,6 +195,7 @@ gs1trustedsource.ch
 gs1trustedsourcedata.ch
 gs2.ch
 gs22.ch
+gs23.ch
 gs27.ch
 gs3.ch
 gs3dworks.ch
@@ -862,7 +863,6 @@ gsimmobilier.ch
 gsimmogest.ch
 gsimmotrade.ch
 gsimone.ch
-gsindi.ch
 gsindia.ch
 gsinet.ch
 gsinfo.ch

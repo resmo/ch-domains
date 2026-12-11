@@ -1199,6 +1199,7 @@ ns1.chost.ch
 ns1.christin.ch
 ns1.chrom-box.ch
 ns1.chromaflex.ch
+ns1.chronator.ch
 ns1.chweb.ch
 ns1.ci-bedag.ch
 ns1.cic.ch
@@ -2848,7 +2849,6 @@ ns1.paus.ch
 ns1.paymentspro.ch
 ns1.payroll-24.ch
 ns1.paysanssuisses.ch
-ns1.pbem.ch
 ns1.pc-fritz.ch
 ns1.pc-peinture-renovation.ch
 ns1.pcdog.ch
@@ -2862,7 +2862,6 @@ ns1.pecherie-neuchatel.ch
 ns1.pecheriearm.ch
 ns1.pecheur-pro.ch
 ns1.pedake.ch
-ns1.pedale-romande.ch
 ns1.peinture-avenir.ch
 ns1.pendm.ch
 ns1.penta.ch
@@ -3440,7 +3439,6 @@ ns1.svenguertler.ch
 ns1.swapabee.ch
 ns1.sweelinck-geneve.ch
 ns1.swiprode.ch
-ns1.swiss-bike-training.ch
 ns1.swiss-dt.ch
 ns1.swiss-farmers.ch
 ns1.swiss-media360.ch
@@ -4479,6 +4477,7 @@ ns2.chost.ch
 ns2.christin.ch
 ns2.chrom-box.ch
 ns2.chromaflex.ch
+ns2.chronator.ch
 ns2.chroot.ch
 ns2.chuchi-saeuliamt.ch
 ns2.chweb.ch
@@ -6049,7 +6048,6 @@ ns2.paus.ch
 ns2.paymentspro.ch
 ns2.payroll-24.ch
 ns2.paysanssuisses.ch
-ns2.pbem.ch
 ns2.pc-fritz.ch
 ns2.pc-peinture-renovation.ch
 ns2.pcdog.ch
@@ -6063,7 +6061,6 @@ ns2.pecherie-neuchatel.ch
 ns2.pecheriearm.ch
 ns2.pecheur-pro.ch
 ns2.pedake.ch
-ns2.pedale-romande.ch
 ns2.peinture-avenir.ch
 ns2.pendm.ch
 ns2.penta.ch
@@ -6626,7 +6623,6 @@ ns2.svenguertler.ch
 ns2.swapabee.ch
 ns2.sweelinck-geneve.ch
 ns2.swiprode.ch
-ns2.swiss-bike-training.ch
 ns2.swiss-dt.ch
 ns2.swiss-electricity.ch
 ns2.swiss-farmers.ch
