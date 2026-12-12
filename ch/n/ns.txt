@@ -4477,7 +4477,6 @@ ns2.chost.ch
 ns2.christin.ch
 ns2.chrom-box.ch
 ns2.chromaflex.ch
-ns2.chronator.ch
 ns2.chroot.ch
 ns2.chuchi-saeuliamt.ch
 ns2.chweb.ch
@@ -6304,7 +6303,6 @@ ns2.rockethealth-demo.ch
 ns2.rockethealth-dev.ch
 ns2.rockethealth-int.ch
 ns2.rockethealth.ch
-ns2.roe.ch
 ns2.roha.ch
 ns2.rolero.ch
 ns2.rollenspiel.ch
@@ -8306,6 +8304,7 @@ ns8.itu.ch
 ns8.srhdns.ch
 ns8.virtualhosts.ch
 ns8.vs.ch
+ns81-evolution.ch
 ns9.b-source.ch
 ns9.bellinzonaweb.ch
 ns9.core2.ch

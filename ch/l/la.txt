@@ -157,6 +157,8 @@ la-bouquinerie.ch
 la-bourse-a-travail.ch
 la-bourse.ch
 la-bouse.ch
+la-boussole-associative.ch
+la-boussole-ge.ch
 la-boussole.ch
 la-boutique-de-la-porte.ch
 la-boutique-des-champs.ch
@@ -174,6 +176,7 @@ la-brenta.ch
 la-bretelle.ch
 la-brev-romontscha.ch
 la-brevine24.ch
+la-brik.ch
 la-brillaz24.ch
 la-brioche-service.ch
 la-brioche.ch
@@ -2342,6 +2345,7 @@ labbe-bochud.ch
 labbe.ch
 labbel.ch
 labbi.ch
+labbie.ch
 labbirs.ch
 labbis.ch
 labbox.ch
@@ -2963,6 +2967,7 @@ labiche.ch
 labicheetlehibou.ch
 labici.ch
 labicicicletta.ch
+labicicletta.ch
 labicyclette.ch
 labicycletterie.ch
 labidigalylab.ch
@@ -3748,7 +3753,6 @@ laborplatin.ch
 laborplatz.ch
 laborproductions.ch
 laborprodukte.ch
-laborprotex.ch
 laborpublisher.ch
 laborraccia.ch
 laborraum.ch
@@ -3941,8 +3945,10 @@ laboursedupneu.ch
 labourservice.ch
 labourtime.ch
 labourtsapi.ch
+laboussole-ge.ch
 laboussole-soutienparental.ch
 laboussole.ch
+laboussoleassociative.ch
 laboussoledelhumour.ch
 laboussoledupapa.ch
 laboussolvoyages.ch
@@ -4161,6 +4167,7 @@ labrigadeducoin.ch
 labrigadine.ch
 labrigeneve.ch
 labrigite.ch
+labrik.ch
 labrillance.ch
 labrillante.ch
 labrillaz-aivlb.ch
@@ -4176,6 +4183,7 @@ labriochedoree.ch
 labriocheorvin.ch
 labriq.ch
 labrique-art-therapie.ch
+labrique.ch
 labriquetterie.ch
 labrkb.ch
 labro.ch
@@ -5351,6 +5359,7 @@ lachurreria.ch
 lachvirus.ch
 lachvogel.ch
 lachwerkstatt.ch
+lachwieder.ch
 lachyoga-bern.ch
 lachyoga-luzern.ch
 lachyoga-schweiz.ch
@@ -6144,6 +6153,7 @@ lacriseal.ch
 lacroc.ch
 lacroche-choeur.ch
 lacrochechoeur.ch
+lacroisee-sport.ch
 lacroisee.ch
 lacroiseedesliens.ch
 lacroiseedesmondes.ch
@@ -7292,6 +7302,7 @@ ladyg.ch
 ladygaia.ch
 ladygit.ch
 ladygital.ch
+ladyglamour.ch
 ladygodiva.ch
 ladygold.ch
 ladygreen.ch
@@ -8572,6 +8583,7 @@ lafocaccia.ch
 lafoccaceria.ch
 lafoe.ch
 lafoi.ch
+lafoilleuse.ch
 lafoire.ch
 lafoirefouille.ch
 lafoirfouille.ch
@@ -8798,6 +8810,7 @@ lafumashop.ch
 lafume.ch
 lafumisterie.ch
 lafurca.ch
+lafurla.ch
 lafuselliere.ch
 lafusion-sccg.ch
 lafusion.ch
@@ -9829,7 +9842,6 @@ lagratech.ch
 lagratitude.ch
 lagraviere.ch
 lagravonna.ch
-lagravure.ch
 lagrecia.ch
 lagree-lab.ch
 lagree-studio.ch
@@ -10859,7 +10871,6 @@ lakeofzurich-apartments.ch
 lakeops.ch
 lakepandas.ch
 lakeparade.ch
-lakepavilion.ch
 lakepaws.ch
 lakepearls.ch
 lakepeople.ch
@@ -11318,6 +11329,7 @@ laktobiogen.ch
 laktonaut.ch
 laktose-frei.ch
 laktose-intoleranz.ch
+laktosecheck.ch
 laktosefrei.ch
 laktosegluten.ch
 laktoseglutenfrei.ch
@@ -19082,6 +19094,7 @@ larasgeschenke.ch
 larasgoldschmiede.ch
 larasiebenhaar.ch
 larasiga.ch
+larasilva.ch
 larasimon.ch
 larasinwonderland.ch
 laraskreationen.ch
@@ -19572,6 +19585,7 @@ larippeeole.ch
 lariquezaglobal.ch
 laris.ch
 larisacosmetic.ch
+larisafari.ch
 larisaklein.ch
 larisavoedisch-composer.ch
 larisavoedisch.ch
@@ -19962,6 +19976,7 @@ larouteverte.ch
 laroutine.ch
 larouvraie.ch
 larouxla.ch
+laroworkflows.ch
 larox.ch
 laroyal.ch
 laroyale-limousines.ch
@@ -23705,8 +23720,6 @@ latitude41.ch
 latitude46.ch
 latitude46nord.ch
 latitude47.ch
-latitudebilingual.ch
-latitudebilingualeducation.ch
 latitudechampery.ch
 latitudechat.ch
 latitudedurable.ch
@@ -25510,7 +25523,6 @@ laurasaiz.ch
 laurasala.ch
 laurasatelier.ch
 laurasbackzauber.ch
-laurasbeauty.ch
 laurascakefactory.ch
 lauraschaub.ch
 laurascheerer.ch
@@ -26556,6 +26568,7 @@ lausannevbc.ch
 lausannevibes.ch
 lausanneville.ch
 lausannevision.ch
+lausannevocalinstitute.ch
 lausannewalkingtours.ch
 lausannewatches.ch
 lausannewave.ch
@@ -27795,7 +27808,6 @@ lavitto.ch
 laviva-essenz.ch
 laviva.ch
 lavivacars.ch
-lavivance.ch
 lavivant.ch
 lavivee.ch
 laviveza.ch
@@ -27901,8 +27913,6 @@ lavoixducoeur.ch
 lavoixducorps.ch
 lavoixdumassage.ch
 lavola.ch
-lavoleusedeprenom.ch
-lavoleusedeprenoms.ch
 lavoliere.ch
 lavollegearde.ch
 lavolontedud.ch
