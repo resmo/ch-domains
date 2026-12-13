@@ -572,6 +572,7 @@ dealclub.ch
 dealco.ch
 dealcorner.ch
 dealcrash.ch
+dealdar.ch
 dealdash.ch
 dealdax.ch
 dealday.ch
@@ -1141,6 +1142,7 @@ debarrascuisine.ch
 debarraselectro.ch
 debarrasexpress.ch
 debarrasfacile.ch
+debarrasfribourg.ch
 debarrasgeneva.ch
 debarrasgeneve.ch
 debarrasgeneveexpert.ch
@@ -1793,7 +1795,6 @@ debz.ch
 dec-cintrage.ch
 dec-energy.ch
 dec-group.ch
-dec-gruop.ch
 dec-online.ch
 dec-sa.ch
 dec-services.ch
@@ -3271,6 +3272,7 @@ decouvriretgrandir.ch
 decouvrirlamusique.ch
 decouvrirlemonde.ch
 decouvrirlepatrimoine.ch
+decouvtou.ch
 decova.ch
 decoventa.ch
 decover.ch
@@ -3778,6 +3780,8 @@ deep-seek.ch
 deep-sense.ch
 deep-session.ch
 deep-silence.ch
+deep-skill.ch
+deep-skills.ch
 deep-sky.ch
 deep-sleep.ch
 deep-solar.ch
@@ -4161,6 +4165,7 @@ deepsignature.ch
 deepsigndesk.ch
 deepsilence.ch
 deepsilver.ch
+deepskill.ch
 deepsky.ch
 deepskycorner.ch
 deepskyhub.ch
@@ -5664,6 +5669,7 @@ dein-flyer.ch
 dein-fondue.ch
 dein-foto.ch
 dein-fotobuch.ch
+dein-fotograf.ch
 dein-freiraum.ch
 dein-freund.ch
 dein-garagist.ch
@@ -6021,7 +6027,6 @@ dein-spielfeld.ch
 dein-spielplatz.ch
 dein-spiritueller-weg.ch
 dein-sprungbrett.ch
-dein-spurwechsel.ch
 dein-standort.ch
 dein-starmagazin.ch
 dein-startup.ch
@@ -6049,6 +6054,7 @@ dein-taschenmesser.ch
 dein-taxi.ch
 dein-team.ch
 dein-teamevent.ch
+dein-technikhelfer.ch
 dein-teil.ch
 dein-testament.ch
 dein-texter.ch
@@ -8548,7 +8554,6 @@ dekoversand.ch
 dekovia.ch
 dekovogel.ch
 dekovohaerze.ch
-dekovonpatricia.ch
 dekovorhaenge.ch
 dekovorhang.ch
 dekowaffen.ch
@@ -10658,6 +10663,7 @@ delta-webdesign.ch
 delta-wohnen.ch
 delta-xx-plus.ch
 delta-y.ch
+delta-zentrum.ch
 delta-zofingen.ch
 delta.ch
 delta.hosteasy.ch
@@ -11001,6 +11007,7 @@ deltaxport.ch
 deltaxsafe.ch
 deltaxsports.ch
 deltaxxplus.ch
+deltazentrum.ch
 deltazero.ch
 deltazholding-ag.ch
 deltazofingen.ch
@@ -12413,11 +12420,13 @@ democratie-dialogue.ch
 democratie-economique.ch
 democratie-ge.ch
 democratie-initiative.ch
+democratie-live.ch
 democratie-par-projets.ch
 democratie.ch
 democratieactive.ch
 democratiedirectesuisse.ch
 democratiefitness.ch
+democratielive.ch
 democratieparticipative-ge.ch
 democratieparticipative.ch
 democratiesuisse.ch
@@ -12425,7 +12434,9 @@ democratikdesign.ch
 democratsabroad.ch
 democrazia-dialogo.ch
 democrazia-iniziativa.ch
+democrazia-live.ch
 democrazia.ch
+democrazialive.ch
 democrazy.ch
 democs.ch
 demoda.ch
@@ -13396,7 +13407,6 @@ denk-an-wenk.ch
 denk-ansatz.ch
 denk-anstoss.ch
 denk-art13.ch
-denk-asset-management.ch
 denk-atelier.ch
 denk-bar-gehirntraining.ch
 denk-bar.ch
@@ -13667,6 +13677,7 @@ denkplatz.ch
 denkpositiv.ch
 denkpraxis.ch
 denkproducts.ch
+denkproviant.ch
 denkpunkt.ch
 denkraeume.ch
 denkraum-bildung.ch
@@ -18043,7 +18054,6 @@ derek.ch
 derekainscow.ch
 derekhaines.ch
 derekheinba.ch
-derekko.ch
 dereknomalerei.ch
 derekpark.ch
 derekprattwatches.ch
@@ -19204,7 +19214,6 @@ dermapenworld.ch
 dermapharm-direkt.ch
 dermapharm.ch
 dermapharma.ch
-dermaphose.ch
 dermapico.ch
 dermapigmentation.ch
 dermaplan.ch
@@ -20328,6 +20337,7 @@ dertontechniker.ch
 dertorbauer.ch
 dertorfstecher.ch
 dertorweg.ch
+dertotalewiderstand.ch
 dertote.ch
 dertotewinkel.ch
 dertour-reisebuero.ch
@@ -21797,7 +21807,6 @@ designdesign.ch
 designdesire.ch
 designdesk.ch
 designdi.ch
-designdialogue.ch
 designdice.ch
 designding.ch
 designdirect.ch
@@ -22644,6 +22653,7 @@ designx.ch
 designxhealth.ch
 designyou.ch
 designyour.ch
+designyourai.ch
 designyourbike.ch
 designyourbody.ch
 designyourbrand.ch
@@ -22811,6 +22821,7 @@ desipur.ch
 desique.ch
 desir-dame.ch
 desir.ch
+desirablelights.ch
 desirade.ch
 desiray.ch
 desirdecrire.ch
@@ -25525,7 +25536,6 @@ deven9.ch
 devenco.ch
 devenes.ch
 devenez-plus-efficace.ch
-devenez.ch
 devenezplusefficace.ch
 devenhance-d.ch
 devenir-agent.ch
@@ -25878,7 +25888,6 @@ devis-carport-suisse.ch
 devis-carportsuisse.ch
 devis-carrosserie.ch
 devis-chape.ch
-devis-charpente.ch
 devis-chauffage.ch
 devis-cheminee.ch
 devis-climatisation.ch
@@ -25897,7 +25906,6 @@ devis-demenagement.ch
 devis-demenagements.ch
 devis-demenageur.ch
 devis-demenageurs.ch
-devis-electricien.ch
 devis-electricite.ch
 devis-escalier.ch
 devis-facades.ch

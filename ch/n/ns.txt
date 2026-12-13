@@ -1545,7 +1545,6 @@ ns1.easysystems.ch
 ns1.easytux.ch
 ns1.eatorder.ch
 ns1.eb-zuerich.ch
-ns1.ecaftan.ch
 ns1.ecaupo.ch
 ns1.ecodev.ch
 ns1.ecolealaferme.ch
@@ -3883,7 +3882,6 @@ ns1.ymcdns.ch
 ns1.ymed.ch
 ns1.ynovashop.ch
 ns1.yoga-feeling.ch
-ns1.yop.ch
 ns1.youbilanz.ch
 ns1.youhub.ch
 ns1.your-assistant.ch
@@ -3920,7 +3918,6 @@ ns1.zhost.ch
 ns1.ziag.ch
 ns1.zic-network.ch
 ns1.ziil.ch
-ns1.zimmerli-computer.ch
 ns1.zipdns.ch
 ns1.zmo.ch
 ns1.zsit.ch
@@ -3987,6 +3984,8 @@ ns14.q-digital.ch
 ns15.axpr.ch
 ns16.axpr.ch
 ns17.ch
+ns17.yop.ch
+ns18.yop.ch
 ns1848.patriot.ch
 ns1848.patriota.ch
 ns1902.mspa.ch
@@ -4807,7 +4806,6 @@ ns2.easysystems.ch
 ns2.easytux.ch
 ns2.eatorder.ch
 ns2.eb-zuerich.ch
-ns2.ecaftan.ch
 ns2.eclavis.ch
 ns2.ecolealaferme.ch
 ns2.ecolize.ch
@@ -6303,6 +6301,7 @@ ns2.rockethealth-demo.ch
 ns2.rockethealth-dev.ch
 ns2.rockethealth-int.ch
 ns2.rockethealth.ch
+ns2.roe.ch
 ns2.roha.ch
 ns2.rolero.ch
 ns2.rollenspiel.ch
@@ -7052,7 +7051,6 @@ ns2.ylvie.ch
 ns2.ymed.ch
 ns2.ynovashop.ch
 ns2.yoga-feeling.ch
-ns2.yop.ch
 ns2.youbilanz.ch
 ns2.youhub.ch
 ns2.your-assistant.ch
@@ -7086,7 +7084,6 @@ ns2.ziag.ch
 ns2.zic-network.ch
 ns2.ziegelei-schumacher.ch
 ns2.ziil.ch
-ns2.zimmerli-computer.ch
 ns2.zipdns.ch
 ns2.zmo.ch
 ns2.zsit.ch
