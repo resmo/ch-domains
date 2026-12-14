@@ -30,6 +30,7 @@ hs-composite.ch
 hs-construction.ch
 hs-consult.ch
 hs-consulting.ch
+hs-customs.ch
 hs-designs.ch
 hs-dev.ch
 hs-dienstleistungen.ch
@@ -571,7 +572,6 @@ hsk-kantonbern.ch
 hsk-kantonzuerich.ch
 hsk-lehrpersonen.ch
 hsk-lucerne-english-school.ch
-hsk-lvzh.ch
 hsk-portal.ch
 hsk-reers.ch
 hsk-reinigungen.ch
@@ -791,7 +791,6 @@ hsq-exportsltd.ch
 hsq.ch
 hsr-academy.ch
 hsr-arena.ch
-hsr-enhanced.ch
 hsr-gmbh.ch
 hsr-group.ch
 hsr-hydraulics.ch

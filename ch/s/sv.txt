@@ -242,6 +242,7 @@ sva-aargau.ch
 sva-admin.ch
 sva-ag.ch
 sva-attelage.ch
+sva-bern.ch
 sva-bi.ch
 sva-bl.ch
 sva-capital.ch
@@ -253,6 +254,7 @@ sva-gr.ch
 sva-ioot.ch
 sva-kiosque.ch
 sva-lehrstellen.ch
+sva-luzern.ch
 sva-nw.ch
 sva-praxisarena.ch
 sva-schwyz.ch
@@ -264,7 +266,9 @@ sva-thurgau.ch
 sva-wiki.ch
 sva-zg.ch
 sva-zh.ch
+sva-zuerich.ch
 sva-zug.ch
+sva-zurich.ch
 sva.ch
 sva1830.ch
 svaaargau.ch
@@ -2983,7 +2987,6 @@ svvs.ch
 svvsolution.ch
 svvsolutionag.ch
 svvw.ch
-svw-aargau.ch
 svw-asc.ch
 svw-wildcard.ch
 svw-zh.ch

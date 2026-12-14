@@ -4327,7 +4327,6 @@ xn--berg-gggel-feb.ch
 xn--berg-htte-v9a.ch
 xn--berg-kse-5za.ch
 xn--berg-kserei-q8a.ch
-xn--berg-rumung-q8a.ch
 xn--berg-trume-w5a.ch
 xn--berg-umzge-heb.ch
 xn--bergabe-m2a.ch
@@ -4437,7 +4436,6 @@ xn--bergrahmfrischkse-4qb.ch
 xn--bergrestaurant-stralrfi-wpc.ch
 xn--bergrssen-47a4d.ch
 xn--bergrten-3za9u.ch
-xn--bergrumung-u5a.ch
 xn--bergschtig-eeb.ch
 xn--bergsge-9wa.ch
 xn--bergsj1800-jcb.ch
@@ -4448,8 +4446,6 @@ xn--bergstube-etliberg-v6b.ch
 xn--bergstube-zrich-9vb.ch
 xn--bergstubezrich-psb.ch
 xn--bergtrume-02a.ch
-xn--bergumzege-geb.ch
-xn--bergumzge-w9a.ch
 xn--bergunflle-w5a.ch
 xn--bergwaldchrli-rmb.ch
 xn--bergwanderdrfer-jtb.ch
@@ -4848,6 +4844,7 @@ xn--bettinht-5za.ch
 xn--bettmmpfeli-xhb.ch
 xn--bettwaeschegnstig-e3b.ch
 xn--bettwanzen-bekmpfen-twb.ch
+xn--bettwanzen-graubnden-4ec.ch
 xn--bettwanzen-schnffler-3ec.ch
 xn--bettwanzen-sprhund-y6b.ch
 xn--bettwanzen-sprnase-y6b.ch
@@ -5828,6 +5825,7 @@ xn--bler-loa.ch
 xn--blesli-4ya.ch
 xn--bletetraum-beb.ch
 xn--bleu-barr-j4a.ch
+xn--bleu-fonc-j4a.ch
 xn--bleu-lzard-g7a.ch
 xn--bleubarr-i1a.ch
 xn--blewin-4ya.ch
@@ -6444,6 +6442,7 @@ xn--bnzigerpartnerag-vnb.ch
 xn--bnzli-ag-65a.ch
 xn--bnzli-baby-9db.ch
 xn--bnzli-kva.ch
+xn--bnzli-shop-9db.ch
 xn--bnzli-stiftung-gsb.ch
 xn--bnzlibazar-9db.ch
 xn--bnzlibier-q9a.ch
@@ -20061,6 +20060,7 @@ xn--gerichtsprsidentin-utb.ch
 xn--geridate-zza.ch
 xn--gerihalle-u2a.ch
 xn--gerihell-zza.ch
+xn--gerimassage-k8a.ch
 xn--gerimuseum-p5a.ch
 xn--gerisee-4wa.ch
 xn--gerisnhatelier-bib.ch
@@ -30396,7 +30396,6 @@ xn--kita-bruggbchli-blb.ch
 xn--kita-btschwil-1ob.ch
 xn--kita-dorfhsli-kfb.ch
 xn--kita-dttwil-q8a.ch
-xn--kita-emmenbrcke-bwb.ch
 xn--kita-frchdachs-cib.ch
 xn--kita-froschknig-ktb.ch
 xn--kita-glckspilz-msb.ch
@@ -34959,7 +34958,6 @@ xn--lsungen-90a.ch
 xn--lsungen-am-puls-der-zeit-loc.ch
 xn--lsungenampulsderzeit-39b.ch
 xn--lsungenimalter-vpb.ch
-xn--lsungfinder-rfb.ch
 xn--lsungs-art-ecb.ch
 xn--lsungs-bild-rfb.ch
 xn--lsungs-fabrik-imb.ch
@@ -39668,7 +39666,6 @@ xn--munotglcklein-omb.ch
 xn--munotglggli-xfb.ch
 xn--muntermesli-zhb.ch
 xn--munz-umzge-heb.ch
-xn--munzurdner-kcb.ch
 xn--muotagnom-32a.ch
 xn--mur-pierre-sche-5mb.ch
 xn--murati-gebudetechnik-kzb.ch
@@ -46036,6 +46033,7 @@ xn--regionalproduktezrioberland-y3c.ch
 xn--regionalspitler-clb.ch
 xn--regionzrichsee-msb.ch
 xn--regionzrioberland-82b.ch
+xn--regiormpel-feb.ch
 xn--regiowrme-02a.ch
 xn--regium-schdlingshilfe-f2b.ch
 xn--regsau24-65a.ch
@@ -49999,6 +49997,7 @@ xn--schnffelnasen-zob.ch
 xn--schnffelparadies-mzb.ch
 xn--schnffelpost-glb.ch
 xn--schnffelspass-zob.ch
+xn--schnffelstube-zob.ch
 xn--schnffeltreff-zob.ch
 xn--schnffler-t9a.ch
 xn--schnfrberei-p8a5u.ch
@@ -56949,6 +56948,7 @@ xn--tpferstube-davos-mwb.ch
 xn--tpferwaren-ecb.ch
 xn--tpferwerkstatt-vpb.ch
 xn--tpfli-jua.ch
+xn--tpfli-kva.ch
 xn--tpflischisser-wob.ch
 xn--tpflischysser-wob.ch
 xn--tpfliufemi-9db.ch
@@ -64722,7 +64722,6 @@ xnswiss.ch
 xnt.ch
 xnte.ch
 xntuf.ch
-xnu.ch
 xnud.ch
 xnunez.ch
 xnutrition.ch

@@ -931,6 +931,7 @@ scan-plus.ch
 scan-point.ch
 scan-profi.ch
 scan-profis.ch
+scan-qrcode.ch
 scan-shop.ch
 scan-sight.ch
 scan-soumission.ch
@@ -1253,6 +1254,7 @@ scann3d.ch
 scanncut.ch
 scanned.ch
 scannell.ch
+scannemoi.ch
 scannen.ch
 scannen24.ch
 scanner-laser-3d-construction.ch
@@ -1290,6 +1292,7 @@ scanone.ch
 scanor.ch
 scanora.ch
 scanory.ch
+scanova.ch
 scanpan.ch
 scanpanion.ch
 scanparking.ch
@@ -2054,6 +2057,7 @@ sceneit.ch
 scenemat.ch
 sceneme.ch
 scenemobile.ch
+sceneo.ch
 sceneproject.ch
 sceneremorque.ch
 scenergie.ch
@@ -3239,6 +3243,7 @@ schaepper.ch
 schaeppi-basel.ch
 schaeppi-bauleitungen.ch
 schaeppi-engineering.ch
+schaeppi-finanz.ch
 schaeppi-meier.ch
 schaeppi-messer.ch
 schaeppi-stgallen.ch
@@ -6410,6 +6415,7 @@ schellinfra.ch
 schelling-bau.ch
 schelling-landmaschinen.ch
 schelling-uitikon-2026.ch
+schelling-websites.ch
 schelling.ch
 schellingag.ch
 schellingart.ch
@@ -9045,6 +9051,7 @@ schinkansen.ch
 schinke.ch
 schinkelshoek.ch
 schinken.ch
+schinkenhalter.ch
 schinkenheu.ch
 schinkenkoenig.ch
 schinkenland.ch
@@ -15390,7 +15397,6 @@ schmuckschmiedebrunnen.ch
 schmuckschmitte.ch
 schmuckschwyz.ch
 schmuckscout24.ch
-schmucksecondhand.ch
 schmuckset.ch
 schmucksets.ch
 schmuckshop.ch
@@ -16476,6 +16482,7 @@ schneider-automaten.ch
 schneider-automobile.ch
 schneider-autoreisen.ch
 schneider-ayurveda.ch
+schneider-bau-design.ch
 schneider-bau.ch
 schneider-bedachungen.ch
 schneider-beratung.ch
@@ -17885,6 +17892,7 @@ schnueffelpost.ch
 schnueffelschatz.ch
 schnueffelspass.ch
 schnueffelstaat.ch
+schnueffelstube.ch
 schnueffi.ch
 schnueffler-gugge.ch
 schnueffler.ch
@@ -22958,10 +22966,12 @@ schubergphilis.ch
 schubert-bedachungen.ch
 schubert-classic.ch
 schubert-coaching.ch
+schubert-data.ch
 schubert-media.ch
 schubert-travel.ch
 schubert.ch
 schubert2028.ch
+schubertdata.ch
 schuberth.ch
 schubertiade-enfants.ch
 schubertiade-zuerich.ch
@@ -26307,7 +26317,6 @@ schulfarben.ch
 schulfasnacht.ch
 schulfenster.ch
 schulferien-ch.ch
-schulferien-kalender.ch
 schulferien-schweiz.ch
 schulferien.ch
 schulferiench.ch
@@ -31043,7 +31052,6 @@ schweizer-retoure.ch
 schweizer-retouren.ch
 schweizer-revue.ch
 schweizer-rezept-helden.ch
-schweizer-rezepte.ch
 schweizer-rezepthelden.ch
 schweizer-rheinsalinen.ch
 schweizer-riesenrad.ch
@@ -32964,6 +32972,7 @@ schweizerzahntechnik.ch
 schweizerzauberer.ch
 schweizerzeit-stiftung.ch
 schweizerzeit.ch
+schweizerzeitstiftung.ch
 schweizerzeitung.ch
 schweizerzimmerli.ch
 schweizerzoll.ch
@@ -33168,7 +33177,6 @@ schweizpilgerfahrten.ch
 schweizplaner.ch
 schweizplattenkunst.ch
 schweizplus.ch
-schweizpokale.ch
 schweizpoker.ch
 schweizpokeronline.ch
 schweizpoppers.ch
@@ -35142,6 +35150,7 @@ scialla.ch
 scialli.ch
 sciamanaurbana.ch
 sciamanesimo.ch
+sciamanismo.ch
 sciamanna.ch
 sciamano.ch
 sciamanourbano.ch
