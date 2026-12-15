@@ -295,6 +295,7 @@ ns.itris.ch
 ns.itu.ch
 ns.itzug.ch
 ns.jacquespiller.ch
+ns.jereileu.ch
 ns.jjcr.ch
 ns.joie-shop.ch
 ns.jthosting.ch
@@ -1386,6 +1387,7 @@ ns1.dcwn.ch
 ns1.dd-informatic.ch
 ns1.ddis.ch
 ns1.de-la-ferme.ch
+ns1.decimalmath.ch
 ns1.decogil.ch
 ns1.defaultgw.ch
 ns1.deimos.ch
@@ -2223,7 +2225,6 @@ ns1.jon02.ch
 ns1.jordan-renovations.ch
 ns1.joye.ch
 ns1.jp-rosselet-cosmetics.ch
-ns1.jp-rosselet.ch
 ns1.jprosselet.ch
 ns1.jpservices.ch
 ns1.jpu.eraw.ch
@@ -2275,7 +2276,6 @@ ns1.kmu-dns.ch
 ns1.kmu-office.ch
 ns1.kmu2.ch
 ns1.kmu365.ch
-ns1.kmuonlinepartner.ch
 ns1.kneubis.ch
 ns1.koch-design.ch
 ns1.koch.ch
@@ -2995,6 +2995,7 @@ ns1.proton.ch
 ns1.protonmail.ch
 ns1.protontech.ch
 ns1.protonvpn.ch
+ns1.pruef.ch
 ns1.psah.ch
 ns1.pschuetz.ch
 ns1.psychiatriespitex-isik.ch
@@ -4663,6 +4664,7 @@ ns2.dd-informatic.ch
 ns2.ddis.ch
 ns2.de-la-ferme.ch
 ns2.dearsolidaritesuisse.ch
+ns2.decimalmath.ch
 ns2.decogil.ch
 ns2.defaultgw.ch
 ns2.defect.ch
@@ -5465,7 +5467,6 @@ ns2.jokpictures.ch
 ns2.jon02.ch
 ns2.jordan-renovations.ch
 ns2.jp-rosselet-cosmetics.ch
-ns2.jp-rosselet.ch
 ns2.jprosselet.ch
 ns2.jpservices.ch
 ns2.jpu.eraw.ch
@@ -5516,7 +5517,6 @@ ns2.kmu-datacenter.ch
 ns2.kmu-dns.ch
 ns2.kmu2.ch
 ns2.kmu365.ch
-ns2.kmuonlinepartner.ch
 ns2.knpf.ch
 ns2.koch-design.ch
 ns2.koch.ch
@@ -6189,6 +6189,7 @@ ns2.proton.ch
 ns2.protonmail.ch
 ns2.protontech.ch
 ns2.protonvpn.ch
+ns2.pruef.ch
 ns2.psah.ch
 ns2.pschuetz.ch
 ns2.psychiatriespitex-isik.ch
@@ -7683,6 +7684,7 @@ ns3.prosecure.ch
 ns3.proton.ch
 ns3.protonmail.ch
 ns3.protonvpn.ch
+ns3.pruef.ch
 ns3.psah.ch
 ns3.pschuetz.ch
 ns3.ptrnca.ch

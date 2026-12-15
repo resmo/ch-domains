@@ -1013,7 +1013,6 @@ xn--alpenklte-02a.ch
 xn--alpenkruter-r8a.ch
 xn--alpenkruterbrot-6kb.ch
 xn--alpenkse-5za.ch
-xn--alpenlnd-5za.ch
 xn--alpenlnder-v5a.ch
 xn--alpenlndisch-lcb.ch
 xn--alpenpftli-kcb.ch
@@ -1504,6 +1503,7 @@ xn--anhnger-kaufen-7hb.ch
 xn--anhnger-kurs-icb.ch
 xn--anhnger-land-icb.ch
 xn--anhnger-lenzburg-xnb.ch
+xn--anhnger-mieten-7hb.ch
 xn--anhnger-mieten-schaffhausen-dkc.ch
 xn--anhnger-plakatwerbung-71b.ch
 xn--anhnger-ranch-dfb.ch
@@ -2289,6 +2289,7 @@ xn--atemundkrperwerk-twb.ch
 xn--ateschtdomne-pcb.ch
 xn--athena-dnger-klb.ch
 xn--athenadnger-zhb.ch
+xn--athertrade-x7a.ch
 xn--athltisme-e4a.ch
 xn--atlaslogie-stbli-vzb.ch
 xn--atmat-lva.ch
@@ -10799,8 +10800,6 @@ xn--compagnie-financire-immobilire-vwcl.ch
 xn--compagniedesdeuxmarchs-v8b.ch
 xn--compagniefinancireimmobilire-wqck.ch
 xn--comparateur-3me-pilier-z7b.ch
-xn--comparis-rumung-9kb.ch
-xn--comparisrumung-eib.ch
 xn--compidkti-57a.ch
 xn--complementairesant-swb.ch
 xn--complments-alimentaires-fcc.ch
@@ -11814,7 +11813,6 @@ xn--delikatessen-schr-5qb.ch
 xn--delikatessengeschft-wwb.ch
 xn--delikatessenschr-9nb.ch
 xn--delikt-pdagogik-7kb.ch
-xn--delinear-mbelwerksttte-j5b63b.ch
 xn--delivros-orellfssli-kbc.ch
 xn--delivrosorellfssli-z6b.ch
 xn--delixbodenbelge-dlb.ch
@@ -12928,7 +12926,6 @@ xn--dnkfabrik-v2a.ch
 xn--dnkfabrik-wdi-bfbk.ch
 xn--dnki-trllikon-wobg.ch
 xn--dnki-wrmetechnik-0nb04b.ch
-xn--dnklabor-0za.ch
 xn--dnkmal-bua.ch
 xn--dnkpartner-q5a.ch
 xn--dnkwrk-buad.ch
@@ -13863,8 +13860,10 @@ xn--eigebrtler-jcb.ch
 xn--eigenbrtler-xfb.ch
 xn--eigenheimglck-6ob.ch
 xn--eigenheimkufer-fib.ch
+xn--eigenheimprfer-qsb.ch
 xn--eigenhndig-stark-0nb.ch
 xn--eigenhndig-v5a.ch
+xn--eigenraum-krpertherapie-ilc.ch
 xn--eigenstndig-r8a.ch
 xn--eigenstndigkeit-6kb.ch
 xn--eigenstrke-w5a.ch
@@ -16571,6 +16570,8 @@ xn--fichtenschsslingbutter-3hc.ch
 xn--fichtenschsslingkse-wwb48a.ch
 xn--fickbrse24-icb.ch
 xn--ficken-likr-0fb.ch
+xn--fides-genve-69a.ch
+xn--fidesgenve-66a.ch
 xn--fiduciaire-indpendant-o5b.ch
 xn--fiduciaire-neuchtel-qvb.ch
 xn--fiduciairedegenve-6sb.ch
@@ -16619,7 +16620,6 @@ xn--finanz-treuhand-zrich-pic.ch
 xn--finanzberater-zrich-kbc.ch
 xn--finanzbro-w9a.ch
 xn--finanzfhrerschein-82b.ch
-xn--finanzglck-heb.ch
 xn--finanzhilfe-pflegende-angehrige-xdd.ch
 xn--finanziell-souvern-1tb.ch
 xn--finanzielle-fhrung-y6b.ch
@@ -17261,6 +17261,7 @@ xn--fn-tja.ch
 xn--fn-via.ch
 xn--fn-viaa.ch
 xn--fn-x-5qa.ch
+xn--fndig-kva.ch
 xn--fnf-hoa.ch
 xn--fnf-sterne-9db.ch
 xn--fnf-sterne-los-gsb.ch
@@ -17350,6 +17351,7 @@ xn--fomo-zrich-feb.ch
 xn--fonction-cinma-mkb.ch
 xn--fond-3ra.ch
 xn--fond-htte-t9ac.ch
+xn--fond-luzern-whb.ch
 xn--fondation-grand-ttras-r5b.ch
 xn--fondation-nergie-kqb.ch
 xn--fondation-st-barthlemy-s8b.ch
@@ -17361,6 +17363,7 @@ xn--fondbeizli-chur-2vb.ch
 xn--fondbeizlichur-jsb.ch
 xn--fondchs-bxa7s.ch
 xn--fonddcran-f4a.ch
+xn--fonds-gnstig-jlb.ch
 xn--fonds-quitas-cdb.ch
 xn--fondsbrse-swiss-etb.ch
 xn--fondsbrseswiss-0pb.ch
@@ -17619,7 +17622,6 @@ xn--franz-grter-0hb.ch
 xn--franz-umzge-1hb.ch
 xn--franze-gipsergeschft-szb.ch
 xn--franziska-hrlimann-w6b.ch
-xn--franziska-wrth-qsb.ch
 xn--franziskabrki-5ob.ch
 xn--franziskagrtter-9vb.ch
 xn--franziskahrlimann-c3b.ch
@@ -18582,6 +18584,7 @@ xn--fteli-jua.ch
 xn--ftelibox-n4a.ch
 xn--ftelichaschte-imb.ch
 xn--fteviking-l4a.ch
+xn--ftf-fssler-u5a.ch
 xn--ftli-moa0i.ch
 xn--ftnergie-c1a.ch
 xn--fttern-3ya.ch
@@ -23152,6 +23155,7 @@ xn--gsertrckli-q5aa3v.ch
 xn--gsgen-jua.ch
 xn--gsgergin-n4a.ch
 xn--gsi-hoa.ch
+xn--gsklte-dua.ch
 xn--gsnder-4ya.ch
 xn--gsnderbasel-uhb.ch
 xn--gsngli-cua.ch
@@ -24536,6 +24540,7 @@ xn--heizle-zxa.ch
 xn--heizleinkauf-7ib.ch
 xn--heizlexperten-lmb.ch
 xn--heizlfter-u9a.ch
+xn--heizlfter-ventilator-tec.ch
 xn--heizlhandel-ufb.ch
 xn--heizlhotline-7ib.ch
 xn--heizlinfo-37a.ch
@@ -29420,6 +29425,7 @@ xn--kchenhauptstadtderschweiz-fwc.ch
 xn--kchenhauptstadtschweiz-slc.ch
 xn--kchenhaus-q9a.ch
 xn--kchenheld-q9a.ch
+xn--kchenhelden-thb.ch
 xn--kchenhelfer-thb.ch
 xn--kchenhersteller-zvb.ch
 xn--kchenhilfe-9db.ch
@@ -35409,7 +35415,6 @@ xn--lwenherzpersonal-mwb.ch
 xn--lwenhfe-rorschach-zzbe.ch
 xn--lwenhof-90a.ch
 xn--lwenimmo-n4a.ch
-xn--lwenkind-n4a.ch
 xn--lwenkleider-rfb.ch
 xn--lwenkopf-n4a.ch
 xn--lwenkurier-ecb.ch
@@ -35514,7 +35519,6 @@ xn--maana-pta.ch
 xn--mab-joa.ch
 xn--maba-grten-v5a.ch
 xn--mabeaut-hya.ch
-xn--maby-dpa.ch
 xn--mac-hrzeler-xhb.ch
 xn--macarle-6xa.ch
 xn--macarons-ladure-onb.ch
@@ -37526,6 +37530,7 @@ xn--mezzaselver-schtzen-kbc.ch
 xn--mfag-5qa.ch
 xn--mff-sna.ch
 xn--mffe-5qa.ch
+xn--mfh-hngert-u5a.ch
 xn--mfhdrfli-q4a.ch
 xn--mfi-sna.ch
 xn--mg-rthi-q2a.ch
@@ -38757,6 +38762,7 @@ xn--mnsterhofspectaculum-pec.ch
 xn--mnsterland-9db.ch
 xn--mnsterlingen-dlb.ch
 xn--mnsterlingen24-gsb.ch
+xn--mnsterlingenjass-jzb.ch
 xn--mnstermrt-12a1x.ch
 xn--mnsterplatz-thb.ch
 xn--mnstertal-q9a.ch
@@ -39096,6 +39102,7 @@ xn--morelloglanzgrn-dwb.ch
 xn--morf-bodenbelge-dlb.ch
 xn--morf-grten-v5a.ch
 xn--morfbodenbelge-hib.ch
+xn--morg-ooa.ch
 xn--morganellamachtsmglich-bic.ch
 xn--morgartenhtte-5ob.ch
 xn--morgengold-frhstcksdienste-b0cd.ch
@@ -41826,7 +41833,6 @@ xn--orima-esa.ch
 xn--orl-barfsserplatz-92b.ch
 xn--orl-praxis-zrich-uzb.ch
 xn--orl-zrich-u9a.ch
-xn--orlando-btiment-ckb.ch
 xn--orlian-cva.ch
 xn--orlndo-dua.ch
 xn--orma-dpa.ch
@@ -42312,6 +42318,7 @@ xn--parkettbden-yfb.ch
 xn--parkettbelge-pcb.ch
 xn--parkettflsterer-7vb.ch
 xn--parkettgnstig-3ob.ch
+xn--parkettknig-yfb.ch
 xn--parkettksnacht-nsb.ch
 xn--parkettl-t4a.ch
 xn--parkettlegerzrich-f3b.ch
@@ -43370,6 +43377,7 @@ xn--pierre-franois-qjb.ch
 xn--pierrealiz-k7a.ch
 xn--pierrelumire-6db.ch
 xn--pierres-de-gu-nhb.ch
+xn--pietra-dco-i7a.ch
 xn--pietrobon-klte-gib.ch
 xn--pietrobon-kltetechnik-g2b.ch
 xn--pietrobonkltetechnik-kzb.ch
@@ -44196,6 +44204,7 @@ xn--prettykr-d6a.ch
 xn--pretuvalgrippeunderkltung-4ec.ch
 xn--prewiewernhrungsberatung-sommer-zvc.ch
 xn--prez-vers-noraz-nnb.ch
+xn--prf-ioa.ch
 xn--prf-nach-75a.ch
 xn--prfadapter-beb.ch
 xn--prfag-lva.ch
@@ -46438,6 +46447,8 @@ xn--retos-spezialitten-ztb.ch
 xn--retosprli-57a.ch
 xn--retour--soi-e7a.ch
 xn--retowhlen-z2a.ch
+xn--retrait-hya.ch
+xn--retraite-h1a.ch
 xn--retraits-hrc-heb.ch
 xn--retraits-tva-heb.ch
 xn--retri-kchen-zhb.ch
@@ -46617,6 +46628,7 @@ xn--rheinsanitr-u8a.ch
 xn--rheintal-homopathie-16b.ch
 xn--rheintal-oberlnder-schwingerverband-j7c.ch
 xn--rheintalpraxis-homopathie-gsc.ch
+xn--rheintransportumzge-mbc.ch
 xn--rheinwrts-02a.ch
 xn--rheuma-zrichsee-6vb.ch
 xn--rheumarzte-v5a.ch
@@ -51805,6 +51817,7 @@ xn--sexzrich-95a.ch
 xn--seymazmtal-h7a.ch
 xn--sf-bro-6ya.ch
 xn--sf-sanitr-22a.ch
+xn--sfbro-mva.ch
 xn--sferli-3ya.ch
 xn--sffig-kva.ch
 xn--sfgt-koac.ch
@@ -52668,7 +52681,6 @@ xn--sollberger-bgli-ktb.ch
 xn--sollbergerbgli-5pb.ch
 xn--solne-6ra.ch
 xn--soloqualitt-u8a.ch
-xn--solothurn-homopathie-gbc.ch
 xn--solothurn-stadtfhrungen-rpc.ch
 xn--solothurn-umzge-cwb.ch
 xn--solothurner-spitler-vwb.ch
@@ -53080,6 +53092,7 @@ xn--spielgruppevoguhsli-lbc.ch
 xn--spielgruppezauberchugl-m5b.ch
 xn--spielhuser-v5a.ch
 xn--spielknig-57a.ch
+xn--spielpckli-v5a.ch
 xn--spielplatz-gerte-8nb.ch
 xn--spielplatz-prfer-vzb.ch
 xn--spielplatzgert-iib.ch
@@ -56571,7 +56584,6 @@ xn--tierhomopathie-brunner-0hc.ch
 xn--tierhomopathie-chappuis-elc.ch
 xn--tierhomopathie-egli-w6b.ch
 xn--tierhomopathie-gr-5zb.ch
-xn--tierhomopathie-solothurn-roc.ch
 xn--tierhomopathie-st-gallen-roc.ch
 xn--tierhotelfnfstern-c3b.ch
 xn--tierische-raritten-ztb.ch
@@ -59637,7 +59649,6 @@ xn--wachstuch-nhen-gib.ch
 xn--wachstumsmrkte-impulse-94b.ch
 xn--wachtelknig-yfb.ch
 xn--wachtelzubehr-tmb.ch
-xn--wachter-sanitr-iib.ch
 xn--wachtergrten-ncb.ch
 xn--wado-schneefrsen-7nb.ch
 xn--waermedmmung-mcb.ch
@@ -63060,7 +63071,6 @@ xn--zmmebringe-q5a.ch
 xn--zmmedusse-v2a.ch
 xn--zmmegahtsbesser-0kb.ch
 xn--zmmegohtsbesser-0kb.ch
-xn--zmmekoche-v2a.ch
 xn--zmp-qla.ch
 xn--zmsicher-0zab.ch
 xn--zmsii-grab.ch

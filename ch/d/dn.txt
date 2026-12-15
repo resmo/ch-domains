@@ -87,7 +87,6 @@ dnahealthcheck.ch
 dnahost.ch
 dnai.ch
 dnail-s.ch
-dnaim.ch
 dnair.ch
 dnajewelry.ch
 dnajobs.ch
@@ -570,6 +569,7 @@ dns1.ewcsdns.ch
 dns1.ewdns.ch
 dns1.ewpoc.ch
 dns1.ewtestdns.ch
+dns1.exigo-cloud.ch
 dns1.exigo.ch
 dns1.fenaco.ch
 dns1.firestarter.ch
@@ -844,6 +844,7 @@ dns2.ewcsdns.ch
 dns2.ewdns.ch
 dns2.ewpoc.ch
 dns2.ewtestdns.ch
+dns2.exigo-cloud.ch
 dns2.exigo.ch
 dns2.fenaco.ch
 dns2.firestarter.ch

@@ -21,6 +21,7 @@ s-a-b.ch
 s-a-c.ch
 s-a-f-e.ch
 s-a-g.ch
+s-a-hinz.ch
 s-a-m-am-albis.ch
 s-a-m.ch
 s-a-n.ch
@@ -287,7 +288,6 @@ s-f-b.ch
 s-f-c-gmbh.ch
 s-f-c.ch
 s-f-g.ch
-s-f-h.ch
 s-f-k.ch
 s-f-s.ch
 s-f-t.ch
@@ -776,6 +776,7 @@ s-stylisthair.ch
 s-swiss.ch
 s-sy.ch
 s-systems.ch
+s-t-a-d-a-r-t.ch
 s-t-a-r-t-u-p.ch
 s-t-a-r-t.ch
 s-t-a-t-s.ch
