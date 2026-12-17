@@ -2276,7 +2276,6 @@ ns1.kmu-dns.ch
 ns1.kmu-office.ch
 ns1.kmu2.ch
 ns1.kmu365.ch
-ns1.kneubis.ch
 ns1.koch-design.ch
 ns1.koch.ch
 ns1.kohler-sutter.ch
@@ -3172,7 +3171,6 @@ ns1.sauvegarde-geneve.ch
 ns1.savvy.ch
 ns1.sb-akademie.ch
 ns1.sbakademie.ch
-ns1.sbet88.ch
 ns1.sbhost.ch
 ns1.sbiz.ch
 ns1.sbru.ch
@@ -3290,6 +3288,7 @@ ns1.sidneyfriedrich.ch
 ns1.sidora.ch
 ns1.sigkill.ch
 ns1.sigmacare.ch
+ns1.sihltech.ch
 ns1.siin.ch
 ns1.sikom.ch
 ns1.silent-effect.ch
@@ -3760,6 +3759,7 @@ ns1.webkeeper.ch
 ns1.weblabs.ch
 ns1.webland.ch
 ns1.webload.ch
+ns1.webmix.ch
 ns1.weboffice.ch
 ns1.webopolis.ch
 ns1.weboss.ch
@@ -6356,7 +6356,6 @@ ns2.sauvegarde-geneve.ch
 ns2.savvy.ch
 ns2.sb-akademie.ch
 ns2.sbakademie.ch
-ns2.sbet88.ch
 ns2.sbhost.ch
 ns2.sbiz.ch
 ns2.sc-ns.ch
@@ -6478,6 +6477,7 @@ ns2.sidora.ch
 ns2.sight-sound.ch
 ns2.sigkill.ch
 ns2.sigmacare.ch
+ns2.sihltech.ch
 ns2.siin.ch
 ns2.sikom.ch
 ns2.silvis-dollhouse-land.ch
@@ -6937,6 +6937,7 @@ ns2.webkeeper.ch
 ns2.weblabs.ch
 ns2.webland.ch
 ns2.webload.ch
+ns2.webmix.ch
 ns2.webmoreplus.ch
 ns2.weboffice.ch
 ns2.webopolis.ch
@@ -8560,6 +8561,7 @@ nska.ch
 nskd.ch
 nskdl.ch
 nskeurope.ch
+nskoolkids.ch
 nskthun.ch
 nskv.ch
 nskz.ch
