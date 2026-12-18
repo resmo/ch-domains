@@ -559,7 +559,6 @@ ns01.fides.ch
 ns01.fis-he.ch
 ns01.ginta.ch
 ns01.globalpoint.ch
-ns01.gryn.ch
 ns01.gscr.ch
 ns01.gva.ch
 ns01.heig-vd.ch
@@ -709,6 +708,7 @@ ns1.2za.ch
 ns1.3kweb.ch
 ns1.3me.ch
 ns1.3wpower.ch
+ns1.3za.ch
 ns1.4m3.ch
 ns1.4sl.ch
 ns1.4solution.ch
@@ -930,7 +930,6 @@ ns1.ayekat.ch
 ns1.aymonsam.ch
 ns1.aytec.ch
 ns1.azuris.ch
-ns1.b23.ch
 ns1.baanchantrathaimassage.ch
 ns1.babyshiatsu-zuerioberland.ch
 ns1.bachmann-bbb.ch
@@ -1374,7 +1373,6 @@ ns1.datenpark.ch
 ns1.datenverkehr.ch
 ns1.datimo.ch
 ns1.davidmarsden.ch
-ns1.davinci-pizzeria.ch
 ns1.dbg.ch
 ns1.dc-visual.ch
 ns1.dc1.ch
@@ -1606,7 +1604,6 @@ ns1.ergia.ch
 ns1.ergocrp.ch
 ns1.ervocom.ch
 ns1.escapade.ch
-ns1.escortindex.ch
 ns1.esede.ch
 ns1.eshop-it.ch
 ns1.esja.ch
@@ -1878,6 +1875,7 @@ ns1.grocy.ch
 ns1.groupemutuel.ch
 ns1.gruppo-tfm.ch
 ns1.gruppourani.ch
+ns1.gryn.ch
 ns1.gsdnet.ch
 ns1.gsponerjm.ch
 ns1.guests.ch
@@ -2538,6 +2536,7 @@ ns1.mietauto24.ch
 ns1.mikroelek.ch
 ns1.milkycloud.ch
 ns1.mints-hosting.ch
+ns1.mio-dominio.ch
 ns1.miomedia.ch
 ns1.mipla.ch
 ns1.miramedia.ch
@@ -2945,6 +2944,7 @@ ns1.pomzeddesign.ch
 ns1.pomzedroot1.ch
 ns1.pool-informatik.ch
 ns1.pop24.ch
+ns1.popstar.ch
 ns1.portailpaysannes.ch
 ns1.portailpaysannessuisses.ch
 ns1.portailpaysans.ch
@@ -4007,6 +4007,7 @@ ns2.2gethr.ch
 ns2.3kweb.ch
 ns2.3me.ch
 ns2.3wpower.ch
+ns2.3za.ch
 ns2.4m3.ch
 ns2.4sl.ch
 ns2.4solution.ch
@@ -4220,7 +4221,6 @@ ns2.axnet.ch
 ns2.axuris.ch
 ns2.aytec.ch
 ns2.azuris.ch
-ns2.b23.ch
 ns2.b2b-consult.ch
 ns2.b2bconsult.ch
 ns2.baanchantrathaimassage.ch
@@ -4653,7 +4653,6 @@ ns2.datawire.ch
 ns2.dataworld-consulting.ch
 ns2.datcom.ch
 ns2.datenpark.ch
-ns2.davinci-pizzeria.ch
 ns2.dbg.ch
 ns2.dc-visual.ch
 ns2.dc1.ch
@@ -4866,7 +4865,6 @@ ns2.erdgeist.ch
 ns2.ergia.ch
 ns2.ergocrp.ch
 ns2.ervocom.ch
-ns2.escortindex.ch
 ns2.esede.ch
 ns2.eshop-it.ch
 ns2.esja.ch
@@ -5760,6 +5758,7 @@ ns2.midix.ch
 ns2.mikroelek.ch
 ns2.milkycloud.ch
 ns2.mints-hosting.ch
+ns2.mio-dominio.ch
 ns2.miomedia.ch
 ns2.mipla.ch
 ns2.miramedia.ch
@@ -6140,6 +6139,7 @@ ns2.pool-informatik.ch
 ns2.poole.ch
 ns2.pop24.ch
 ns2.popnet.ch
+ns2.popstar.ch
 ns2.populaer.ch
 ns2.portailpaysannes.ch
 ns2.portailpaysannessuisses.ch
@@ -7190,7 +7190,6 @@ ns3.awk.ch
 ns3.axanet.ch
 ns3.axuris.ch
 ns3.aytec.ch
-ns3.b23.ch
 ns3.babs2.ch
 ns3.bagnoud.ch
 ns3.bargnac.ch

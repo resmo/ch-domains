@@ -27,7 +27,6 @@ km-h.ch
 km-handwerk.ch
 km-holzdesign.ch
 km-holzshop.ch
-km-immo-haus.ch
 km-immo.ch
 km-immobilien.ch
 km-individual.ch
@@ -823,6 +822,7 @@ kmu-leaders.ch
 kmu-leads.ch
 kmu-leasing.ch
 kmu-lebensqualitaet-coach.ch
+kmu-lebenswerk.ch
 kmu-lehrbetriebsverbund.ch
 kmu-lehrgang.ch
 kmu-lifecycle.ch
@@ -1053,6 +1053,7 @@ kmu-symposium.ch
 kmu-taeuffelen.ch
 kmu-tag.ch
 kmu-tagung.ch
+kmu-takeover.ch
 kmu-tax.ch
 kmu-team.ch
 kmu-tech-radar.ch
@@ -1415,6 +1416,7 @@ kmuinvestor.ch
 kmuiq.ch
 kmuit-support.ch
 kmuit.ch
+kmuitcheck.ch
 kmuitsecurity.ch
 kmujob.ch
 kmujobs.ch
@@ -1442,6 +1444,7 @@ kmukrisenfit.ch
 kmulab.ch
 kmuland.ch
 kmuleasing.ch
+kmulebenswerk.ch
 kmulegal.ch
 kmulifecycle.ch
 kmulight.ch
@@ -1772,9 +1775,11 @@ kmvw.ch
 kmvzh.ch
 kmw-designwerks.ch
 kmw-electric.ch
+kmw-mobility.ch
 kmw-sanitaer.ch
 kmw.ch
 kmwedding25.ch
+kmwmobility.ch
 kmwv.ch
 kmx.ch
 kmxkarts.ch

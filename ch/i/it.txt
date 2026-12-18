@@ -895,6 +895,7 @@ it-service-abo.ch
 it-service-basel.ch
 it-service-desk.ch
 it-service-flatrate.ch
+it-service-gisch.ch
 it-service-keller.ch
 it-service-management.ch
 it-service-plan.ch
@@ -1018,6 +1019,7 @@ it-support-basel.ch
 it-support-buelach.ch
 it-support-business.ch
 it-support-center.ch
+it-support-desk.ch
 it-support-diessenhofen.ch
 it-support-duebendorf.ch
 it-support-eu.ch
@@ -1225,6 +1227,7 @@ it14.ch
 it1585.ch
 it1a.ch
 it2-solutions.ch
+it2.ch
 it23.ch
 it24.ch
 it2bsecurity.ch
@@ -2203,7 +2206,9 @@ itcw.ch
 itcwerkzeuge.ch
 itcwiedemann.ch
 itcwise.ch
+itcybercheck.ch
 itcybersecurity.ch
+itcybersecuritycheck.ch
 itcz.ch
 itd-ag.ch
 itd-cart.ch
@@ -2229,6 +2234,7 @@ itdi-visions.ch
 itdiebegeistert.ch
 itdienste.ch
 itdienstleister.ch
+itdienstleistercheck.ch
 itdienstleistungen.ch
 itdigital.ch
 itdigitalsupport.ch
@@ -2691,6 +2697,7 @@ itfirst.ch
 itfischer.ch
 itfit.ch
 itfitness.ch
+itfitnesscheck.ch
 itfix.ch
 itfixeandgo.ch
 itflab.ch
@@ -3409,7 +3416,6 @@ itpersonal.ch
 itperti.ch
 itpf-isolations.ch
 itpg.ch
-itpilot.ch
 itpinfo.ch
 itpintegration.ch
 itpit.ch

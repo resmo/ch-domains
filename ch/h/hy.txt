@@ -8,6 +8,7 @@ hy-line.ch
 hy-ls.ch
 hy-phen.ch
 hy-pro.ch
+hy-rena.ch
 hy-save.ch
 hy-speed.ch
 hy-tech-glass.ch
@@ -3329,7 +3330,6 @@ hypnosenlp.ch
 hypnosenn.ch
 hypnosenow.ch
 hypnosens.ch
-hypnosense.ch
 hypnosensecoach.ch
 hypnosensepro.ch
 hypnosentlebuch.ch
@@ -4468,6 +4468,7 @@ hyrd.ch
 hyre.ch
 hyred.ch
 hyrejra.ch
+hyrena.ch
 hyrican.ch
 hyrium.ch
 hyro.ch

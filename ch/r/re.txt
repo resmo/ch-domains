@@ -649,6 +649,7 @@ readback.ch
 readbeforeflight.ch
 readbeka.ch
 readbox.ch
+readcall.ch
 readco.ch
 readconseil.ch
 readefine.ch
@@ -2685,6 +2686,7 @@ rebartier.ch
 rebase.ch
 rebashop.ch
 rebasle.ch
+rebatatchon.ch
 rebate.ch
 rebatec.ch
 rebatech.ch
@@ -4281,6 +4283,7 @@ rechnung.ch
 rechnung24.ch
 rechnung48.ch
 rechnung595.ch
+rechnung60.ch
 rechnungdirekt.ch
 rechnungen-app.ch
 rechnungen-schreiben-software.ch
@@ -5598,6 +5601,7 @@ recoplast.ch
 recoplastch.ch
 recopro.ch
 recops.ch
+recora.ch
 recorbet.ch
 record-akkordeon.ch
 record-maintenance.ch
@@ -7487,7 +7491,6 @@ redhoops.ch
 redhorn.ch
 redhorse.ch
 redhorseproducts.ch
-redhost.ch
 redhosting.ch
 redhot.ch
 redhotchilichips.ch
@@ -7520,7 +7523,6 @@ rediffusion.ch
 redigaffi.ch
 redige.ch
 rediger.ch
-redigit.ch
 redigital.ch
 redigo.ch
 redih.ch
@@ -8382,7 +8384,6 @@ redwave.ch
 redway.ch
 redwebstudio.ch
 redwell-ag.ch
-redwell-bodensee.ch
 redwell-schweiz.ch
 redwell.ch
 redwellag.ch
@@ -9505,7 +9506,6 @@ refillconcept.ch
 refilldiet.ch
 refilled.ch
 refiller.ch
-refillest.ch
 refillme.ch
 refillnest.ch
 refillo.ch
@@ -10855,7 +10855,6 @@ regalvino.ch
 regalwand.ch
 regalweb.ch
 regalwerk.ch
-regalwobbler.ch
 regaly.ch
 regalzeile.ch
 regalzeilen.ch
@@ -11992,7 +11991,6 @@ regio-feinmechanik.ch
 regio-ferienpass.ch
 regio-feuerwehr-aarberg.ch
 regio-feuerwehr-bueren.ch
-regio-feuerwehr-freiamt-mitte.ch
 regio-feuerwehr-taeuffelen.ch
 regio-feuerwehr4566.ch
 regio-first.ch
@@ -12368,7 +12366,6 @@ regiolab.ch
 regiolade.ch
 regioladen.ch
 regiolager.ch
-regioland.ch
 regiolaser.ch
 regiolead.ch
 regioline.ch
@@ -12980,6 +12977,7 @@ regioreisen.ch
 regiorenorecy.ch
 regiorent.ch
 regiorep.ch
+regioruempel.ch
 regios.ch
 regiosaat.ch
 regiosan.ch
@@ -13710,7 +13708,6 @@ regulabirnstiel.ch
 regulablum.ch
 regulablumer.ch
 regulabochsler.ch
-regulabrucker.ch
 regulabrun.ch
 regulabucher.ch
 regulabuechel.ch
@@ -16605,6 +16602,7 @@ reinigungshexen.ch
 reinigungshilfe.ch
 reinigungshilfen-shop.ch
 reinigungshilfen.ch
+reinigungsindex.ch
 reinigungsinstitut-aargau.ch
 reinigungsinstitut-basel.ch
 reinigungsinstitut-bern.ch
@@ -16915,6 +16913,7 @@ reinsertions.ch
 reinservice.ch
 reinshagen-lucerne.ch
 reinshagen.ch
+reinsicht.ch
 reinsound.ch
 reinspireclub.ch
 reinstadler.ch
@@ -17244,6 +17243,7 @@ reiseboutique.ch
 reisebranche.ch
 reisebrief.ch
 reisebuch.ch
+reisebucht.ch
 reisebuchung.ch
 reisebuchung24.ch
 reisebue.ch
@@ -21086,6 +21086,7 @@ remisedebailgeneve.ch
 remisedecommerce.ch
 remisedeferme-parcours.ch
 remisedeferme.ch
+remiseenetat.ch
 remisepme.ch
 remiserosa.ch
 remisescommerces.ch
@@ -22309,7 +22310,6 @@ renatoregli.ch
 renatorocchinotti.ch
 renatosalvibasel.ch
 renatoschneeberger.ch
-renatoschurter.ch
 renatoschwarz.ch
 renatospaeni.ch
 renatospengeler.ch
@@ -23759,6 +23759,7 @@ renius.ch
 renivo.ch
 renivu.ch
 reniwol.ch
+renix.ch
 reniyyah.ch
 renja.ch
 renjali.ch
@@ -27239,6 +27240,7 @@ reparfix.ch
 reparglass.ch
 repari.ch
 reparia.ch
+repariana.ch
 reparier-bar.ch
 reparier-shop.ch
 reparierbaar.ch
@@ -27782,6 +27784,7 @@ reposify.ch
 reposit.ch
 repositorium.ch
 repositorltd.ch
+repository.ch
 repositum.ch
 reposol.ch
 repost.ch
@@ -28218,7 +28221,6 @@ request-app.ch
 request.ch
 requestcat.ch
 requestguard.ch
-requestmedia.ch
 requestor.ch
 requetes.ch
 requia.ch
@@ -30007,6 +30009,7 @@ resiliaking.ch
 resiliam.ch
 resilians.ch
 resilianz.ch
+resiliart.ch
 resiliasystems.ch
 resiliation-anticipee.ch
 resiliation-assurance.ch
@@ -33578,6 +33581,7 @@ restaurant-weisses-kreuz.ch
 restaurant-weisseskreuz.ch
 restaurant-weissesschloss.ch
 restaurant-weissfluhgipfel.ch
+restaurant-werdtberg.ch
 restaurant-werft.ch
 restaurant-werk4.ch
 restaurant-westend.ch
@@ -35508,6 +35512,7 @@ restrukturierungen.ch
 restrukturierungsbeauftragter.ch
 restrukturierungsberatung.ch
 restrukturierungsexperte.ch
+restrukturierungsexperten.ch
 restrukturierungsgipfel.ch
 restrukturierungsjournal.ch
 restrukturierungsmagazin.ch
@@ -35867,6 +35872,7 @@ retan.ch
 retank.ch
 retanol.ch
 retanolist.ch
+retapura.ch
 retard.ch
 retardo.ch
 retardvol.ch
@@ -36526,6 +36532,7 @@ retomartin.ch
 retomathys.ch
 retomaurer.ch
 retomeier.ch
+retomerz-gate.ch
 retomerz.ch
 retomesserli.ch
 retomettier.ch
@@ -36812,6 +36819,7 @@ retraide.ch
 retrain.ch
 retrained.ch
 retrainyourbeing.ch
+retrait-2eme-pilier.ch
 retrait-3a.ch
 retrait-de-permis.ch
 retrait-permis-conduire.ch
@@ -39154,7 +39162,6 @@ revivaloftopjobs.ch
 revivalradio.ch
 revivals.ch
 revivalschoolofhealing.ch
-revivalsdetailing.ch
 revivalshots.ch
 revivalsong.ch
 revivalsongs.ch
