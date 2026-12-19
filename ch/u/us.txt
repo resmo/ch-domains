@@ -547,6 +547,7 @@ usedcarroadshow.ch
 usedcars.ch
 usedclothes.ch
 usedclothing.ch
+usedemit.ch
 usedequipmentsales.ch
 usedheavy.ch
 usedispat.ch
@@ -774,7 +775,6 @@ usexpat.ch
 usexpatwealth.ch
 useyourchance.ch
 useyourhead.ch
-useyourvoice.ch
 usf-fribourg.ch
 usf-gaming.ch
 usf-ti.ch
@@ -1462,7 +1462,6 @@ ustomed.ch
 ustopfer.ch
 ustopro.ch
 ustorbeck.ch
-ustore.ch
 ustory.ch
 ustouch.ch
 ustouz.ch

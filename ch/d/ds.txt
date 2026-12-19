@@ -67,6 +67,7 @@ ds-drums.ch
 ds-edelmetalle.ch
 ds-edifice.ch
 ds-elec.ch
+ds-electricite.ch
 ds-elektro.ch
 ds-energies.ch
 ds-ersatzteile.ch
@@ -164,6 +165,7 @@ ds-photo.ch
 ds-photographie.ch
 ds-physio.ch
 ds-physiotherapie.ch
+ds-platrerie-peinture.ch
 ds-plattenleger.ch
 ds-powerservice.ch
 ds-praxis.ch
@@ -309,7 +311,6 @@ dsas.ch
 dsasolu.ch
 dsassemblage.ch
 dsat.ch
-dsatech.ch
 dsatelier.ch
 dsatest.ch
 dsaucy.ch
@@ -1205,7 +1206,6 @@ dsvg.ch
 dsvgroup.ch
 dsviertedrittu.ch
 dsvisuel.ch
-dsvline.ch
 dsvnet.ch
 dsvsa.ch
 dsw-ag.ch
