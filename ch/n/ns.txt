@@ -731,6 +731,7 @@ ns1.ab-swiss.ch
 ns1.abanys-12.ch
 ns1.abanys-13.ch
 ns1.abc-web.ch
+ns1.abessinia.ch
 ns1.abexus.ch
 ns1.abf.ch
 ns1.abilitynet.ch
@@ -849,8 +850,6 @@ ns1.anrac.ch
 ns1.anschau.ch
 ns1.antanet.ch
 ns1.anthonydieperink.ch
-ns1.antigruen.ch
-ns1.antilinks.ch
 ns1.antonio-renovation.ch
 ns1.anwaltsvorlagen.ch
 ns1.anwesend.ch
@@ -2506,6 +2505,7 @@ ns1.megaweb.ch
 ns1.meilebiz.ch
 ns1.meine-church.ch
 ns1.meineinternetseite.ch
+ns1.meinwille.ch
 ns1.melowerbung.ch
 ns1.memhost1.ch
 ns1.mensi.ch
@@ -3707,7 +3707,6 @@ ns1.wacomp.ch
 ns1.wad.ch
 ns1.waermedaemmung-schweiz.ch
 ns1.wajo-cloud.ch
-ns1.waldhus.ch
 ns1.waldvogelcomputer.ch
 ns1.wallissimo.ch
 ns1.walterengineering.ch
@@ -4025,6 +4024,7 @@ ns2.aarekraft.ch
 ns2.ab-swiss.ch
 ns2.abanys-12.ch
 ns2.abanys-13.ch
+ns2.abessinia.ch
 ns2.abexus.ch
 ns2.abf.ch
 ns2.abilitynet.ch
@@ -4137,8 +4137,6 @@ ns2.anrac.ch
 ns2.anschau.ch
 ns2.antanet.ch
 ns2.anthonydieperink.ch
-ns2.antigruen.ch
-ns2.antilinks.ch
 ns2.antonio-renovation.ch
 ns2.anwaltsvorlagen.ch
 ns2.anwesend.ch
@@ -5734,6 +5732,7 @@ ns2.megaweb.ch
 ns2.meilebiz.ch
 ns2.meine-church.ch
 ns2.meineinternetseite.ch
+ns2.meinwille.ch
 ns2.melowerbung.ch
 ns2.memhost1.ch
 ns2.mensi.ch
@@ -7126,6 +7125,7 @@ ns3.911-motors.ch
 ns3.a4agentur.ch
 ns3.ab-swiss.ch
 ns3.abcsystems.ch
+ns3.abessinia.ch
 ns3.abexus.ch
 ns3.abf.ch
 ns3.abstrakt.ch
