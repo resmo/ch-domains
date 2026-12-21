@@ -3,7 +3,6 @@ kr-archbau.ch
 kr-architekten.ch
 kr-bautechnik.ch
 kr-consulting.ch
-kr-cvs.ch
 kr-eativ.ch
 kr-energy.ch
 kr-events.ch
@@ -1589,6 +1588,8 @@ krankenkassenagent.ch
 krankenkassenagentur.ch
 krankenkassenanalyse.ch
 krankenkassenangebot.ch
+krankenkassenbeleg.ch
+krankenkassenbelege.ch
 krankenkassenberater.ch
 krankenkassenberatung-info.ch
 krankenkassenberatung-schweiz.ch
@@ -3228,7 +3229,6 @@ kreativfabrik.ch
 kreativfabrik62.ch
 kreativfactory.ch
 kreativfeld.ch
-kreativfenster.ch
 kreativfestival.ch
 kreativfeuerwerk-adhscoaching.ch
 kreativfit.ch
@@ -3399,7 +3399,6 @@ kreativpunk.ch
 kreativpunkt-menzi.ch
 kreativpunkt.ch
 kreativquelle.ch
-kreativranking.ch
 kreativraum.ch
 kreativraumag.ch
 kreativraumsaanen.ch
@@ -3791,6 +3790,7 @@ krebszentrumzurich.ch
 krebszucht.ch
 krebu.ch
 krech.ch
+krechendo.ch
 krecht.ch
 kreckel.ch
 kreckelhof.ch
@@ -6017,6 +6017,7 @@ krisenpaket.ch
 krisenplan.ch
 krisenportal.ch
 krisenpr.ch
+krisenradar.ch
 krisenratgeber.ch
 krisenresilienz.ch
 krisenresilienzgipfel.ch
@@ -8151,7 +8152,6 @@ kryptoworkshop.ch
 kryptox.ch
 kryptozahlung.ch
 kryptozen.ch
-kryptozone.ch
 kryptozug.ch
 kryptozukunft.ch
 kryptus.ch
