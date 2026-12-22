@@ -72,6 +72,7 @@ sw-s.ch
 sw-schreinerei.ch
 sw-shop-chur.ch
 sw-shop-luzern.ch
+sw-shop-romandie.ch
 sw-shop-stgallen.ch
 sw-sichwohlfuehlen.ch
 sw-sieber.ch
@@ -299,7 +300,6 @@ swanpromotion.ch
 swanproperties.ch
 swanrad.ch
 swans.ch
-swansafc.ch
 swansea.ch
 swansika.ch
 swansinvest.ch
@@ -2389,7 +2389,6 @@ swingingate-records.ch
 swingingate.ch
 swingingbamix.ch
 swingingbells.ch
-swingingbox.ch
 swingingboys.ch
 swingingchurch.ch
 swingingemotion.ch
@@ -5520,6 +5519,7 @@ swiss-gas-invest.ch
 swiss-gas-trading.ch
 swiss-gas.ch
 swiss-gastro-card.ch
+swiss-gastro-pos.ch
 swiss-gastrobau.ch
 swiss-gastrodesign.ch
 swiss-gastrokonzept.ch
@@ -6435,7 +6435,6 @@ swiss-kitesurf.ch
 swiss-klee-kai.ch
 swiss-klima.ch
 swiss-klinik.ch
-swiss-kmgt-petroleum.ch
 swiss-kmu-academy.ch
 swiss-kmu-akademie.ch
 swiss-kmu-beratung.ch
@@ -7137,6 +7136,7 @@ swiss-mountain-gastro.ch
 swiss-mountain-gin.ch
 swiss-mountain-guiding.ch
 swiss-mountain-hotel-group.ch
+swiss-mountain-inn.ch
 swiss-mountain-lodge.ch
 swiss-mountain-market.ch
 swiss-mountain-music.ch
@@ -13009,6 +13009,7 @@ swisscapitalofculture.ch
 swisscapitalpartner.ch
 swisscapitalpartners.ch
 swisscapitalprotect.ch
+swisscapitalrecovery.ch
 swisscapitalregion.ch
 swisscapitalsclub.ch
 swisscapitalsupport.ch
@@ -13173,7 +13174,6 @@ swisscarinfo-mail.ch
 swisscarinfo.ch
 swisscaring.ch
 swisscarinspect.ch
-swisscarisma.ch
 swisscarlab.ch
 swisscarlounge.ch
 swisscarmarket.ch
@@ -14651,7 +14651,6 @@ swisscrypt.ch
 swisscrypto.ch
 swisscryptoacademy.ch
 swisscryptoaccounting.ch
-swisscryptoadvisors.ch
 swisscryptoadvisory.ch
 swisscryptoag.ch
 swisscryptoart.ch
@@ -14957,6 +14956,7 @@ swissdatacurl.ch
 swissdatacustodian.ch
 swissdataengineering.ch
 swissdataevents.ch
+swissdatafabrics.ch
 swissdatafail.ch
 swissdatafails.ch
 swissdatafirst.ch
@@ -15394,6 +15394,7 @@ swissdigit.ch
 swissdigital-agency.ch
 swissdigital-ecosystem.ch
 swissdigital-home.ch
+swissdigital-lab.ch
 swissdigital-tax.ch
 swissdigital.ch
 swissdigitalact.ch
@@ -15462,7 +15463,6 @@ swissdigitalscience.ch
 swissdigitalsignage.ch
 swissdigitalsolution.ch
 swissdigitalsolutions.ch
-swissdigitalsovereignty.ch
 swissdigitalsovereigntyforum.ch
 swissdigitalstudio.ch
 swissdigitaltalk.ch
@@ -15711,7 +15711,6 @@ swissdots.ch
 swissdoubleaxethrowing.ch
 swissdouche.ch
 swissdoula.ch
-swissdove.ch
 swissdown.ch
 swissdownhilllongboarding.ch
 swissdownstreamline.ch
@@ -17269,6 +17268,7 @@ swissforages.ch
 swissforbuteni.ch
 swissforce.ch
 swissforcepharma.ch
+swissforces.ch
 swissforecast.ch
 swissforeignexchange.ch
 swissforensic.ch
@@ -17637,6 +17637,7 @@ swissgastrojobs.ch
 swissgastronomie.ch
 swissgastronomy.ch
 swissgastronomydays.ch
+swissgastropos.ch
 swissgastrosolutions.ch
 swissgastroventures.ch
 swissgate.ch
@@ -20769,6 +20770,7 @@ swisslitigation.ch
 swisslitigator.ch
 swisslitigators.ch
 swisslittlegreenhouse.ch
+swissliv.ch
 swisslive.ch
 swisslive24.ch
 swissliveauction.ch
@@ -22650,7 +22652,6 @@ swissnethosting.ch
 swissnetid.ch
 swissnetimmo.ch
 swissnetinc.ch
-swissnetix.ch
 swissnetizen.ch
 swissnetlife.ch
 swissnetmedia.ch
@@ -23771,6 +23772,7 @@ swissperfume.ch
 swissperfumes.ch
 swissperfusion.ch
 swissperga.ch
+swisspergola.ch
 swissperia.ch
 swissperience.ch
 swissperiences.ch
@@ -24238,6 +24240,7 @@ swisspolyglot.ch
 swisspolymers.ch
 swisspolymerscluster.ch
 swisspolytechnik.ch
+swisspommy.ch
 swisspomogusto.ch
 swisspomperegistry.ch
 swisspomsky.ch
@@ -27040,6 +27043,7 @@ swisstaplabel.ch
 swisstaprun.ch
 swisstar-umzug.ch
 swisstar.ch
+swisstargetcrew.ch
 swisstargetprediction.ch
 swisstargets.ch
 swisstargetshooting.ch
@@ -27091,6 +27095,7 @@ swisstaxeasy.ch
 swisstaxexpert.ch
 swisstaxexperts.ch
 swisstaxfile.ch
+swisstaxglobal.ch
 swisstaxgroup.ch
 swisstaxhelper.ch
 swisstaxi-aarau.ch
@@ -27145,6 +27150,7 @@ swisstcc.ch
 swisstcg-events.ch
 swisstcg.ch
 swisstcgbox.ch
+swisstcgevents.ch
 swisstcgforge.ch
 swisstcghorizon.ch
 swisstcgpilot.ch
@@ -28973,7 +28979,6 @@ swissweldart.ch
 swisswelders.ch
 swisswelding.ch
 swissweldingfactory.ch
-swissweldingsolution.ch
 swissweldsolutions.ch
 swisswell.ch
 swisswellbeingconcierge.ch

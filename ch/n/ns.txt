@@ -1604,6 +1604,7 @@ ns1.ergia.ch
 ns1.ergocrp.ch
 ns1.ervocom.ch
 ns1.escapade.ch
+ns1.escortindex.ch
 ns1.esede.ch
 ns1.eshop-it.ch
 ns1.esja.ch
@@ -2181,7 +2182,6 @@ ns1.itgarage.ch
 ns1.itguys.ch
 ns1.itivity.ch
 ns1.itkb.ch
-ns1.itoa.ch
 ns1.itprime.ch
 ns1.itrain.ch
 ns1.itresolver.ch
@@ -4860,6 +4860,7 @@ ns2.erdgeist.ch
 ns2.ergia.ch
 ns2.ergocrp.ch
 ns2.ervocom.ch
+ns2.escortindex.ch
 ns2.esede.ch
 ns2.eshop-it.ch
 ns2.esja.ch
@@ -5420,7 +5421,6 @@ ns2.itexacloud.ch
 ns2.itguys.ch
 ns2.itivity.ch
 ns2.itkb.ch
-ns2.itoa.ch
 ns2.itprime.ch
 ns2.itrain.ch
 ns2.itresolver.ch
@@ -7523,6 +7523,7 @@ ns3.linuxtec.ch
 ns3.lions-site.ch
 ns3.lisgmail.ch
 ns3.lisgtest.ch
+ns3.loadtheweb.ch
 ns3.locuscloud.ch
 ns3.loewingert.ch
 ns3.logging.ch
@@ -7882,6 +7883,7 @@ ns3.wunda.ch
 ns3.wwwhosting.ch
 ns3.xaam.ch
 ns3.xindaya.ch
+ns3.xineo.ch
 ns3.xirrus.ch
 ns3.xmc.ch
 ns3.xmedia.ch
