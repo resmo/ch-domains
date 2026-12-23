@@ -515,7 +515,6 @@ plain.ch
 plainchant.ch
 plaincloud.ch
 plaincrafts.ch
-plaindesk.ch
 plaine.ch
 plainesauvage.ch
 plainfire.ch
@@ -2377,6 +2376,7 @@ planningsd.ch
 planningshop.ch
 planningsmart.ch
 planningtradeandfinance.ch
+planningtum.ch
 plannly.ch
 plannorm.ch
 plannova.ch
@@ -5092,6 +5092,7 @@ play.ch
 play23.ch
 play24.ch
 play2for1golf.ch
+play2go.ch
 play2grow.ch
 play2learn.ch
 play2learn2play.ch
@@ -5280,6 +5281,7 @@ playercards.ch
 playerclub.ch
 playerdevelopment.ch
 playerfinder.ch
+playeri.ch
 playerinteraktiv.ch
 playerkarte.ch
 playerlab.ch
@@ -5378,6 +5380,7 @@ playground-edu.ch
 playground-event.ch
 playground-games.ch
 playground-ge.ch
+playground-graffitishop.ch
 playground-pilot.ch
 playground-prod.ch
 playground-robotics.ch
@@ -5575,6 +5578,7 @@ playpadel.ch
 playpaintball.ch
 playparc.ch
 playparty.ch
+playpat.ch
 playpause.ch
 playpeak.ch
 playphraseme.ch
@@ -6563,6 +6567,7 @@ pliasys.ch
 plic.ch
 plica.ch
 plicasso.ch
+plicastudio.ch
 plichta.ch
 plickwinkel.ch
 pliclub.ch
@@ -6975,6 +6980,7 @@ plombier-trelex.ch
 plombier-urgence-geneve.ch
 plombier-urgence.ch
 plombier-urgence24.ch
+plombier-valais.ch
 plombier-vandoeuvres.ch
 plombier-vaud.ch
 plombier-vernier.ch
@@ -6987,6 +6993,7 @@ plombierdepannage.ch
 plombierfribourg.ch
 plombiergashi.ch
 plombiergeneve-hs.ch
+plombiergeneve.ch
 plombiergeneve24.ch
 plombiergeneveplus.ch
 plombiergenevesuper.ch
@@ -7715,7 +7722,6 @@ plueschtier-heim.ch
 plueschtier.ch
 plueschtiere-kaufen.ch
 plueschtiere.ch
-plueschtierekaufen.ch
 plueschtierheim.ch
 plueschtierplanet.ch
 plueschtiershop.ch

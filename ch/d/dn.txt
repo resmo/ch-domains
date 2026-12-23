@@ -409,7 +409,6 @@ dns.banes.ch
 dns.begasoft.ch
 dns.castas.ch
 dns.ch
-dns.cosema.ch
 dns.e-serve.ch
 dns.galaxy.ch
 dns.gisart.ch
@@ -650,7 +649,6 @@ dns1.molotof.ch
 dns1.msys.ch
 dns1.mulenet.ch
 dns1.mypicasso.ch
-dns1.myterminal.ch
 dns1.n36.ch
 dns1.naefmarco.ch
 dns1.nametrade.ch
@@ -923,7 +921,6 @@ dns2.mobilesolutions.ch
 dns2.molotof.ch
 dns2.msys.ch
 dns2.mulenet.ch
-dns2.myterminal.ch
 dns2.n36.ch
 dns2.naefmarco.ch
 dns2.nakoma.ch
@@ -1184,6 +1181,7 @@ dnsmedia.ch
 dnsmon.ch
 dnsmonitoring.ch
 dnsmz1.chuv.ch
+dnsname.ch
 dnsnet.ch
 dnsnetwork.ch
 dnsolutions.ch

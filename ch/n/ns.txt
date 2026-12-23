@@ -701,7 +701,6 @@ ns1.1868.ch
 ns1.1a-reseller.ch
 ns1.1ahostingpro.ch
 ns1.2bit.ch
-ns1.2care.ch
 ns1.2fast4u.ch
 ns1.2gethr.ch
 ns1.2za.ch
@@ -2182,6 +2181,7 @@ ns1.itgarage.ch
 ns1.itguys.ch
 ns1.itivity.ch
 ns1.itkb.ch
+ns1.itoa.ch
 ns1.itprime.ch
 ns1.itrain.ch
 ns1.itresolver.ch
@@ -3269,7 +3269,6 @@ ns1.sg-wanderweg.ch
 ns1.sgone.ch
 ns1.shade-visuals.ch
 ns1.shapery.ch
-ns1.sharebox.ch
 ns1.shareout.ch
 ns1.shinhosting.ch
 ns1.shins.ch
@@ -3311,6 +3310,7 @@ ns1.skcomputing.ch
 ns1.ski-bergtouren.ch
 ns1.skilled.ch
 ns1.skinheads.ch
+ns1.skiout.ch
 ns1.skyagent.ch
 ns1.skycore.ch
 ns1.skyhost.ch
@@ -3482,6 +3482,7 @@ ns1.syntax-agency.ch
 ns1.syselcloud.ch
 ns1.sysinfhosting.ch
 ns1.systacom.ch
+ns1.system-engineer.ch
 ns1.systemcrew.ch
 ns1.systemhost.ch
 ns1.systime.ch
@@ -3698,6 +3699,7 @@ ns1.vs.ch
 ns1.vsm-nettoyage.ch
 ns1.vtspace.ch
 ns1.vyma.ch
+ns1.vyonix.ch
 ns1.w-4.ch
 ns1.w3design.ch
 ns1.w4u2.ch
@@ -3826,7 +3828,6 @@ ns1.work2go.ch
 ns1.work4bandwidth.ch
 ns1.workingflow.ch
 ns1.workserver.ch
-ns1.workvibes.ch
 ns1.world-connect.ch
 ns1.wowa-dns.ch
 ns1.wservices.ch
@@ -3996,7 +3997,6 @@ ns2.1868.ch
 ns2.1a-reseller.ch
 ns2.1ahostingpro.ch
 ns2.2bit.ch
-ns2.2care.ch
 ns2.2fast4u.ch
 ns2.2gethr.ch
 ns2.3kweb.ch
@@ -5421,6 +5421,7 @@ ns2.itexacloud.ch
 ns2.itguys.ch
 ns2.itivity.ch
 ns2.itkb.ch
+ns2.itoa.ch
 ns2.itprime.ch
 ns2.itrain.ch
 ns2.itresolver.ch
@@ -6452,7 +6453,6 @@ ns2.sg-wanderweg.ch
 ns2.sgone.ch
 ns2.shade-visuals.ch
 ns2.shapery.ch
-ns2.sharebox.ch
 ns2.shareout.ch
 ns2.shinhosting.ch
 ns2.shins.ch
@@ -6495,6 +6495,7 @@ ns2.sixhosts.ch
 ns2.skcomputing.ch
 ns2.ski-bergtouren.ch
 ns2.skinheads.ch
+ns2.skiout.ch
 ns2.skycore.ch
 ns2.skyhost.ch
 ns2.skyte.ch
@@ -6665,6 +6666,7 @@ ns2.syntax-agency.ch
 ns2.syselcloud.ch
 ns2.sysinfhosting.ch
 ns2.systacom.ch
+ns2.system-engineer.ch
 ns2.systemcrew.ch
 ns2.systemhost.ch
 ns2.sz-immo.ch
@@ -6879,6 +6881,7 @@ ns2.vsm-nettoyage.ch
 ns2.vtspace.ch
 ns2.vyan.ch
 ns2.vyma.ch
+ns2.vyonix.ch
 ns2.w-4.ch
 ns2.w4u2.ch
 ns2.wa-research.ch
@@ -6996,7 +6999,6 @@ ns2.wordpresszuerich.ch
 ns2.work2go.ch
 ns2.workingflow.ch
 ns2.workserver.ch
-ns2.workvibes.ch
 ns2.world-connect.ch
 ns2.wowa-dns.ch
 ns2.wsbox.ch
@@ -7337,6 +7339,7 @@ ns3.ello.ch
 ns3.email4.ch
 ns3.emmewebhosting.ch
 ns3.energyprojects.ch
+ns3.eqipe.ch
 ns3.ervocom.ch
 ns3.eurographics2015.ch
 ns3.europlink.ch
