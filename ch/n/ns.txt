@@ -1073,7 +1073,6 @@ ns1.box.fakegmail.ch
 ns1.box.hishams.ch
 ns1.box.michaelhobbs.ch
 ns1.box.sharedobject.ch
-ns1.box.slowmail.ch
 ns1.box.svenknoblo.ch
 ns1.box.triwotech.ch
 ns1.box.xn--tannhuser-z2a.ch
@@ -1396,7 +1395,6 @@ ns1.delic.ch
 ns1.delit.ch
 ns1.dellacasameride.ch
 ns1.delta-hosting.ch
-ns1.deltasrv.ch
 ns1.deltateam.ch
 ns1.delweb.ch
 ns1.dentalmcenter.ch
@@ -4352,7 +4350,6 @@ ns2.box.fakegmail.ch
 ns2.box.hishams.ch
 ns2.box.michaelhobbs.ch
 ns2.box.sharedobject.ch
-ns2.box.slowmail.ch
 ns2.box.svenknoblo.ch
 ns2.box.triwotech.ch
 ns2.box.yanghao.ch
@@ -4672,7 +4669,6 @@ ns2.delic.ch
 ns2.delit.ch
 ns2.dellacasameride.ch
 ns2.delta-hosting.ch
-ns2.deltasrv.ch
 ns2.deltateam.ch
 ns2.deluk.ch
 ns2.delweb.ch
@@ -7287,7 +7283,6 @@ ns3.ddis.ch
 ns3.dearsolidaritesuisse.ch
 ns3.deimos.ch
 ns3.dellacasameride.ch
-ns3.deltasrv.ch
 ns3.deluk.ch
 ns3.demicomp.ch
 ns3.derhost.ch
@@ -7874,6 +7869,7 @@ ns3.weissweb.ch
 ns3.wesu.ch
 ns3.weyland.ch
 ns3.wie-se.ch
+ns3.wireframe.ch
 ns3.witweb.ch
 ns3.wly.ch
 ns3.woohosting.ch
@@ -8467,6 +8463,7 @@ nsf-group.ch
 nsf-immobilien.ch
 nsf.ch
 nsfacadecolors-sarl.ch
+nsfacadecolors.ch
 nsfamilyaffairs.ch
 nsfgroup.ch
 nsfk.ch

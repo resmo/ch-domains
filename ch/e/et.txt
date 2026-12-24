@@ -83,7 +83,6 @@ eta-glob-help-system.ch
 eta-glob.ch
 eta-globe.ch
 eta-globetrotter.ch
-eta-hof.ch
 eta-humbert.ch
 eta-installationstechnik.ch
 eta-pack.ch
@@ -235,6 +234,7 @@ etancheite-swiss.ch
 etancheite-valais.ch
 etancheite-vaud.ch
 etancheite.ch
+etancheiteparkingvaud.ch
 etancheiteriviera.ch
 etancheitesuisse.ch
 etancheitetoiturefribourg.ch
@@ -1641,6 +1641,7 @@ etiennem.ch
 etiennemerula.ch
 etiennemoret.ch
 etiennemory.ch
+etiennepaille.ch
 etienneperrin.ch
 etiennepillet.ch
 etienneplus.ch

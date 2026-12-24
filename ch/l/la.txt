@@ -612,7 +612,6 @@ la-ferme-aux-cerfs.ch
 la-ferme-de-rosery.ch
 la-ferme-des-areneys.ch
 la-ferme-des-aretes.ch
-la-ferme-du-sapale.ch
 la-ferme-gourmande.ch
 la-ferme-robert.ch
 la-ferme-yverdon.ch
@@ -756,6 +755,7 @@ la-grappe-d-or.ch
 la-grappe.ch
 la-grenette.ch
 la-griffe-ausoni.ch
+la-grisa.ch
 la-grischa.ch
 la-grotta.ch
 la-grotte.ch
@@ -1265,6 +1265,7 @@ la-pinte.ch
 la-pipa.ch
 la-pisse-du-diable.ch
 la-piste.ch
+la-pive.ch
 la-pizza-baar.ch
 la-pizza-buona.ch
 la-pizza.ch
@@ -2635,6 +2636,7 @@ labellaslime.ch
 labellavita-bestellung.ch
 labellavita.ch
 labellavitabistro.ch
+labelle-aesthetics.ch
 labelle-beauty.ch
 labelle-etoile.ch
 labelle-michelle.ch
@@ -4137,6 +4139,7 @@ labrebisane.ch
 labreche.ch
 labrecheasso.ch
 labrecord.ch
+labrecyclage.ch
 labregaglia.ch
 labreguettaz.ch
 labrenta.ch
@@ -4244,7 +4247,6 @@ labservices.ch
 labsgo.ch
 labsharing.ch
 labshield.ch
-labshop.ch
 labsignal.ch
 labsinthe.ch
 labsion.ch
@@ -4678,7 +4680,6 @@ lacardenzalostallo.ch
 lacardoche.ch
 lacare.ch
 lacarezzaperduta.ch
-lacari.ch
 lacariaautomobile.ch
 lacaricadeicuccioli.ch
 lacaricaie.ch
@@ -4847,8 +4848,6 @@ lacastellana.ch
 lacastellanasuisse.ch
 lacastellobene.ch
 lacat.ch
-lacataracte.ch
-lacataratta.ch
 lacatedral.ch
 lacatering.ch
 lacathedrale.ch
@@ -4925,6 +4924,7 @@ laccesso.ch
 laccf.ch
 laccompagnamento.ch
 laccompagne.ch
+laccompagnement.ch
 laccueilparascolaire.ch
 lacd.ch
 lacdebienne.ch
@@ -6671,6 +6671,7 @@ ladenundsparen.ch
 ladenunikat.ch
 ladenviertel.ch
 ladenwaage.ch
+ladenweb.ch
 ladenwerk.ch
 ladenzeile.ch
 ladenzentrum.ch
@@ -8339,6 +8340,7 @@ lafermebio.ch
 lafermecbd.ch
 lafermecesar.ch
 lafermechautems.ch
+lafermedebarry.ch
 lafermedebornuit.ch
 lafermedechampfahy.ch
 lafermedelapraz.ch
@@ -9786,6 +9788,7 @@ lagrace.ch
 lagrafica.ch
 lagraine.ch
 lagrainedevie.ch
+lagrainedor.ch
 lagrainotheque.ch
 lagrand.ch
 lagrandborne.ch
@@ -9908,6 +9911,7 @@ lagrion.ch
 lagriotte-villars.ch
 lagriottiere.ch
 lagrippe.ch
+lagrisa.ch
 lagrischa.ch
 lagrismoire.ch
 lagrix.ch
@@ -10464,6 +10468,7 @@ laiteries-reunies-ayent.ch
 laiteries-reunies.ch
 laiteries.ch
 laiteriesdupetitdiable.ch
+laith.ch
 laithai-scherzingen.ch
 laithwaiteswine.ch
 laitinen.ch
@@ -10681,7 +10686,6 @@ lakeaffairs.ch
 lakealert.ch
 lakeamerica.ch
 lakeandalps.ch
-lakeandelove.ch
 lakeandliving.ch
 lakeandpeak.ch
 lakeandpeaks.ch
@@ -11444,7 +11448,6 @@ lalanterna.ch
 lalanterne-geneve.ch
 lalanterne-shop.ch
 lalanterne-store.ch
-lalanterne.ch
 lalaplace.ch
 lalapost.ch
 lalapsy.ch
@@ -11501,7 +11504,6 @@ lalec.ch
 lalecheleague.ch
 lalecheliga.ch
 lalechere.ch
-laleconnect.ch
 laledumlupinar.ch
 lalegende.ch
 lalegendeoubliee.ch
@@ -11533,7 +11535,6 @@ laleona.ch
 laleonardine.ch
 laleonessa-waedi.ch
 laleonessa.ch
-lalepay.ch
 lalephotography.ch
 lalepiote.ch
 lalere.ch
@@ -11605,7 +11606,6 @@ laligniere.ch
 laligue.ch
 laliguriadeglianelli.ch
 lalik.ch
-lalikab.ch
 lalilalair.ch
 lalilalo.ch
 lalilalu.ch
@@ -11625,7 +11625,6 @@ lalineasa.ch
 lalineasprojekts.ch
 lalingerie.ch
 lalintapas.ch
-lalionnesavonne.ch
 laliora.ch
 lalique.ch
 lalirenov.ch
@@ -14029,6 +14028,7 @@ land-for-sale.ch
 land-frisch.ch
 land-gaenge.ch
 land-gang.ch
+land-genuss.ch
 land-gland.ch
 land-handel.ch
 land-haus.ch
@@ -17947,6 +17947,7 @@ lapepinieregeneve.ch
 lapepinierejacquet.ch
 lapepinierenumerique.ch
 lapepite.ch
+lapepiteapp.ch
 lapepitedana.ch
 lapepitedart.ch
 lapepiteriedescookies.ch
@@ -21154,7 +21155,6 @@ laserb-bluewin.ch
 laserb.ch
 laserbaden.ch
 laserbalgach.ch
-laserbar.ch
 laserbarber.ch
 laserbeam.ch
 laserbeamclean.ch
@@ -21503,7 +21503,6 @@ lasernova.ch
 laserohrkorrektur.ch
 laserop.ch
 laseroperation.ch
-laseroperationen.ch
 laseropfer.ch
 laserostop.ch
 laserotabac.ch
@@ -22502,7 +22501,6 @@ lastlock.ch
 lastmail.ch
 lastmanagement.ch
 lastmanboarding.ch
-lastmemories.ch
 lastmessage.ch
 lastmibute.ch
 lastmile-logistic.ch
@@ -22749,6 +22747,7 @@ lastwagenzubehoer.ch
 lastwar.ch
 lastwave.ch
 lastweekend.ch
+lastwerk.ch
 lastwill.ch
 lastword.ch
 lastwords.ch
@@ -23019,6 +23018,7 @@ latconsulting.ch
 late-again.ch
 late-night.ch
 late.ch
+lateagain.ch
 lateam.ch
 lateamtech.ch
 latebite.ch

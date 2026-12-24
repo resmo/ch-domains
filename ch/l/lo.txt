@@ -1552,7 +1552,6 @@ location-minibus-chablais.ch
 location-minibus-geneve.ch
 location-minibus-lausanne.ch
 location-minibus.ch
-location-minivan.ch
 location-mobilier-decors.ch
 location-monte-charge.ch
 location-monte-charges.ch
@@ -1618,7 +1617,17 @@ location-tonnelle.ch
 location-torgon.ch
 location-toscane.ch
 location-tracking.ch
+location-utilitaire-aigle.ch
+location-utilitaire-bex.ch
+location-utilitaire-collombey.ch
 location-utilitaire-lausanne.ch
+location-utilitaire-martigny.ch
+location-utilitaire-monthey.ch
+location-utilitaire-montreux.ch
+location-utilitaire-morges.ch
+location-utilitaire-renens.ch
+location-utilitaire-sion.ch
+location-utilitaire-vevey.ch
 location-utilitaire.ch
 location-valais.ch
 location-van.ch
@@ -1743,7 +1752,6 @@ locationmase.ch
 locationmaserati.ch
 locationmercedes.ch
 locationminibus.ch
-locationminivan.ch
 locationmobilier.ch
 locationmontecharge.ch
 locationmontemeuble.ch
@@ -2631,6 +2639,7 @@ loe-kids.ch
 loe-street-food.ch
 loe-streetfood.ch
 loe.ch
+loe3d.ch
 loea.ch
 loeb-club.ch
 loeb-egge.ch
@@ -2901,7 +2910,6 @@ loesli.ch
 loesmi.ch
 loesmich.ch
 loesnich.ch
-loess.ch
 loessl.ch
 loestlab.ch
 loesung-gegen-falschparker.ch
@@ -5425,6 +5433,7 @@ logowerk.ch
 logowerkstatt.ch
 logoz.ch
 logozentrum.ch
+logozindel.ch
 logpixel.ch
 logplan.ch
 logplus.ch
@@ -5924,6 +5933,7 @@ loi-service-civil-non.ch
 loi-sur-le-cinema.ch
 loi-sur-le-co2.ch
 loi-sur-le-renseignement.ch
+loi-sur-le-travail-oui.ch
 loi-voies-cyclables.ch
 loi-vs.ch
 loi.ch
@@ -6235,6 +6245,7 @@ lokahilomilomi.ch
 lokahioils.ch
 lokahisurf.ch
 lokaj-abdichtungen.ch
+lokaj-bauvermittlungen.ch
 lokaj-creative.ch
 lokaj.ch
 lokajo.ch
@@ -7178,7 +7189,6 @@ lome.ch
 lomea.ch
 lomeah.ch
 lomec.ch
-lomed.ch
 lomede.ch
 lomelette.ch
 lomelina.ch
@@ -9468,6 +9478,7 @@ lorena-gasser.ch
 lorena-hairbeauty.ch
 lorena-homeorganiser.ch
 lorena-nails.ch
+lorena-odermatt.ch
 lorena-schwarz.ch
 lorena-ugc.ch
 lorena-und-aytac.ch
@@ -9826,7 +9837,6 @@ loretadaulte.ch
 loretan-ag.ch
 loretan-architekt.ch
 loretan-fotografie.ch
-loretan-hotels.ch
 loretan-ofenbau.ch
 loretan-praxis.ch
 loretan.ch
@@ -10833,7 +10843,6 @@ lostproductions.ch
 lostproperty.ch
 lostralisco.ch
 lostregatto.ch
-lostring.ch
 lostrios.ch
 lostrivermovie.ch
 lostrosflamingos.ch
@@ -11850,6 +11859,7 @@ louis-xiv.ch
 louis-zurfluh.ch
 louis.ch
 louis14.ch
+louis1945.ch
 louis4artists.ch
 louis57travel.ch
 louisa-ana.ch
