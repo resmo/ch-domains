@@ -1061,7 +1061,6 @@ ns1.boosterpack.ch
 ns1.boostmyclip.ch
 ns1.bootupyourbusiness.ch
 ns1.boppart-automation.ch
-ns1.borderlinedutytrade.ch
 ns1.borg.ch
 ns1.bornand-foundation.ch
 ns1.bornoese.ch
@@ -1309,6 +1308,7 @@ ns1.creancia.ch
 ns1.create.ch
 ns1.creativ-web.ch
 ns1.creative-business-support.ch
+ns1.creaweb-digital.ch
 ns1.crenovelherz.ch
 ns1.cresedo.ch
 ns1.cretofloor.ch
@@ -1865,7 +1865,6 @@ ns1.gregorich.ch
 ns1.grellhost.ch
 ns1.gretlerintermedia.ch
 ns1.grhosting.ch
-ns1.gridmarshal.ch
 ns1.gridware.ch
 ns1.gringo.ch
 ns1.grmail.ch
@@ -2328,7 +2327,6 @@ ns1.lavelakebab.ch
 ns1.laviweb.ch
 ns1.lawfinder.ch
 ns1.lawmail.ch
-ns1.layer9.ch
 ns1.lcm.ch
 ns1.ldl-glamourmode.ch
 ns1.ldr-renovation.ch
@@ -2779,7 +2777,6 @@ ns1.opticoach-hosting.ch
 ns1.opticoach.ch
 ns1.optimasolutions.ch
 ns1.option-hebergement.ch
-ns1.opus-8.ch
 ns1.orca-online.ch
 ns1.orcasystems.ch
 ns1.orcatec.ch
@@ -3635,7 +3632,6 @@ ns1.ut99.ch
 ns1.uzh.ch
 ns1.v-comp.ch
 ns1.vacc.ch
-ns1.valdenburg.ch
 ns1.valdraus.ch
 ns1.valentin-wine.ch
 ns1.valsite.ch
@@ -3946,6 +3942,7 @@ ns102.ihoster.ch
 ns103.ihoster.ch
 ns11.akb.ch
 ns11.bucher-walt.ch
+ns11.core2.ch
 ns11.crimanet.ch
 ns11.cyberiade.ch
 ns11.datamanagement.ch
@@ -4336,7 +4333,6 @@ ns2.boombird.ch
 ns2.boosterpack.ch
 ns2.boostmyclip.ch
 ns2.bootupyourbusiness.ch
-ns2.borderlinedutytrade.ch
 ns2.borg.ch
 ns2.bornand-foundation.ch
 ns2.bornoese.ch
@@ -4585,6 +4581,7 @@ ns2.creancia.ch
 ns2.create.ch
 ns2.creativ-web.ch
 ns2.creative-business-support.ch
+ns2.creaweb-digital.ch
 ns2.crenovelherz.ch
 ns2.cresedo.ch
 ns2.creta.ch
@@ -5112,7 +5109,6 @@ ns2.gregorich.ch
 ns2.grellhost.ch
 ns2.gretlerintermedia.ch
 ns2.grhosting.ch
-ns2.gridmarshal.ch
 ns2.gridware.ch
 ns2.gringo.ch
 ns2.grmail.ch
@@ -5557,7 +5553,6 @@ ns2.lavelakebab.ch
 ns2.laviweb.ch
 ns2.lawfinder.ch
 ns2.lawmail.ch
-ns2.layer9.ch
 ns2.lcm.ch
 ns2.ldl-glamourmode.ch
 ns2.ldr-renovation.ch
@@ -5975,7 +5970,6 @@ ns2.opticoach-hosting.ch
 ns2.opticoach.ch
 ns2.optimasolutions.ch
 ns2.option-hebergement.ch
-ns2.opus-8.ch
 ns2.orca-online.ch
 ns2.orcasystems.ch
 ns2.orcatec.ch
@@ -6813,7 +6807,6 @@ ns2.ut99.ch
 ns2.uzh.ch
 ns2.v-comp.ch
 ns2.vacc.ch
-ns2.valdenburg.ch
 ns2.valentin-wine.ch
 ns2.valsite.ch
 ns2.variosystems.ch
@@ -7270,6 +7263,7 @@ ns3.concordia-sozialprojekte.ch
 ns3.conet.ch
 ns3.cons.ch
 ns3.core2.ch
+ns3.creaweb-digital.ch
 ns3.crenovelherz.ch
 ns3.cyberdog.ch
 ns3.cyberlink.ch
@@ -7503,7 +7497,6 @@ ns3.kynex.ch
 ns3.labns.ch
 ns3.lakenet.ch
 ns3.laviweb.ch
-ns3.layer9.ch
 ns3.ledspecialist.ch
 ns3.leegroup.ch
 ns3.letsbuild.ch
@@ -7625,7 +7618,6 @@ ns3.openagentur.ch
 ns3.opfikon.ch
 ns3.optimasolutions.ch
 ns3.option-hebergement.ch
-ns3.opus-8.ch
 ns3.oriented.ch
 ns3.osb.ch
 ns3.osemziz.ch
@@ -8269,7 +8261,6 @@ ns7.b-source.ch
 ns7.bellinzonaweb.ch
 ns7.bosslab.ch
 ns7.call-up.ch
-ns7.core2.ch
 ns7.creativeagent.ch
 ns7.dizmo.ch
 ns7.engitech.ch

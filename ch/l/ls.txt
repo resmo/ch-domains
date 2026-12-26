@@ -64,7 +64,6 @@ ls-legal.ch
 ls-levant.ch
 ls-limmattal.ch
 ls-link.ch
-ls-localstudios.ch
 ls-machado.ch
 ls-makeupartist.ch
 ls-massage-medical.ch
@@ -109,7 +108,6 @@ ls-translation.ch
 ls-vision.ch
 ls-wari.ch
 ls-wastex.ch
-ls-webdesign.ch
 ls-x.ch
 ls-xag.ch
 ls-zimmerei.ch
@@ -542,6 +540,7 @@ lsstudio.ch
 lsstuessi.ch
 lsswissrenovation.ch
 lssystem.ch
+lst-apps.ch
 lst-cloud.ch
 lst-energie.ch
 lst-finte.ch
