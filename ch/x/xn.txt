@@ -2832,8 +2832,6 @@ xn--automatischewasserlschanlage-l2c.ch
 xn--autombel-r4a.ch
 xn--autombel-schweiz-qwb.ch
 xn--autombile-wthrich-d3b.ch
-xn--automobil-ddingen-d3b.ch
-xn--automobile-ddingen-x6b.ch
 xn--automobile-wthrich-x6b.ch
 xn--automobile-zrich-uzb.ch
 xn--automobilhndler-9kb.ch
@@ -3671,6 +3669,7 @@ xn--baustoffprfungen-szb.ch
 xn--baustroffkreislauf-zrich-ftc.ch
 xn--baustze-8wa.ch
 xn--bautagebcher-klb.ch
+xn--bauteam-fasnacht-rssli-haslen-x5c.ch
 xn--bauteam-zri-oberland-xec.ch
 xn--bauteilbrse-basel-6zb.ch
 xn--bauteilbrse-yfb.ch
@@ -10583,6 +10582,7 @@ xn--cloches-de-la-libert-u2b.ch
 xn--clos-des-pices-5jb.ch
 xn--closion-9xa.ch
 xn--cloudnativezrich-uzb.ch
+xn--clown-genve-freddo-zvb.ch
 xn--clown-mpi-67a.ch
 xn--clownwrts-02a.ch
 xn--cls-cma.ch
@@ -16716,7 +16716,6 @@ xn--fischer-kser-ocb.ch
 xn--fischer-malergeschft-szb.ch
 xn--fischer-schlssel-uzb.ch
 xn--fischer-stbli-5ob.ch
-xn--fischerbrse-yfb.ch
 xn--fischereiartikelbrse-kbc.ch
 xn--fischereiverein-vorderprttigau-jtc.ch
 xn--fischerglck-1hb.ch
@@ -20092,6 +20091,7 @@ xn--gerne-schn-mcb.ch
 xn--gero-getrnke-ocb.ch
 xn--gerst-aargau-flb.ch
 xn--gerst-bau-s9a.ch
+xn--gerst-bauen-vhb.ch
 xn--gerst-bauer-vhb.ch
 xn--gerst-firma-vhb.ch
 xn--gerst-glarus-flb.ch
@@ -20132,6 +20132,7 @@ xn--gerstbau-unternehmung-bic.ch
 xn--gerstbau-zrich-isbh.ch
 xn--gerstbau24-ceb.ch
 xn--gerstbaubern-flb.ch
+xn--gerstbauen-ceb.ch
 xn--gerstbauer-ceb.ch
 xn--gerstbauer-jobs-1vb.ch
 xn--gerstbauer365-yob.ch
@@ -20157,6 +20158,7 @@ xn--gerste-vermietung-42b.ch
 xn--gerste-zrich-flbf.ch
 xn--gerstebau-s9a.ch
 xn--gerstebauer-vhb.ch
+xn--gersten-p2a.ch
 xn--gerstenstngel-jfb.ch
 xn--gerstet-p2a.ch
 xn--gerstfinder-vhb.ch
@@ -20944,6 +20946,7 @@ xn--glasiquartierblach-z6b.ch
 xn--glasknstler-xhb.ch
 xn--glasmbel-r4a.ch
 xn--glasmder-4za.ch
+xn--glasplss-c6a.ch
 xn--glasrckwand-xhb.ch
 xn--glasrckwnde-s8a22a.ch
 xn--glassauger-zrich-uzb.ch
@@ -26211,6 +26214,7 @@ xn--hpf-burgen-9db.ch
 xn--hpf-qla.ch
 xn--hpfburg-appenzell-22b.ch
 xn--hpfburg-bodensee-jzb.ch
+xn--hpfburg-finder-gsb.ch
 xn--hpfburg-glarus-gsb.ch
 xn--hpfburg-gnstig-kaufen-8hci.ch
 xn--hpfburg-haris-wob.ch
@@ -26647,6 +26651,7 @@ xn--hrtzlcht-0zah4x.ch
 xn--hruf-5qa.ch
 xn--hrugt-grad1qe.ch
 xn--hrverbesserung-vpb.ch
+xn--hrvergngen-ecb2f.ch
 xn--hrverlust-07a.ch
 xn--hrwahl-wxa.ch
 xn--hrwelt-wxa.ch
@@ -28373,6 +28378,7 @@ xn--jger-it-5wa.ch
 xn--jger-loa.ch
 xn--jger-schreinerei-vnb.ch
 xn--jger-stbli-q5a80a.ch
+xn--jger9-gra.ch
 xn--jgerakademie-gcb.ch
 xn--jgeranalytics-bfb.ch
 xn--jgerbar-5wa.ch
@@ -30510,6 +30516,7 @@ xn--klangwgeli-v5a.ch
 xn--klangwrch-02a.ch
 xn--klappgerst-heb.ch
 xn--klappgerste-0hb.ch
+xn--klapphlle-v9a.ch
 xn--klappmbel-57a.ch
 xn--klapprder-02a.ch
 xn--klappsthle-geb.ch
@@ -31049,6 +31056,7 @@ xn--knig-armon-ecb.ch
 xn--knig-ascona-rfb.ch
 xn--knig-consulting-8sb.ch
 xn--knig-corona-rfb.ch
+xn--knig-dienstleistungen-hec.ch
 xn--knig-family-rfb.ch
 xn--knig-gerte-x5a2s.ch
 xn--knig-kette-ecb.ch
@@ -36310,6 +36318,7 @@ xn--maulini-faades-pjb.ch
 xn--maulinifaades-qgb.ch
 xn--maulkorb-fr-verteidiger-lpc.ch
 xn--maulkorb-graubnden-z6b.ch
+xn--maulkorbberatung-graubnden-k0c.ch
 xn--maultschle-u5a.ch
 xn--mauriceno-j4a.ch
 xn--maurodnki-v9a.ch
@@ -37644,6 +37653,7 @@ xn--mhle-eiken-9db.ch
 xn--mhle-feilen-thb.ch
 xn--mhle-freudenau-gsb.ch
 xn--mhle-garage-thb.ch
+xn--mhle-gasse-9db.ch
 xn--mhle-hindelbank-zvb.ch
 xn--mhle-neudorf-dlb.ch
 xn--mhle-ramiswil-wob.ch
@@ -38096,6 +38106,7 @@ xn--mirzme-eua.ch
 xn--mis-aargu-22a.ch
 xn--mis-brn-9wa.ch
 xn--mis-bro-r2a.ch
+xn--mis-ksseli-u5a.ch
 xn--mis-lbe-9wa.ch
 xn--misbrn-eua.ch
 xn--misbro-6ya.ch
@@ -44279,6 +44290,7 @@ xn--prfungsfahrzeug-0vb.ch
 xn--prfungshilfe-elb.ch
 xn--prfungsnavigator-kzb.ch
 xn--prfungspirat-elb.ch
+xn--prfungsprofi-elb.ch
 xn--prfungsrecht-elb.ch
 xn--prfungsreif-uhb.ch
 xn--prfungsrouten-xob.ch
@@ -48656,6 +48668,7 @@ xn--sarakser-4za.ch
 xn--sarbo-bodenbelge-8nb.ch
 xn--sardinien-trn-smb.ch
 xn--sarganserlnder-fib.ch
+xn--sarn-ooa.ch
 xn--sascfur-cxa.ch
 xn--saschamller-zhb.ch
 xn--saskiamller-zhb.ch
@@ -48701,7 +48714,6 @@ xn--saunahuser-v5a.ch
 xn--saunazubehr-0fb.ch
 xn--sauriercaf-shkodra-kwb.ch
 xn--sauter-wrmetechnik-stb.ch
-xn--sav-lectromnager-eqbh.ch
 xn--saveursdeprsence-lqb.ch
 xn--savise-6ua.ch
 xn--savise-terroirs-xmb.ch
@@ -50469,6 +50481,7 @@ xn--schreinereifrst-bwb.ch
 xn--schreinereigeschfte-vwb.ch
 xn--schreinereigraubnden-4ec.ch
 xn--schreinereigrtler-e3b.ch
+xn--schreinereihgli-bwb.ch
 xn--schreinereiltscher-o3b.ch
 xn--schreinereistckli-c0b.ch
 xn--schreinereizrich-uzb.ch
@@ -54124,6 +54137,7 @@ xn--steili-kress-rcb.ch
 xn--steilikress-v8a.ch
 xn--steimndli-z2a.ch
 xn--stein-kse-12a.ch
+xn--steinbck-b5a.ch
 xn--steinbck-s4a.ch
 xn--steinbden-57a.ch
 xn--steinbrche-geb.ch
@@ -57100,8 +57114,6 @@ xn--transporter-mieten-zri-cmc.ch
 xn--transporter-mieten-zrich-ftc.ch
 xn--transporter-zrich-f3b.ch
 xn--transporteumzgecity-ibc.ch
-xn--transportfirma-in-zrich-upc.ch
-xn--transportfirmen-in-zrich-ftc.ch
 xn--transportflge-6ob.ch
 xn--transportgert-mfb.ch
 xn--transportgerte-hib.ch
@@ -57112,8 +57124,6 @@ xn--transportkhlung-8vb.ch
 xn--transportlsung-4pb.ch
 xn--transportsanitt-elb.ch
 xn--transportsanitter-3qb.ch
-xn--transportservice-zrich-9lc.ch
-xn--transportservicezrich-pic.ch
 xn--transportunternehmung-zrich-43c.ch
 xn--transportwagen-zrich-4ec.ch
 xn--transportzgel-5ob.ch
@@ -58341,6 +58351,7 @@ xn--unterwscheonline-0nb.ch
 xn--unterwscheshop-bib.ch
 xn--unterwx-bxa.ch
 xn--unus-mnsterlingen-72b.ch
+xn--unverbldet-kcb.ch
 xn--unverblht-w9a.ch
 xn--unverblmt-anders-pzb.ch
 xn--unverblmt-w9a.ch
@@ -59994,8 +60005,6 @@ xn--wasserlschanlagen-5zb.ch
 xn--wasserlschposten-swb.ch
 xn--wassermessgert-iib.ch
 xn--wasserpflanzengrtnerei-f5b.ch
-xn--wasserpltsch-ncb.ch
-xn--wasserpltscher-dib.ch
 xn--wasserqualitt-mfb.ch
 xn--wasserrder-w5a.ch
 xn--wasserschaden-prvention-b8b.ch

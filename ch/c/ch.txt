@@ -598,8 +598,6 @@ ch-trademark.ch
 ch-trains.ch
 ch-transfer.ch
 ch-transport-zuerich.ch
-ch-transportfirma.ch
-ch-transportsservice.ch
 ch-transportzuerich.ch
 ch-trd.ch
 ch-trend.ch
@@ -610,16 +608,12 @@ ch-trust.ch
 ch-tuning.ch
 ch-twins.ch
 ch-twn.ch
-ch-typenscheine.ch
 ch-ua.ch
 ch-ue.ch
 ch-uid.ch
 ch-umzug-24.ch
 ch-umzug-365.ch
-ch-umzug-service.ch
-ch-umzug-zh.ch
 ch-umzug.ch
-ch-umzugservice.ch
 ch-umzugsservice.ch
 ch-un.ch
 ch-v.ch
@@ -2953,6 +2947,7 @@ chaletnovabel.ch
 chaletnunavut.ch
 chaletoberbort.ch
 chaletoberwallis.ch
+chaletobrist.ch
 chaletoikos.ch
 chaletopaline-cransmontana.ch
 chaletott.ch
@@ -3613,6 +3608,7 @@ chambrier.ch
 chambristes.ch
 chamcapital.ch
 chamdala.ch
+chamdigital-team.ch
 chamdigital.ch
 chame.ch
 chameau.ch
@@ -4994,6 +4990,7 @@ chanteclertango.ch
 chantefleur.ch
 chantegrive.ch
 chantegrive11.ch
+chantela.ch
 chantelle-lingerie.ch
 chantelle.ch
 chantellelingerie.ch
@@ -5429,6 +5426,9 @@ chapo.ch
 chapo2900.ch
 chapocalypse.ch
 chapoeat.ch
+chapoh-coaching.ch
+chapoh.ch
+chapohcoaching.ch
 chapomag.ch
 chaponniere-expertise.ch
 chapont.ch
@@ -6480,6 +6480,7 @@ charlynoelle.ch
 charlyoffiziell.ch
 charlyoneills.ch
 charlypache.ch
+charlypromenade.ch
 charlys-bike-store.ch
 charlys-erlebnistouren.ch
 charlys-foto.ch
@@ -9671,6 +9672,7 @@ cheers2you.ch
 cheersai.ch
 cheersbar.ch
 cheersbrosndarts-club.ch
+cheersbuelach.ch
 cheersclub.ch
 cheersdesign.ch
 cheersevents.ch
@@ -9815,6 +9817,7 @@ cheesybags.ch
 cheesyfeet.ch
 cheesynendaz.ch
 cheesyswiss.ch
+cheesytemplates.ch
 cheesytoad.ch
 cheeta-holds.ch
 cheeta.ch
@@ -9886,6 +9889,7 @@ chefalexanderjahn.ch
 chefalps.ch
 chefalvarez.ch
 chefalvarpina.ch
+chefapp.ch
 chefarzt-consulting.ch
 chefarzt-jobs.ch
 chefarzt.ch
@@ -9910,7 +9914,6 @@ chefchef.ch
 chefchezvous.ch
 chefchiara.ch
 chefclub.ch
-chefcoach.ch
 chefcommunity.ch
 chefconnect.ch
 chefconsultant.ch
@@ -10201,6 +10204,7 @@ chelleschwinger.ch
 chelli-huenibach.ch
 chelli.ch
 chellies.ch
+chello-ahoi.ch
 chello.ch
 chellou.ch
 chellows.ch
@@ -11161,6 +11165,7 @@ cherrymgmt.ch
 cherrymoebel.ch
 cherryoga.ch
 cherryonthecake.ch
+cherryonthekey.ch
 cherryonthethreads.ch
 cherryontop.ch
 cherrypick.ch
@@ -11833,6 +11838,7 @@ cheveuxetsourires.ch
 cheveuxvierges.ch
 chevey.ch
 cheveyas-naturprodukte.ch
+cheveydietetique.ch
 cheveyo.ch
 chevi.ch
 chevignon.ch
@@ -11934,6 +11940,7 @@ chewbacars.ch
 chewbacca.ch
 chewbags.ch
 chewbakka.ch
+chewel.ch
 chewhus.ch
 chewie.ch
 chewies.ch
@@ -15871,6 +15878,7 @@ chironas.ch
 chironations.ch
 chironconsulting.ch
 chironet.ch
+chironeuchateljura.ch
 chironfinance.ch
 chironico.ch
 chironlang.ch
@@ -16662,6 +16670,7 @@ chlaeber.ch
 chlaeberbox.ch
 chlaeberchrigu.ch
 chlaeberfee.ch
+chlaeberli.ch
 chlaeberschmied.ch
 chlaebi.ch
 chlaebichraebi.ch
@@ -17468,6 +17477,7 @@ choc.ch
 chocafec.ch
 chocagricole.ch
 chocaid.ch
+chocaltitude.ch
 chocana.ch
 chocandco.ch
 chocanille.ch
@@ -18168,6 +18178,7 @@ choffet.ch
 choffice.ch
 chofficek.ch
 chofflonsarl.ch
+choffres.ch
 choffry.ch
 chofmaenner.ch
 chofu.ch
@@ -19791,7 +19802,6 @@ chrisbox.ch
 chrisbran.ch
 chrisbraun.ch
 chrisbrunner.ch
-chrisbrux.ch
 chrisbuehler.ch
 chrisbuergi.ch
 chrisbur.ch
@@ -21196,7 +21206,6 @@ christiani-consulting.ch
 christiani.ch
 christiania-sport.ch
 christiania-zermatt.ch
-christiania.ch
 christianiabikes.ch
 christianiasport.ch
 christianifashion.ch
@@ -21801,6 +21810,7 @@ christinarickenba.ch
 christinaroelli.ch
 christinaroman.ch
 christinarosamilia.ch
+christinarose.ch
 christinart.ch
 christinarubin.ch
 christinarufer.ch
@@ -24404,9 +24414,7 @@ chtrading.ch
 chtrans.ch
 chtransfer.ch
 chtranslations.ch
-chtransportfirma.ch
 chtransports.ch
-chtransportsservice.ch
 chtraslochi.ch
 chtravel.ch
 chtrend.ch
@@ -24812,9 +24820,7 @@ chumzueuis.ch
 chumzueus.ch
 chumzug-24.ch
 chumzug-365.ch
-chumzug-service.ch
 chumzug.ch
-chumzugservice.ch
 chumzugsfirma.ch
 chumzugsservice.ch
 chun.ch
@@ -24835,6 +24841,7 @@ chunker.ch
 chunky-wool.ch
 chunkywool.ch
 chunlin.ch
+chunnts.ch
 chunntschoguet.ch
 chunnwerk.ch
 chuns.ch
@@ -25128,6 +25135,7 @@ churrascariamondego.ch
 churrasco-do-elias.ch
 churrasco-so-picanha.ch
 churrasco.ch
+churrasco1979.ch
 churrascocatering.ch
 churrascolausanne.ch
 churrascorodizio.ch
