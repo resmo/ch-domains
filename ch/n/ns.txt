@@ -1030,6 +1030,7 @@ ns1.blackpool-music.ch
 ns1.blanc-architekten.ch
 ns1.blasercafe.ch
 ns1.blcconsulting.ch
+ns1.blog-net.ch
 ns1.blog-web.ch
 ns1.blogs4me.ch
 ns1.blossom-clothes.ch
@@ -1360,7 +1361,6 @@ ns1.dasource.ch
 ns1.datahosting.ch
 ns1.datalizard.ch
 ns1.datanethosting.ch
-ns1.dataperformance.ch
 ns1.dataschweiz.ch
 ns1.datasource.ch
 ns1.datawire.ch
@@ -3399,7 +3399,6 @@ ns1.streuli-it.ch
 ns1.strich-acht.ch
 ns1.strimer-strimer.ch
 ns1.stromkompass.ch
-ns1.strompower.ch
 ns1.struzek.ch
 ns1.studerholzbau.ch
 ns1.studio-fam.ch
@@ -3608,7 +3607,6 @@ ns1.uelihost.ch
 ns1.uex.ch
 ns1.ufohost.ch
 ns1.uhc-consulting.ch
-ns1.uhlenbru.ch
 ns1.uhosting.ch
 ns1.uhot.ch
 ns1.ultraspeed.ch
@@ -4304,6 +4302,7 @@ ns2.bkw.ch
 ns2.blanc-architekten.ch
 ns2.blasercafe.ch
 ns2.blcconsulting.ch
+ns2.blog-net.ch
 ns2.blog-web.ch
 ns2.blogs4me.ch
 ns2.blowfish.ch
@@ -4632,7 +4631,6 @@ ns2.daskaufich.ch
 ns2.datahosting.ch
 ns2.datalizard.ch
 ns2.datanethosting.ch
-ns2.dataperformance.ch
 ns2.dataschweiz.ch
 ns2.datasource.ch
 ns2.datawire.ch
@@ -6783,7 +6781,6 @@ ns2.u-s-p.ch
 ns2.uelihost.ch
 ns2.ufohost.ch
 ns2.uhc-consulting.ch
-ns2.uhlenbru.ch
 ns2.uhosting.ch
 ns2.uhot.ch
 ns2.ultraspeed.ch
@@ -7268,7 +7265,6 @@ ns3.crenovelherz.ch
 ns3.cyberdog.ch
 ns3.cyberlink.ch
 ns3.darryl.ch
-ns3.dataperformance.ch
 ns3.ddis.ch
 ns3.dearsolidaritesuisse.ch
 ns3.deimos.ch
@@ -7381,7 +7377,6 @@ ns3.gf-it.ch
 ns3.giginetworks.ch
 ns3.gilbertsoft.ch
 ns3.gincloud.ch
-ns3.gk02.ch
 ns3.gl8.ch
 ns3.glaro.ch
 ns3.glaun.ch
