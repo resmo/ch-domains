@@ -678,6 +678,7 @@ reading-socks.ch
 reading.ch
 readingcenter.ch
 readingcreatures.ch
+readingcreaturespress.ch
 readingmarmot.ch
 readingprints.ch
 readingretreat.ch
@@ -5168,6 +5169,7 @@ rechtstipp.ch
 rechtstipps.ch
 rechtstv.ch
 rechtsuche.ch
+rechtsueberblick.ch
 rechtsverdreher.ch
 rechtsverfahren.ch
 rechtsvertreter.ch
@@ -6586,6 +6588,7 @@ red-care.ch
 red-carpet.ch
 red-casino.ch
 red-cat.ch
+red-cedar.ch
 red-chili-elektronik.ch
 red-chilli-indian-restaurant.ch
 red-claw.ch
@@ -7433,6 +7436,7 @@ redfoxzug.ch
 redframe.ch
 redfreckles.ch
 redfridge.ch
+redfrogfreddy.ch
 redfrost.ch
 redfury-labs.ch
 redfusion.ch
@@ -9437,11 +9441,14 @@ referenzbilder.ch
 referenzbox.ch
 referenzbuch.ch
 referenzdaten.ch
+referenzdatenbank.ch
 referenze-byes.ch
 referenze-edilizie.ch
 referenzen-byes.ch
 referenzen-froglux.ch
 referenzen.ch
+referenzenregister.ch
+referenzenverzeichnis.ch
 referenzgroup.ch
 referenzmakler.ch
 referenzobjekte.ch
@@ -9450,7 +9457,10 @@ referenzportal.ch
 referenzprojekte.ch
 referenzpunkt.ch
 referenzradar.ch
+referenzregister.ch
+referenzsystem.ch
 referenzverwaltung.ch
+referenzverzeichnis.ch
 referenzzentrum-stoffwechsel-bern.ch
 referenzzins.ch
 referenzzinskampagne.ch
@@ -10770,7 +10780,6 @@ regal-raum.ch
 regal-shop.ch
 regal-swiss.ch
 regal-system.ch
-regal-wobbler.ch
 regal.ch
 regal24.ch
 regal9.ch
@@ -12173,6 +12182,7 @@ regioact.ch
 regioactive.ch
 regioactu.ch
 regioad.ch
+regioads24.ch
 regioag.ch
 regioagenda.ch
 regioai.ch
@@ -16187,6 +16197,7 @@ reinigung-hoefe.ch
 reinigung-horgen.ch
 reinigung-ilef.ch
 reinigung-imeri.ch
+reinigung-in-basel.ch
 reinigung-in-zuerich.ch
 reinigung-interlaken.ch
 reinigung-jobs-facility-management.ch
@@ -17283,6 +17294,7 @@ reiseblick.ch
 reiseblock.ch
 reiseblog-thailand.ch
 reiseblog.ch
+reiseblogbum.ch
 reiseblogger.ch
 reiseblogs-schweiz.ch
 reiseblogschweiz.ch
@@ -23419,6 +23431,7 @@ renenss.ch
 renenussbaumer.ch
 renenyffenegger.ch
 reneo.ch
+reneochsenbein.ch
 reneodermatt.ch
 reneotter.ch
 renepardon.ch
@@ -25371,7 +25384,6 @@ rent-discount.ch
 rent-drive.ch
 rent-e-bike.ch
 rent-e-car.ch
-rent-easy.ch
 rent-ecar.ch
 rent-estate.ch
 rent-events.ch
@@ -25761,6 +25773,7 @@ rentalook.ch
 rentalounge.ch
 rentalover.ch
 rentalp.ch
+rentalp2300.ch
 rentalpes.ch
 rentalpoint.ch
 rentalportal.ch
@@ -25944,6 +25957,7 @@ rentawater.ch
 rentawc.ch
 rentaweb.ch
 rentawebpage.ch
+rentawebsite.ch
 rentawife.ch
 rentawoman.ch
 rentaworkshop.ch
@@ -26756,6 +26770,7 @@ reonexa.ch
 reonic.ch
 reonik.ch
 reonovo.ch
+reonstaff.ch
 reonstudio.ch
 reoobin.ch
 reopen-switzerland.ch
@@ -27981,6 +27996,7 @@ reprise-alignee.ch
 reprise-auto.ch
 reprise-chantier.ch
 reprise-citroen.ch
+reprise-de-bail.ch
 reprise-de-biens.ch
 reprise-digital.ch
 reprise-entreprise.ch
@@ -29267,6 +29283,7 @@ resetandrise-coaching.ch
 resetandrise.ch
 resetbuilding.ch
 resetbuildings.ch
+resetbylaure.ch
 resetcare.ch
 resetcenter.ch
 resetclub.ch
@@ -31712,6 +31729,7 @@ restaura.ch
 restauranat-al-amir.ch
 restaurant-11.ch
 restaurant-1209.ch
+restaurant-13-80.ch
 restaurant-14eme.ch
 restaurant-27.ch
 restaurant-3linden.ch
@@ -32606,6 +32624,7 @@ restaurant-koch.ch
 restaurant-koebis.ch
 restaurant-koi-gartenteich.ch
 restaurant-konter.ch
+restaurant-kornfeld.ch
 restaurant-kosann.ch
 restaurant-kraehenbuehl.ch
 restaurant-kraenzlin-speicher-speicher.ch
@@ -33778,6 +33797,7 @@ restaurant1ermars.ch
 restaurant2050.ch
 restaurant21.ch
 restaurant23.ch
+restaurant24.ch
 restaurant27.ch
 restaurant3-communes.ch
 restaurant313.ch
@@ -35436,7 +35456,6 @@ restolapiscotte.ch
 restolatreille.ch
 restoleb.ch
 restolegrenier.ch
-restoleluserna.ch
 restolevirage.ch
 restolike.ch
 restolikebox.ch
@@ -35984,6 +36003,7 @@ retailvista.ch
 retailworkspace.ch
 retailyards.ch
 retain.ch
+retainer-kaputt.ch
 retainer.ch
 retainerbonding.ch
 retale.ch
@@ -36626,7 +36646,6 @@ retokoch.ch
 retokocher.ch
 retokoenig.ch
 retokohler.ch
-retokromer.ch
 retokuehnis.ch
 retokueng.ch
 retokuhn.ch
@@ -38987,6 +39006,7 @@ revioconnect.ch
 reviol.ch
 revion.ch
 revionet.ch
+revionexo.ch
 revioplan.ch
 revios.ch
 revioservices.ch
@@ -39060,6 +39080,7 @@ revision-plongee.ch
 revision-podologie.ch
 revision-schreiner.ch
 revision-schweiz.ch
+revision-scolaire.ch
 revision-thalwil.ch
 revision-treuhand.ch
 revision-verzicht.ch
@@ -40094,6 +40115,7 @@ rexhepitransporte.ch
 rexheprexhepi.ch
 rexhotel.ch
 rexhuser.ch
+rexia.ch
 rexidius.ch
 rexina.ch
 rexinter.ch

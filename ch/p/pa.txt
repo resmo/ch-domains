@@ -1168,12 +1168,9 @@ packerei.ch
 packes.ch
 packesel-reservice.ch
 packesel-sack.ch
-packet-automat.ch
 packet.ch
 packeta.ch
-packetautomat.ch
 packetdienst.ch
-packete.ch
 packetfachanlage.ch
 packetflow.ch
 packetlevel.ch
@@ -2063,6 +2060,7 @@ padelmarket.ch
 padelmarkt.ch
 padelmaster.ch
 padelmasters.ch
+padelmatch.ch
 padelmate.ch
 padelmates.ch
 padelmendrisio.ch
@@ -2858,6 +2856,7 @@ pagefokus.ch
 pageformance.ch
 pagefox.ch
 pagegartmann.ch
+pageglow.ch
 pagegroup.ch
 pagegroupplc.ch
 pagei.ch
@@ -3766,6 +3765,7 @@ pakera.ch
 paket-4-you.ch
 paket-box.ch
 paket-brief.ch
+paket-briefkasten.ch
 paket-depot.ch
 paket-drohne.ch
 paket-drohnen.ch
@@ -3911,7 +3911,6 @@ paksaz.ch
 pakschadstoffe.ch
 paksel.ch
 paksi.ch
-pakstation.ch
 pakt-bern.ch
 pakt.ch
 pakt14.ch
@@ -4422,6 +4421,7 @@ paleteo.ch
 paletivo.ch
 palett-werk.ch
 palett.ch
+palett24.ch
 paletta-elektro.ch
 paletta.ch
 palettbett.ch
@@ -5699,6 +5699,7 @@ pampgold.ch
 pamphlet.ch
 pampibox.ch
 pampigny24.ch
+pampillechic.ch
 pampin.ch
 pampitup.ch
 pamplemousse-coaching.ch
@@ -6810,6 +6811,7 @@ panic-expo.ch
 panic-room.ch
 panic-together.ch
 panic.ch
+paniccam.ch
 panicha.ch
 panichella.ch
 panicman.ch
@@ -7091,6 +7093,7 @@ panneau24.ch
 panneauaccoustique.ch
 panneauacoustique.ch
 panneaudechantier.ch
+panneauphotovoltaique.ch
 panneaupub.ch
 panneausandwich.ch
 panneausolaire-geneve.ch
@@ -7603,6 +7606,7 @@ panoshop.ch
 panoskop.ch
 panosperreten.ch
 panosse-edelweiss.ch
+panossegames.ch
 panossiere.ch
 panosuisse.ch
 panosvizzera.ch
@@ -10232,6 +10236,7 @@ paradontologie.ch
 paradontose.ch
 parador-online.ch
 parador.ch
+paradora.ch
 paradores.ch
 paradou.ch
 paradowski.ch
@@ -10374,7 +10379,6 @@ paragliding-zurich.ch
 paragliding.ch
 paragliding24.ch
 paragliding4you.ch
-paraglidingacademy.ch
 paraglidingair.ch
 paraglidingbasel.ch
 paraglidingcharmey.ch
@@ -10390,6 +10394,8 @@ paraglidinglucerne.ch
 paraglidinglugano.ch
 paraglidingluzern.ch
 paraglidingmontreuxriviera.ch
+paraglidingmuerren.ch
+paraglidingmurren.ch
 paraglidingopen.ch
 paraglidingpilatus.ch
 paraglidingportal.ch
@@ -10506,19 +10512,13 @@ parakaleo.ch
 parakas.ch
 parakass.ch
 parakhnevi.ch
-parakite-acadamy.ch
 parakite-academy.ch
 parakite-adventures.ch
-parakite-akademy.ch
 parakite-flugschule.ch
 parakite-fly.ch
 parakite-safari.ch
-parakite-school.ch
 parakite.ch
-parakiteacadamy.ch
-parakiteacademy.ch
 parakites.ch
-parakiteschool.ch
 parakiting.ch
 parakito.ch
 paraklatosinternational.ch
@@ -11174,7 +11174,6 @@ parcel-city.ch
 parcel-delivery.ch
 parcel-service-center.ch
 parcel-shipping.ch
-parcel-station.ch
 parcel.ch
 parcela.ch
 parcelabc.ch
@@ -11185,7 +11184,6 @@ parcelbox.ch
 parcelcheck.ch
 parcelcourier.ch
 parceldelivery.ch
-parceldrop.ch
 parcelia.ch
 parcelinfo.ch
 parcelinternational.ch
@@ -11214,7 +11212,6 @@ parcelradar.ch
 parcelroutes.ch
 parcels.ch
 parcelsafe.ch
-parcelstation.ch
 parceltinyhouse.ch
 parceltrack-post.ch
 parceltracker.ch
@@ -11607,6 +11604,7 @@ parenthesis-geneve.ch
 parenthesis.ch
 parenthesisgeneve.ch
 parenthood.ch
+parenthoodmadeeasier.ch
 parenthub.ch
 parenti-cashmere.ch
 parenti.ch
@@ -11730,6 +11728,7 @@ paretos.ch
 paretosecurities.ch
 paretosons.ch
 paretosport.ch
+paretotrain.ch
 parets.ch
 paretus.ch
 parevac.ch
@@ -12240,6 +12239,7 @@ pariterservices.ch
 parithera.ch
 paritosh.ch
 paritreuhand.ch
+paritway.ch
 parity.ch
 paritybit.ch
 pariurielvetia.ch
@@ -13544,6 +13544,7 @@ parkplatzdiktat.ch
 parkplatze.ch
 parkplatzeglisau.ch
 parkplatzfest.ch
+parkplatzfinder.ch
 parkplatzguide.ch
 parkplatzinfo.ch
 parkplatzkompromiss.ch
@@ -15498,6 +15499,7 @@ partofyourworld.ch
 partona.ch
 partone.ch
 partonjic.ch
+partons-ensemble.ch
 partoo.ch
 partoro.ch
 partos.ch
@@ -18206,6 +18208,8 @@ passflow.ch
 passform.ch
 passfort.ch
 passfoti.ch
+passfoto-erstellen.ch
+passfoto-machen.ch
 passfoto-online.ch
 passfoto-schweiz.ch
 passfoto-selber-machen.ch
@@ -18219,6 +18223,7 @@ passfotojetzt.ch
 passfotopro.ch
 passfotos-biel.ch
 passfotos.ch
+passfotoselbermachen.ch
 passfotostgallen.ch
 passfotowinterthur.ch
 passfotowohlen.ch
@@ -20031,6 +20036,7 @@ patera.ch
 paterakeramikstudio.ch
 paterandy.ch
 paterba.ch
+pateres.ch
 pateretfilius.ch
 paterkunibertlussy.ch
 paterlada.ch
@@ -20236,6 +20242,7 @@ pathseeker.ch
 pathsoflife.ch
 pathsofrosie.ch
 pathsuisse.ch
+pathsweeper.ch
 pathsys.ch
 pathtech.ch
 pathtogrow.ch
@@ -20823,6 +20830,7 @@ patpassion.ch
 patpatpat.ch
 patpatrouillelefilm.ch
 patpatti.ch
+patpaul.ch
 patperry.ch
 patpic.ch
 patpics.ch
@@ -22061,7 +22069,6 @@ patrikhilber.ch
 patrikhitz.ch
 patrikhonegger.ch
 patrikhorat.ch
-patrikhowald.ch
 patrikhuber.ch
 patrikhug.ch
 patrikhugelshofer.ch
@@ -24448,6 +24455,7 @@ pawlish.ch
 pawlo.ch
 pawloft.ch
 pawloo.ch
+pawlopets.ch
 pawlotsky.ch
 pawlounge-hundesalon.ch
 pawlove.ch
@@ -24931,7 +24939,6 @@ payday-inkasso.ch
 payday.ch
 paydaycasino.ch
 paydayinkasso.ch
-paydayloans.ch
 paydeal.ch
 paydelweiss.ch
 payden.ch

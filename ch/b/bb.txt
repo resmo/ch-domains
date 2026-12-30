@@ -19,6 +19,7 @@ bb-art.ch
 bb-artservice.ch
 bb-ascon.ch
 bb-auto.ch
+bb-automation.ch
 bb-auw.ch
 bb-b.ch
 bb-backstube.ch
@@ -889,7 +890,6 @@ bbmandalas.ch
 bbmaschinen.ch
 bbmassage.ch
 bbmatcha.ch
-bbmattorneyllb.ch
 bbmaur.ch
 bbmb.ch
 bbmboll.ch
@@ -1546,11 +1546,9 @@ bbz-baselland.ch
 bbz-biel.ch
 bbz-bl.ch
 bbz-cfp.ch
-bbz-geomatiker.ch
 bbz-inf.ch
 bbz-nails.ch
 bbz-pr.ch
-bbz-pur.ch
 bbz-services.ch
 bbz-sh.ch
 bbz-smp.ch
