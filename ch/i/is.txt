@@ -20,6 +20,7 @@ is-ds.ch
 is-e.ch
 is-electronic.ch
 is-event.ch
+is-expat.ch
 is-facility.ch
 is-facilityservice.ch
 is-finance.ch
@@ -3827,7 +3828,6 @@ issamrezgui.ch
 issamruncoach.ch
 issandbox2.ch
 issandbox3.ch
-issandbox4.ch
 issandbox6.ch
 issanistudio.ch
 issaperformance.ch

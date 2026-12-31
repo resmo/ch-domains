@@ -2115,6 +2115,7 @@ ns1.inseratex.ch
 ns1.institut-la-vallee.ch
 ns1.insval.ch
 ns1.insyma.ch
+ns1.intellicard.ch
 ns1.intermezzo-zug.ch
 ns1.internet-gmbh.ch
 ns1.internet-set.ch
@@ -2456,7 +2457,6 @@ ns1.marktkreisel.ch
 ns1.markuselmerit.ch
 ns1.marlise-gerteis.ch
 ns1.marranchelli.ch
-ns1.marscom-web.ch
 ns1.masch-web.ch
 ns1.massarotto.ch
 ns1.massivedynamics.ch
@@ -4764,6 +4764,7 @@ ns2.dsw-ag.ch
 ns2.dtct.ch
 ns2.dtpschmid.ch
 ns2.dudes.ch
+ns2.dudle.ch
 ns2.duotones.ch
 ns2.dur.ch
 ns2.dustgroove.ch
@@ -5350,6 +5351,7 @@ ns2.inseratex.ch
 ns2.institut-la-vallee.ch
 ns2.insval.ch
 ns2.insyma.ch
+ns2.intellicard.ch
 ns2.interdesk.ch
 ns2.intermezzo-zug.ch
 ns2.internet-gmbh.ch
@@ -5675,7 +5677,6 @@ ns2.marktideen.ch
 ns2.marktkreisel.ch
 ns2.markuselmerit.ch
 ns2.marranchelli.ch
-ns2.marscom-web.ch
 ns2.masch-web.ch
 ns2.massarotto.ch
 ns2.massivedynamics.ch
@@ -8418,7 +8419,6 @@ nsdtr-tajo.ch
 nse-game.ch
 nse-metallbau.ch
 nse-normschrank.ch
-nse-schwab.ch
 nse-transporte.ch
 nse.alto-port.ch
 nse.ch
