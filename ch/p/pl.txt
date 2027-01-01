@@ -262,6 +262,7 @@ placesdejeux.ch
 placesdeparc.ch
 placesdispo.ch
 placeselect.ch
+placesfit.ch
 placesforfilm.ch
 placesforfilms.ch
 placesinzueri.ch
@@ -399,7 +400,6 @@ plaettlimax.ch
 plaettlimaxx.ch
 plaettlimeister.ch
 plaettlimexx.ch
-plaettlipool.ch
 plaettlirestaurator.ch
 plaettlirestposten.ch
 plaettliservice.ch
@@ -948,6 +948,7 @@ plan.ch
 plan1-architektur.ch
 plan1.ch
 plan107.ch
+plan118.ch
 plan14.ch
 plan1a.ch
 plan1architektur.ch
@@ -1201,7 +1202,6 @@ planbkey.ch
 planbkonzept.ch
 planbl.ch
 planbleu.ch
-planbmusic.ch
 planbnetzero-academy.ch
 planbnetzero-bess.ch
 planbnetzero-energie.ch
@@ -1495,6 +1495,7 @@ planerhandbuch.ch
 planeri.ch
 planerie.ch
 planerin.ch
+planerinnen.ch
 planerio.ch
 planeris.ch
 planerkiste-architektur.ch
@@ -2323,6 +2324,7 @@ plann.ch
 plannatura.ch
 plannazb-live.ch
 planned.ch
+plannedit.ch
 planneo.ch
 planner-addict.ch
 planner-romand.ch
@@ -3022,7 +3024,6 @@ plantworld.ch
 plantxbotanics.ch
 planty.ch
 plantyful.ch
-plantyme.ch
 plantyq.ch
 plantyworks.ch
 plantz.ch
@@ -3195,6 +3196,7 @@ planwerkalpina.ch
 planwerkbank.ch
 planwerke.ch
 planwerker.ch
+planwerkerinnen.ch
 planwerkorange.ch
 planwerks.ch
 planwerkstadt.ch
@@ -3551,7 +3553,6 @@ plasticrafter.ch
 plasticrebels.ch
 plasticrecycler.ch
 plasticrecycling.ch
-plastics-consulting.ch
 plastics-jobs.ch
 plastics.ch
 plastics4zeroemission.ch
@@ -5817,7 +5818,6 @@ plaz-bivio.ch
 plaz-zeller.ch
 plaz.ch
 plaza-arbon.ch
-plaza-bar.ch
 plaza-centre-cinema.ch
 plaza-cinema-hotel.ch
 plaza-cinema.ch
@@ -8073,7 +8073,6 @@ pluq.ch
 pluquarius.ch
 pluquet-foret.ch
 pluquet.ch
-plur.ch
 plura.ch
 pluracom.ch
 pluradent.ch

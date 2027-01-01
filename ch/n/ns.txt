@@ -33,7 +33,6 @@ ns-anycast1.hostpoint.ch
 ns-anycast2.hostpoint.ch
 ns-at-01.onestack.ch
 ns-automobile.ch
-ns-automobiles.ch
 ns-automotive.ch
 ns-b.hohenegg.ch
 ns-b.pillo-srv.ch
@@ -438,7 +437,6 @@ ns.stylestudio.ch
 ns.svenleser.ch
 ns.svtm-media.ch
 ns.swiss-electricity.ch
-ns.swiss-made-store.ch
 ns.swisselectricity.ch
 ns.swissgate.ch
 ns.swissjass.ch
@@ -842,6 +840,7 @@ ns1.andersartig.ch
 ns1.anderthalb.ch
 ns1.andreas-horvath.ch
 ns1.andreish.ch
+ns1.angel32.ch
 ns1.anixa.ch
 ns1.anniv.ch
 ns1.anrac.ch
@@ -1322,7 +1321,6 @@ ns1.cscs.ch
 ns1.cshug.ch
 ns1.csl-tools.ch
 ns1.cuandu.ch
-ns1.cubic.ch
 ns1.cundn.ch
 ns1.cupgift.ch
 ns1.curaden-hosting.ch
@@ -2404,7 +2402,6 @@ ns1.lu.ch
 ns1.luba-project.ch
 ns1.lucky-thai.ch
 ns1.luginbuhl.ch
-ns1.luma-it.ch
 ns1.luzerncity.ch
 ns1.lwi.ch
 ns1.lylava.ch
@@ -3378,7 +3375,6 @@ ns1.star-host.ch
 ns1.star-media.ch
 ns1.stardesign-hosting.ch
 ns1.starnet.ch
-ns1.start-media.ch
 ns1.startupcaddie.ch
 ns1.statistics-counts.ch
 ns1.statistik-zaehlt.ch
@@ -4123,6 +4119,7 @@ ns2.anaconsol.ch
 ns2.andersartig.ch
 ns2.anderthalb.ch
 ns2.andreish.ch
+ns2.angel32.ch
 ns2.anixa.ch
 ns2.anniv.ch
 ns2.anrac.ch
@@ -4595,7 +4592,6 @@ ns2.cscs.ch
 ns2.cshug.ch
 ns2.csl-tools.ch
 ns2.cuandu.ch
-ns2.cubic.ch
 ns2.cundn.ch
 ns2.cupgift.ch
 ns2.curaden-hosting.ch
@@ -5631,7 +5627,6 @@ ns2.ltec.ch
 ns2.lu.ch
 ns2.luba-project.ch
 ns2.lucky-thai.ch
-ns2.luma-it.ch
 ns2.luzerncity.ch
 ns2.lvkarimmo.ch
 ns2.lwi.ch
@@ -6555,7 +6550,6 @@ ns2.star-host.ch
 ns2.star-media.ch
 ns2.stardesign-hosting.ch
 ns2.starnet.ch
-ns2.start-media.ch
 ns2.startupcaddie.ch
 ns2.statistics-counts.ch
 ns2.statistik-zaehlt.ch
@@ -6607,7 +6601,6 @@ ns2.sweelinck-geneve.ch
 ns2.swiss-dt.ch
 ns2.swiss-electricity.ch
 ns2.swiss-farmers.ch
-ns2.swiss-made-store.ch
 ns2.swiss-pc.ch
 ns2.swiss-portal.ch
 ns2.swiss-server.ch
@@ -7986,6 +7979,7 @@ ns4.francocattaneo.ch
 ns4.freesites.ch
 ns4.fuchair.ch
 ns4.fuform.ch
+ns4.gao.ch
 ns4.garagelavio.ch
 ns4.gardapro.ch
 ns4.gas-com.ch
@@ -8374,6 +8368,7 @@ nscamp.ch
 nscap.ch
 nscapital.ch
 nscare.ch
+nscbeteiligungen.ch
 nscc.ch
 nscevents.ch
 nschacherag.ch

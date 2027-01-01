@@ -230,6 +230,7 @@ pocketmap.ch
 pocketmaps.ch
 pocketmaster.ch
 pocketme.ch
+pocketmeals.ch
 pocketmedia-outlet.ch
 pocketmedia.ch
 pocketmediaoutlet.ch
@@ -252,6 +253,7 @@ pocketphoto.ch
 pocketpillar.ch
 pocketpixels.ch
 pocketplans.ch
+pocketplatypus.ch
 pocketplaycards.ch
 pocketpolitics.ch
 pocketpos.ch
@@ -651,6 +653,7 @@ podoinfo.ch
 podojil.ch
 podokiosk.ch
 podokloten.ch
+podokohli.ch
 podolak.ch
 podolea.ch
 podolecphysio.ch
@@ -1778,7 +1781,6 @@ point-immo.ch
 point-information.ch
 point-leasing.ch
 point-location.ch
-point-logistique.ch
 point-lumineux.ch
 point-martin.ch
 point-nature.ch
@@ -1876,7 +1878,6 @@ pointch.ch
 pointchablais.ch
 pointcloud.ch
 pointclouds.ch
-pointcodex.ch
 pointcom.ch
 pointcom1.ch
 pointcomm.ch
@@ -1910,7 +1911,6 @@ pointdoc.ch
 pointdor.ch
 pointdorgue.ch
 pointdroit.ch
-pointdujour.ch
 pointe-bise.ch
 pointe.ch
 pointeau.ch
@@ -1967,7 +1967,6 @@ pointli.ch
 pointline-enterprise.ch
 pointline.ch
 pointliner.ch
-pointlogistique.ch
 pointlumineux.ch
 pointly.ch
 pointmail.ch
@@ -2862,7 +2861,6 @@ polar-research.ch
 polar-schiffsreisen.ch
 polar-studios.ch
 polar-tours.ch
-polar-travel.ch
 polar-wasser.ch
 polar-wohnwagen.ch
 polar-zauber.ch
@@ -3178,7 +3176,6 @@ polartherm.ch
 polartis.ch
 polartix.ch
 polartours.ch
-polartravel.ch
 polartwist.ch
 polarvagnen.ch
 polarwasser.ch
@@ -4018,6 +4015,7 @@ politello.ch
 politeon.ch
 politepeople.ch
 politerm.ch
+politesse.ch
 politessepublique.ch
 politest.ch
 politex.ch
@@ -5607,7 +5605,6 @@ polterabend.ch
 polterabend24.ch
 polterabendideen.ch
 polterabendshop.ch
-polterabig.ch
 polteraconsulting.ch
 polteranlass.ch
 polteras.ch
@@ -5668,7 +5665,6 @@ polveri-sottili.ch
 polverini.ch
 polvin.ch
 polving.ch
-polvo.ch
 polvorin.ch
 polvs.ch
 polwarth.ch
@@ -9183,7 +9179,6 @@ popypebbles.ch
 popz.ch
 poq.ch
 poqer.ch
-poqua.ch
 poqwsas.ch
 por-favor.ch
 por-no.ch
@@ -9482,7 +9477,6 @@ porosec.ch
 porosit.ch
 poroston.ch
 porostone.ch
-porot.ch
 porotherm.ch
 poroton.ch
 porouchani.ch
@@ -10361,7 +10355,6 @@ porte-bleue.ch
 porte-blindee.ch
 porte-bonheur.ch
 porte-cellule.ch
-porte-clef.ch
 porte-clefs.ch
 porte-cles.ch
 porte-coupe-feu.ch
@@ -10395,7 +10388,6 @@ portebonheur.ch
 portebuches.ch
 portec.ch
 portech.ch
-porteclef.ch
 portecles.ch
 porteco.ch
 portedegarage.ch
@@ -12441,7 +12433,6 @@ posthorax.ch
 posthorn.ch
 posthospital.ch
 posthost.ch
-posthotel-arosa.ch
 posthotel-churwalden.ch
 posthotel-weggis.ch
 posthotel.ch
@@ -14702,7 +14693,6 @@ powerled.ch
 powerlens.ch
 powerlet.ch
 powerlevel.ch
-powerli.ch
 powerlife.ch
 powerlifting-glarnerland.ch
 powerlifting-lausanne.ch

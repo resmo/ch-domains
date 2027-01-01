@@ -420,7 +420,6 @@ le-gem.ch
 le-genevois.ch
 le-germany.ch
 le-geste-qui-compte.ch
-le-gingembre.ch
 le-glacon-suisse.ch
 le-glaneur.ch
 le-globe.ch
@@ -712,7 +711,7 @@ le-pacific.ch
 le-page.ch
 le-pain-pur.ch
 le-pain-vivant.ch
-le-pain.ch
+le-palier.ch
 le-palmarin.ch
 le-panier-dici.ch
 le-panier-gourmand.ch
@@ -3985,7 +3984,6 @@ leatherbag.ch
 leatherbags.ch
 leatherbelt.ch
 leatherbelts.ch
-leatherbosshenri.ch
 leatherbosshenry.ch
 leathercase.ch
 leathercleaner.ch
@@ -4461,7 +4459,6 @@ leben-ist-maya.ch
 leben-ist-mehr.ch
 leben-ist-teilen.ch
 leben-kunst.ch
-leben-leben.ch
 leben-lesen.ch
 leben-lieben-feiern.ch
 leben-lieben-lachen.ch
@@ -5288,6 +5285,7 @@ lebenskonzepte-generationen.ch
 lebenskosmos.ch
 lebenskraefte.ch
 lebenskraft-atemtherapie.ch
+lebenskraft-coaching-jon.ch
 lebenskraft-coaching.ch
 lebenskraft-energie.ch
 lebenskraft-holz.ch
@@ -5945,7 +5943,6 @@ lebensziel.ch
 lebenszielklar.ch
 lebenszirkel.ch
 lebenszufriedenheit-coaching.ch
-lebenszyklus.ch
 lebenszykluskosten.ch
 lebenteilen.ch
 lebenumbasel.ch
@@ -7408,6 +7405,7 @@ lecomposantcloud.ch
 lecomptable.ch
 lecomptoir-pizzeria.ch
 lecomptoir.ch
+lecomptoirabobines.ch
 lecomptoiramericain.ch
 lecomptoirbeaulieu.ch
 lecomptoirbnv.ch
@@ -7494,7 +7492,6 @@ lecorbusierpavilion.ch
 lecorbusierprize.ch
 lecorbusiershop.ch
 lecorce-restaurant.ch
-lecord.ch
 lecordonbleu-meister.ch
 lecordonbleu.ch
 lecordonbleumeister.ch
@@ -9735,7 +9732,6 @@ legacyclub.ch
 legacycoaching.ch
 legacycommodities.ch
 legacydigitalis.ch
-legacyeditions.ch
 legacyeleven.ch
 legacyevents.ch
 legacyfilms.ch
@@ -9754,12 +9750,10 @@ legacymedia.ch
 legacymotors.ch
 legacymusic.ch
 legacynetwork.ch
-legacynft.ch
 legacynote.ch
 legacynotes.ch
 legacynothilfe.ch
 legacyofdead.ch
-legacyprive.ch
 legacyrecords.ch
 legacyshift.ch
 legacysolutions.ch
@@ -10030,7 +10024,6 @@ legalcounselnetwork.ch
 legalcover.ch
 legalcraft.ch
 legalcrivelli.ch
-legalcryme.ch
 legalcrypto.ch
 legalcwz.ch
 legaldata.ch
@@ -11105,6 +11098,7 @@ legouvernail.ch
 legov.ch
 legoversand.ch
 legovitrinen.ch
+legovogel.ch
 legowelt.ch
 legoworld.ch
 legowunder.ch
@@ -13718,7 +13712,6 @@ lejoran.ch
 lejorat.ch
 lejou-medical.ch
 lejou.ch
-lejouet.ch
 lejoueur.ch
 lejour.ch
 lejourb.ch
@@ -17170,7 +17163,6 @@ lenze-schmidhauser.ch
 lenze-swiss.ch
 lenze.ch
 lenzebachofen.ch
-lenzen.ch
 lenzerheide-360.ch
 lenzerheide-ferien.ch
 lenzerheide-ferienwohnung.ch
@@ -18253,6 +18245,7 @@ leonmalerundbodenleger.ch
 leonmaren.ch
 leonmarti.ch
 leonmartin.ch
+leonmaser.ch
 leonmehlau.ch
 leonmelvin.ch
 leonmoench.ch
@@ -18705,6 +18698,7 @@ lepalaisdesgrandscrus.ch
 lepalaisdesreves.ch
 lepalaisdorient.ch
 lepale.ch
+lepalier.ch
 lepalmarin.ch
 lepalmier-distribution.ch
 lepan.ch
@@ -18949,6 +18943,7 @@ lepetitgenevois.ch
 lepetitgrenier.ch
 lepetitherisson.ch
 lepetithotel.ch
+lepetithotelzermatt.ch
 lepetitjardin.ch
 lepetitjardinier.ch
 lepetitjournaldelagarederenens.ch
@@ -20247,6 +20242,7 @@ lernconsulting.ch
 lerncouch.ch
 lerncpr.ch
 lerncrew.ch
+lerndach.ch
 lerndeinenweg.ch
 lerndenker.ch
 lerndesign.ch
@@ -20423,6 +20419,7 @@ lernen-skizzieren.ch
 lernen-statt-pauken.ch
 lernen-uebungen.ch
 lernen-und-bewerben.ch
+lernen-und-ki.ch
 lernen-unter-einem-guten-stern.ch
 lernen-unterwegs.ch
 lernen-wir.ch
@@ -20439,6 +20436,7 @@ lernenamwachsen.ch
 lernenaufkurs.ch
 lernenbewegt.ch
 lernencoachenberaten.ch
+lernende-bki.ch
 lernende-esag.ch
 lernende-greppen.ch
 lernende-organisationen.ch
@@ -20514,6 +20512,7 @@ lernentwicklung.ch
 lernenundbewegen.ch
 lernenundentwickeln.ch
 lernenundgehirn.ch
+lernenundki.ch
 lernenundleisten.ch
 lernenundmehr.ch
 lernenundsein.ch
@@ -20582,7 +20581,6 @@ lernfahrauto.ch
 lernfahrcoach.ch
 lernfahren.ch
 lernfahrer.ch
-lernfahrfrist-nein.ch
 lernfahrgesuch.ch
 lernfahrsimulator.ch
 lernfahrt.ch
@@ -20682,7 +20680,6 @@ lerngestaltung.ch
 lerngesund.ch
 lerngipfel.ch
 lernglueck.ch
-lerngrid.ch
 lerngrund.ch
 lerngump.ch
 lernguru.ch
@@ -25450,6 +25447,7 @@ lesmuriers.ch
 lesmurmures.ch
 lesmurmuresdelalouve.ch
 lesmurmuresducorps.ch
+lesmurmursdelalune.ch
 lesmursdeladole.ch
 lesmuseesdepully.ch
 lesmuseesfribourg.ch
@@ -25800,6 +25798,7 @@ lespetitscarres.ch
 lespetitschampions.ch
 lespetitschanteursalagueuledebois.ch
 lespetitschronos.ch
+lespetitscomperes.ch
 lespetitsculottes.ch
 lespetitsdeclics.ch
 lespetitsdejeuners.ch
@@ -26838,7 +26837,6 @@ lesvogt.ch
 lesvoiescouvertes.ch
 lesvoiesdelintuition.ch
 lesvoiesducorps.ch
-lesvoilesduleman.ch
 lesvoilesenfeuilles.ch
 lesvoiliers.ch
 lesvoisines.ch
