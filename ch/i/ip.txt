@@ -224,12 +224,17 @@ ipa-ag.ch
 ipa-aircrew.ch
 ipa-badge.ch
 ipa-beiderbasel.ch
+ipa-beispiele.ch
 ipa-bern.ch
 ipa-biel-bienne.ch
 ipa-coach.ch
+ipa-coaching.ch
 ipa-elektro.ch
 ipa-engelberg.ch
+ipa-fachgespraech.ch
+ipa-fit.ch
 ipa-globaltravel.ch
+ipa-informatik.ch
 ipa-management.ch
 ipa-neseco.ch
 ipa-ostschweiz.ch
@@ -241,6 +246,7 @@ ipa-ticino.ch
 ipa-valais.ch
 ipa-vasic-test.ch
 ipa-vi.ch
+ipa-vorbereitung.ch
 ipa-zentral.ch
 ipa-zh.ch
 ipa-zuerich.ch
@@ -250,6 +256,7 @@ ipa1.ldelouw.ch
 ipa2.delouw.ch
 ipa2.ldelouw.ch
 ipa3.delouw.ch
+ipa6.ch
 ipaas.ch
 ipab.ch
 ipac-compressori.ch
@@ -327,6 +334,7 @@ ipadverleih.ch
 ipadzauberer.ch
 ipaf-shop.ch
 ipaf.ch
+ipafit.ch
 ipafribourg.ch
 ipafschulung.ch
 ipafshop.ch
@@ -395,6 +403,7 @@ ipaudit.ch
 ipaul.ch
 ipavaud.ch
 ipavenue.ch
+ipavpa.ch
 ipax.ch
 ipaxenti.ch
 ipaxx.ch
@@ -1036,7 +1045,6 @@ ipnetworks.ch
 ipnfa.ch
 ipng.ch
 ipngeneva.ch
-ipnn.ch
 ipnoc.ch
 ipnodent.ch
 ipnopower.ch

@@ -1700,7 +1700,6 @@ phase-6.ch
 phase-d.ch
 phase-f.ch
 phase-m.ch
-phase-markt.ch
 phase-null.ch
 phase-plate.ch
 phase-rot.ch
@@ -3291,6 +3290,7 @@ philippstrobel.ch
 philippstrueby.ch
 philippstuder.ch
 philippsutter.ch
+philipptechlabs.ch
 philippthoeni.ch
 philipptingler.ch
 philipptinner.ch
@@ -4518,6 +4518,7 @@ phonemia.ch
 phonemos.ch
 phonemultimediapro.ch
 phonenumber.ch
+phonenumbers.ch
 phoneon.ch
 phoneonline.ch
 phoneorder.ch
@@ -6819,7 +6820,6 @@ physimone.ch
 physio--therapie.ch
 physio-23.ch
 physio-3.ch
-physio-360-grad.ch
 physio-360.ch
 physio-4-pfoten.ch
 physio-5.ch
